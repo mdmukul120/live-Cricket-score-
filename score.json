@@ -1,23 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-11-28 17:41:11 UTC",
-  "total_matches": 42,
+  "last_updated": "2026-11-28 22:57:17 UTC",
+  "total_matches": 37,
   "matches": [
     {
-      "title": "GG vs DCP - Need 69 off 40b",
-      "team1": {
-        "name": "GG",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "DCP",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "GG vs DCP - Need 69 off 40b",
-      "status": "Match Details"
-    },
-    {
-      "title": "NZ vs IND - Stumps",
+      "title": "NZ vs IND - Trail by 205",
       "team1": {
         "name": "NZ",
         "flag": "https://flagcdn.com/w80/nz.png"
@@ -26,7 +13,20 @@
         "name": "IND",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "NZ vs IND - Stumps",
+      "score": "NZ vs IND - Trail by 205",
+      "status": "Match Details"
+    },
+    {
+      "title": "GG vs DCP - DCP won",
+      "team1": {
+        "name": "GG",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "DCP",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "GG vs DCP - DCP won",
       "status": "Match Details"
     },
     {
@@ -69,16 +69,16 @@
       "status": "Match Details"
     },
     {
-      "title": "New Zealand vs India 2nd Test",
+      "title": "New Zealand vs India LIVE 2nd Test",
       "team1": {
         "name": "New Zealand",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
       "team2": {
-        "name": "India 2nd Test",
+        "name": "India LIVE 2nd Test",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "New Zealand vs India 2nd Test",
+      "score": "New Zealand vs India LIVE 2nd Test",
       "status": "Match Details"
     },
     {
@@ -95,19 +95,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Dubai Capitals vs Sharjah Warriorz 8th Match",
-      "team1": {
-        "name": "Dubai Capitals",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Sharjah Warriorz 8th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Dubai Capitals vs Sharjah Warriorz 8th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "MI Emirates vs Desert Vipers 9th Match",
       "team1": {
         "name": "MI Emirates",
@@ -121,16 +108,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Gulf Giants vs Dubai Capitals LIVE 10th Match",
+      "title": "Gulf Giants vs Dubai Capitals 10th Match",
       "team1": {
         "name": "Gulf Giants",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Dubai Capitals LIVE 10th Match",
+        "name": "Dubai Capitals 10th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Gulf Giants vs Dubai Capitals LIVE 10th Match",
+      "score": "Gulf Giants vs Dubai Capitals 10th Match",
       "status": "Match Details"
     },
     {
@@ -160,19 +147,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Bangladesh A vs Pakistan A 2nd Semi-Final (B1 v A2)",
-      "team1": {
-        "name": "Bangladesh A",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "Pakistan A 2nd Semi",
-        "flag": "https://flagcdn.com/w80/pk.png"
-      },
-      "score": "Bangladesh A vs Pakistan A 2nd Semi-Final (B1 v A2)",
-      "status": "Match Details"
-    },
-    {
       "title": "Sri Lanka A vs Pakistan A Final",
       "team1": {
         "name": "Sri Lanka A",
@@ -186,16 +160,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Knights vs Boland LIVE 13th Match",
+      "title": "Knights vs Boland 13th Match",
       "team1": {
         "name": "Knights",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Boland LIVE 13th Match",
+        "name": "Boland 13th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Knights vs Boland LIVE 13th Match",
+      "score": "Knights vs Boland 13th Match",
       "status": "Match Details"
     },
     {
@@ -212,20 +186,20 @@
       "status": "Match Details"
     },
     {
-      "title": "Warriors vs Dolphins LIVE 15th Match",
+      "title": "Warriors vs Dolphins 15th Match",
       "team1": {
         "name": "Warriors",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Dolphins LIVE 15th Match",
+        "name": "Dolphins 15th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Warriors vs Dolphins LIVE 15th Match",
+      "score": "Warriors vs Dolphins 15th Match",
       "status": "Match Details"
     },
     {
-      "title": "Lions vs North West - Eastvaal Renault Dragons LIVE 16th Match",
+      "title": "Lions vs North West - Eastvaal Renault Dragons 16th Match",
       "team1": {
         "name": "Lions",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -234,7 +208,7 @@
         "name": "North West",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Lions vs North West - Eastvaal Renault Dragons LIVE 16th Match",
+      "score": "Lions vs North West - Eastvaal Renault Dragons 16th Match",
       "status": "Match Details"
     },
     {
@@ -248,19 +222,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Eastern Storm vs Northern Cape 9th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Andaman Admirals vs Chandigarh Royal Strikers 9th Match, Group B",
-      "team1": {
-        "name": "Andaman Admirals",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chandigarh Royal Strikers 9th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Andaman Admirals vs Chandigarh Royal Strikers 9th Match, Group B",
       "status": "Match Details"
     },
     {
@@ -485,55 +446,29 @@
       "status": "Match Details"
     },
     {
-      "title": "9th Match • Abu Dhabi, Zayed Cricket Stadium MI Emirates MIE 186-4 (20) Desert Vipers DV 186-8 (20) Match tied (MI Emirates won the super over)",
+      "title": "10th Match • Dubai, Dubai International Cricket Stadium Gulf Giants GG 176-5 (20) Dubai Capitals DCP 178-4 (18.4) Dubai Capitals won by 6 wkts",
       "team1": {
-        "name": "9th Match • Abu Dhabi, Zayed Cricket Stadium MI Emirates MIE 186",
+        "name": "10th Match • Dubai, Dubai International Cricket Stadium Gulf Giants GG 176",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "4 (20) Desert Vipers DV 186",
+        "name": "5 (20) Dubai Capitals DCP 178",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "9th Match • Abu Dhabi, Zayed Cricket Stadium MI Emirates MIE 186-4 (20) Desert Vipers DV 186-8 (20) Match tied (MI Emirates won the super over)",
+      "score": "10th Match • Dubai, Dubai International Cricket Stadium Gulf Giants GG 176-5 (20) Dubai Capitals DCP 178-4 (18.4) Dubai Capitals won by 6 wkts",
       "status": "Match Details"
     },
     {
-      "title": "13th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 56-8 (9) Bihar Rising BHR 60-1 (3.4) Bihar Rising won by 9 wkts",
+      "title": "16th Match • Johannesburg, The Wanderers Stadium Lions LIONS 187 & 145 North West - Eastvaal Renault Dragons NWEST 261 & 75-1 North West  -  Eastvaal Renault Dragons won by 9 wkts",
       "team1": {
-        "name": "13th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 56",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "8 (9) Bihar Rising BHR 60",
+        "name": "16th Match • Johannesburg, The Wanderers Stadium Lions LIONS 187 & 145 North West",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "13th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 56-8 (9) Bihar Rising BHR 60-1 (3.4) Bihar Rising won by 9 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "12th Match, Group B • Bengaluru, Acharya Stadium JK Northern Warriors JKNW 56-8 (9) Andhra Warriors ANDW 59-3 (7.4) Andhra Warriors won by 7 wkts",
-      "team1": {
-        "name": "12th Match, Group B • Bengaluru, Acharya Stadium JK Northern Warriors JKNW 56",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
       "team2": {
-        "name": "8 (9) Andhra Warriors ANDW 59",
+        "name": "Eastvaal Renault Dragons NWEST 261 & 75",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "12th Match, Group B • Bengaluru, Acharya Stadium JK Northern Warriors JKNW 56-8 (9) Andhra Warriors ANDW 59-3 (7.4) Andhra Warriors won by 7 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "11th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 74-9 (9) Bihar Rising BHR 76-3 (8.2) Bihar Rising won by 7 wkts",
-      "team1": {
-        "name": "11th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 74",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "9 (9) Bihar Rising BHR 76",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "11th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 74-9 (9) Bihar Rising BHR 76-3 (8.2) Bihar Rising won by 7 wkts",
+      "score": "16th Match • Johannesburg, The Wanderers Stadium Lions LIONS 187 & 145 North West - Eastvaal Renault Dragons NWEST 261 & 75-1 North West  -  Eastvaal Renault Dragons won by 9 wkts",
       "status": "Match Details"
     },
     {
