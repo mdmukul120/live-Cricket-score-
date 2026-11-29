@@ -1,10 +1,49 @@
 {
   "status": "success",
-  "last_updated": "2026-11-29 03:38:13 UTC",
-  "total_matches": 35,
+  "last_updated": "2026-11-29 12:37:43 UTC",
+  "total_matches": 41,
   "matches": [
     {
-      "title": "NZ vs IND - Lead by 172",
+      "title": "ENG vs AUS - ENG won",
+      "team1": {
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "ENG vs AUS - ENG won",
+      "status": "Match Details"
+    },
+    {
+      "title": "PAKA vs SLA - PAKA opt to bat",
+      "team1": {
+        "name": "PAKA",
+        "flag": "https://flagcdn.com/w80/pk.png"
+      },
+      "team2": {
+        "name": "SLA",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "PAKA vs SLA - PAKA opt to bat",
+      "status": "Match Details"
+    },
+    {
+      "title": "ADKR vs SW - Need 144 off 73b",
+      "team1": {
+        "name": "ADKR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "SW",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "ADKR vs SW - Need 144 off 73b",
+      "status": "Match Details"
+    },
+    {
+      "title": "NZ vs IND - Stumps",
       "team1": {
         "name": "NZ",
         "flag": "https://flagcdn.com/w80/nz.png"
@@ -13,85 +52,46 @@
         "name": "IND",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "NZ vs IND - Lead by 172",
+      "score": "NZ vs IND - Stumps",
       "status": "Match Details"
     },
     {
-      "title": "GG vs DCP - DCP won",
+      "title": "ADSW vs HBHW - HBHW won",
       "team1": {
-        "name": "GG",
+        "name": "ADSW",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "DCP",
+        "name": "HBHW",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "GG vs DCP - DCP won",
+      "score": "ADSW vs HBHW - HBHW won",
       "status": "Match Details"
     },
     {
-      "title": "PRSW vs BRHW - Need 73 off 53b",
-      "team1": {
-        "name": "PRSW",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "BRHW",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "PRSW vs BRHW - Need 73 off 53b",
-      "status": "Match Details"
-    },
-    {
-      "title": "AUS vs ENG - Preview",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "AUS vs ENG - Preview",
-      "status": "Match Details"
-    },
-    {
-      "title": "SLA vs PAKA - Preview",
-      "team1": {
-        "name": "SLA",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "team2": {
-        "name": "PAKA",
-        "flag": "https://flagcdn.com/w80/pk.png"
-      },
-      "score": "SLA vs PAKA - Preview",
-      "status": "Match Details"
-    },
-    {
-      "title": "New Zealand vs India LIVE 2nd Test",
+      "title": "New Zealand vs India 2nd Test",
       "team1": {
         "name": "New Zealand",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
       "team2": {
-        "name": "India LIVE 2nd Test",
+        "name": "India 2nd Test",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "New Zealand vs India LIVE 2nd Test",
+      "score": "New Zealand vs India 2nd Test",
       "status": "Match Details"
     },
     {
-      "title": "Australia vs England 4th T20I",
+      "title": "England vs Australia 4th T20I",
       "team1": {
-        "name": "Australia",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "England 4th T20I",
+        "name": "England",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "Australia vs England 4th T20I",
+      "team2": {
+        "name": "Australia 4th T20I",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "England vs Australia 4th T20I",
       "status": "Match Details"
     },
     {
@@ -121,16 +121,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Abu Dhabi Knight Riders vs Sharjah Warriorz 11th Match",
+      "title": "Abu Dhabi Knight Riders vs Sharjah Warriorz LIVE 11th Match",
       "team1": {
         "name": "Abu Dhabi Knight Riders",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Sharjah Warriorz 11th Match",
+        "name": "Sharjah Warriorz LIVE 11th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Abu Dhabi Knight Riders vs Sharjah Warriorz 11th Match",
+      "score": "Abu Dhabi Knight Riders vs Sharjah Warriorz LIVE 11th Match",
       "status": "Match Details"
     },
     {
@@ -160,16 +160,55 @@
       "status": "Match Details"
     },
     {
-      "title": "Sri Lanka A vs Pakistan A Final",
+      "title": "Kerala vs Vidarbha 2nd Match, Super League, Group A",
       "team1": {
-        "name": "Sri Lanka A",
-        "flag": "https://flagcdn.com/w80/lk.png"
+        "name": "Kerala",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Pakistan A Final",
+        "name": "Vidarbha 2nd Match, Super League, Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Kerala vs Vidarbha 2nd Match, Super League, Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "Andhra vs Mumbai 3rd Match, Super League, Group B",
+      "team1": {
+        "name": "Andhra",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Mumbai 3rd Match, Super League, Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Andhra vs Mumbai 3rd Match, Super League, Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Baroda vs Delhi 4th Match, Super League, Group A",
+      "team1": {
+        "name": "Baroda",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Delhi 4th Match, Super League, Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Baroda vs Delhi 4th Match, Super League, Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "Pakistan A vs Sri Lanka A LIVE Final",
+      "team1": {
+        "name": "Pakistan A",
         "flag": "https://flagcdn.com/w80/pk.png"
       },
-      "score": "Sri Lanka A vs Pakistan A Final",
+      "team2": {
+        "name": "Sri Lanka A LIVE Final",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "Pakistan A vs Sri Lanka A LIVE Final",
       "status": "Match Details"
     },
     {
@@ -290,29 +329,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Andhra Warriors vs Telangana Singhams 14th Match, Group B",
+      "title": "Telangana Singhams vs Andhra Warriors 14th Match, Group B",
       "team1": {
-        "name": "Andhra Warriors",
+        "name": "Telangana Singhams",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Telangana Singhams 14th Match, Group B",
+        "name": "Andhra Warriors 14th Match, Group B",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Andhra Warriors vs Telangana Singhams 14th Match, Group B",
+      "score": "Telangana Singhams vs Andhra Warriors 14th Match, Group B",
       "status": "Match Details"
     },
     {
-      "title": "Chandigarh Royal Strikers vs Haryana Phoenix 15th Match, Group B",
+      "title": "Haryana Phoenix vs Chandigarh Royal Strikers LIVE 15th Match, Group B",
       "team1": {
-        "name": "Chandigarh Royal Strikers",
+        "name": "Haryana Phoenix",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Haryana Phoenix 15th Match, Group B",
+        "name": "Chandigarh Royal Strikers LIVE 15th Match, Group B",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Chandigarh Royal Strikers vs Haryana Phoenix 15th Match, Group B",
+      "score": "Haryana Phoenix vs Chandigarh Royal Strikers LIVE 15th Match, Group B",
       "status": "Match Details"
     },
     {
@@ -342,42 +381,68 @@
       "status": "Match Details"
     },
     {
-      "title": "Central Districts vs Northern Districts LIVE 4th Match",
+      "title": "UP Kings vs Bihar Rising 18th Match, Group B",
+      "team1": {
+        "name": "UP Kings",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Bihar Rising 18th Match, Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "UP Kings vs Bihar Rising 18th Match, Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "JK Northern Warriors vs Haryana Phoenix 19th Match, Group B",
+      "team1": {
+        "name": "JK Northern Warriors",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Haryana Phoenix 19th Match, Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "JK Northern Warriors vs Haryana Phoenix 19th Match, Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Central Districts vs Northern Districts 4th Match",
       "team1": {
         "name": "Central Districts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Northern Districts LIVE 4th Match",
+        "name": "Northern Districts 4th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Central Districts vs Northern Districts LIVE 4th Match",
+      "score": "Central Districts vs Northern Districts 4th Match",
       "status": "Match Details"
     },
     {
-      "title": "Wellington vs Otago LIVE 5th Match",
+      "title": "Wellington vs Otago 5th Match",
       "team1": {
         "name": "Wellington",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Otago LIVE 5th Match",
+        "name": "Otago 5th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Wellington vs Otago LIVE 5th Match",
+      "score": "Wellington vs Otago 5th Match",
       "status": "Match Details"
     },
     {
-      "title": "Canterbury vs Auckland LIVE 6th Match",
+      "title": "Canterbury vs Auckland 6th Match",
       "team1": {
         "name": "Canterbury",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Auckland LIVE 6th Match",
+        "name": "Auckland 6th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Canterbury vs Auckland LIVE 6th Match",
+      "score": "Canterbury vs Auckland 6th Match",
       "status": "Match Details"
     },
     {
@@ -394,42 +459,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Melbourne Stars Women vs Melbourne Renegades Women 37th Match",
-      "team1": {
-        "name": "Melbourne Stars Women",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Melbourne Renegades Women 37th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Melbourne Stars Women vs Melbourne Renegades Women 37th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Sydney Sixers Women vs Sydney Thunder Women 38th Match",
-      "team1": {
-        "name": "Sydney Sixers Women",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Sydney Thunder Women 38th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Sydney Sixers Women vs Sydney Thunder Women 38th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Perth Scorchers Women vs Brisbane Heat Women LIVE 39th Match",
+      "title": "Perth Scorchers Women vs Brisbane Heat Women 39th Match",
       "team1": {
         "name": "Perth Scorchers Women",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Brisbane Heat Women LIVE 39th Match",
+        "name": "Brisbane Heat Women 39th Match",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "Perth Scorchers Women vs Brisbane Heat Women LIVE 39th Match",
+      "score": "Perth Scorchers Women vs Brisbane Heat Women 39th Match",
       "status": "Match Details"
     },
     {
@@ -446,16 +485,55 @@
       "status": "Match Details"
     },
     {
-      "title": "India Women U19 vs England Women U19 2nd unofficial T20I",
+      "title": "India A Women vs England A Women 1st unofficial T20I",
       "team1": {
-        "name": "India Women U19",
+        "name": "India A Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "England Women U19 2nd unofficial T20I",
+        "name": "England A Women 1st unofficial T20I",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "India Women U19 vs England Women U19 2nd unofficial T20I",
+      "score": "India A Women vs England A Women 1st unofficial T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "4th T20I • Sydney, Sydney Cricket Ground England ENG 181-7 (20) Australia AUS 174-7 (20) England won by 7 runs",
+      "team1": {
+        "name": "4th T20I • Sydney, Sydney Cricket Ground England ENG 181",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "7 (20) Australia AUS 174",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "4th T20I • Sydney, Sydney Cricket Ground England ENG 181-7 (20) Australia AUS 174-7 (20) England won by 7 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "14th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 81-7 (9) Andhra Warriors ANDW 82-2 (6.5) Andhra Warriors won by 8 wkts",
+      "team1": {
+        "name": "14th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 81",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "7 (9) Andhra Warriors ANDW 82",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "14th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 81-7 (9) Andhra Warriors ANDW 82-2 (6.5) Andhra Warriors won by 8 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "40th Match • Adelaide, South Australia, Karen Rolton Oval Adelaide Strikers Women ADSW 216-3 (20) Hobart Hurricanes Women HBHW 217-8 (20) Hobart Hurricanes Women won by 2 wkts",
+      "team1": {
+        "name": "40th Match • Adelaide, South Australia, Karen Rolton Oval Adelaide Strikers Women ADSW 216",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "3 (20) Hobart Hurricanes Women HBHW 217",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "40th Match • Adelaide, South Australia, Karen Rolton Oval Adelaide Strikers Women ADSW 216-3 (20) Hobart Hurricanes Women HBHW 217-8 (20) Hobart Hurricanes Women won by 2 wkts",
       "status": "Match Details"
     }
   ]
