@@ -1,23 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-11-29 12:37:43 UTC",
-  "total_matches": 41,
+  "last_updated": "2026-11-29 20:54:57 UTC",
+  "total_matches": 40,
   "matches": [
     {
-      "title": "ENG vs AUS - ENG won",
-      "team1": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "score": "ENG vs AUS - ENG won",
-      "status": "Match Details"
-    },
-    {
-      "title": "PAKA vs SLA - PAKA opt to bat",
+      "title": "PAKA vs SLA - SLA won",
       "team1": {
         "name": "PAKA",
         "flag": "https://flagcdn.com/w80/pk.png"
@@ -26,20 +13,20 @@
         "name": "SLA",
         "flag": "https://flagcdn.com/w80/lk.png"
       },
-      "score": "PAKA vs SLA - PAKA opt to bat",
+      "score": "PAKA vs SLA - SLA won",
       "status": "Match Details"
     },
     {
-      "title": "ADKR vs SW - Need 144 off 73b",
+      "title": "DV vs GG - GG won",
       "team1": {
-        "name": "ADKR",
+        "name": "DV",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "SW",
+        "name": "GG",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "ADKR vs SW - Need 144 off 73b",
+      "score": "DV vs GG - GG won",
       "status": "Match Details"
     },
     {
@@ -56,16 +43,29 @@
       "status": "Match Details"
     },
     {
-      "title": "ADSW vs HBHW - HBHW won",
+      "title": "ENG vs AUS - ENG won",
       "team1": {
-        "name": "ADSW",
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "ENG vs AUS - ENG won",
+      "status": "Match Details"
+    },
+    {
+      "title": "RAJ vs PUN - Preview",
+      "team1": {
+        "name": "RAJ",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "HBHW",
+        "name": "PUN",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "ADSW vs HBHW - HBHW won",
+      "score": "RAJ vs PUN - Preview",
       "status": "Match Details"
     },
     {
@@ -95,42 +95,16 @@
       "status": "Match Details"
     },
     {
-      "title": "MI Emirates vs Desert Vipers 9th Match",
-      "team1": {
-        "name": "MI Emirates",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Desert Vipers 9th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "MI Emirates vs Desert Vipers 9th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Gulf Giants vs Dubai Capitals 10th Match",
-      "team1": {
-        "name": "Gulf Giants",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Dubai Capitals 10th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Gulf Giants vs Dubai Capitals 10th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Abu Dhabi Knight Riders vs Sharjah Warriorz LIVE 11th Match",
+      "title": "Abu Dhabi Knight Riders vs Sharjah Warriorz 11th Match",
       "team1": {
         "name": "Abu Dhabi Knight Riders",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Sharjah Warriorz LIVE 11th Match",
+        "name": "Sharjah Warriorz 11th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Abu Dhabi Knight Riders vs Sharjah Warriorz LIVE 11th Match",
+      "score": "Abu Dhabi Knight Riders vs Sharjah Warriorz 11th Match",
       "status": "Match Details"
     },
     {
@@ -144,6 +118,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Desert Vipers vs Gulf Giants 12h Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Abu Dhabi Knight Riders vs MI Emirates 13th Match",
+      "team1": {
+        "name": "Abu Dhabi Knight Riders",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "MI Emirates 13th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Abu Dhabi Knight Riders vs MI Emirates 13th Match",
       "status": "Match Details"
     },
     {
@@ -199,16 +186,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Pakistan A vs Sri Lanka A LIVE Final",
+      "title": "Pakistan A vs Sri Lanka A Final",
       "team1": {
         "name": "Pakistan A",
         "flag": "https://flagcdn.com/w80/pk.png"
       },
       "team2": {
-        "name": "Sri Lanka A LIVE Final",
+        "name": "Sri Lanka A Final",
         "flag": "https://flagcdn.com/w80/lk.png"
       },
-      "score": "Pakistan A vs Sri Lanka A LIVE Final",
+      "score": "Pakistan A vs Sri Lanka A Final",
       "status": "Match Details"
     },
     {
@@ -238,16 +225,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Warriors vs Dolphins 15th Match",
+      "title": "Warriors vs Dolphins LIVE 15th Match",
       "team1": {
         "name": "Warriors",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Dolphins 15th Match",
+        "name": "Dolphins LIVE 15th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Warriors vs Dolphins 15th Match",
+      "score": "Warriors vs Dolphins LIVE 15th Match",
       "status": "Match Details"
     },
     {
@@ -277,58 +264,6 @@
       "status": "Match Details"
     },
     {
-      "title": "UP Kings vs Haryana Phoenix 10th Match, Group B",
-      "team1": {
-        "name": "UP Kings",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Haryana Phoenix 10th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "UP Kings vs Haryana Phoenix 10th Match, Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Telangana Singhams vs Bihar Rising 11th Match, Group B",
-      "team1": {
-        "name": "Telangana Singhams",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Bihar Rising 11th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Telangana Singhams vs Bihar Rising 11th Match, Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "JK Northern Warriors vs Andhra Warriors 12th Match, Group B",
-      "team1": {
-        "name": "JK Northern Warriors",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Andhra Warriors 12th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "JK Northern Warriors vs Andhra Warriors 12th Match, Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Andaman Admirals vs Bihar Rising 13th Match, Group B",
-      "team1": {
-        "name": "Andaman Admirals",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Bihar Rising 13th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Andaman Admirals vs Bihar Rising 13th Match, Group B",
-      "status": "Match Details"
-    },
-    {
       "title": "Telangana Singhams vs Andhra Warriors 14th Match, Group B",
       "team1": {
         "name": "Telangana Singhams",
@@ -342,16 +277,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Haryana Phoenix vs Chandigarh Royal Strikers LIVE 15th Match, Group B",
+      "title": "Haryana Phoenix vs Chandigarh Royal Strikers 15th Match, Group B",
       "team1": {
         "name": "Haryana Phoenix",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Chandigarh Royal Strikers LIVE 15th Match, Group B",
+        "name": "Chandigarh Royal Strikers 15th Match, Group B",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Haryana Phoenix vs Chandigarh Royal Strikers LIVE 15th Match, Group B",
+      "score": "Haryana Phoenix vs Chandigarh Royal Strikers 15th Match, Group B",
       "status": "Match Details"
     },
     {
@@ -407,6 +342,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Chandigarh Royal Strikers vs Telangana Singhams 20th Match, Group B",
+      "team1": {
+        "name": "Chandigarh Royal Strikers",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Telangana Singhams 20th Match, Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Chandigarh Royal Strikers vs Telangana Singhams 20th Match, Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Andaman Admirals vs JK Northern Warriors 21st Match, Group B",
+      "team1": {
+        "name": "Andaman Admirals",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "JK Northern Warriors 21st Match, Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Andaman Admirals vs JK Northern Warriors 21st Match, Group B",
+      "status": "Match Details"
+    },
+    {
       "title": "Central Districts vs Northern Districts 4th Match",
       "team1": {
         "name": "Central Districts",
@@ -443,19 +404,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Canterbury vs Auckland 6th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Eastern Storm vs Northern Cape 9th Match",
-      "team1": {
-        "name": "Eastern Storm",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Northern Cape 9th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Eastern Storm vs Northern Cape 9th Match",
       "status": "Match Details"
     },
     {
@@ -498,42 +446,81 @@
       "status": "Match Details"
     },
     {
-      "title": "4th T20I • Sydney, Sydney Cricket Ground England ENG 181-7 (20) Australia AUS 174-7 (20) England won by 7 runs",
+      "title": "12h Match • Dubai, Dubai International Cricket Stadium Desert Vipers DV 118-9 (20) Gulf Giants GG 120-6 (18.3) Gulf Giants won by 4 wkts",
       "team1": {
-        "name": "4th T20I • Sydney, Sydney Cricket Ground England ENG 181",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "12h Match • Dubai, Dubai International Cricket Stadium Desert Vipers DV 118",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "7 (20) Australia AUS 174",
-        "flag": "https://flagcdn.com/w80/au.png"
+        "name": "9 (20) Gulf Giants GG 120",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "4th T20I • Sydney, Sydney Cricket Ground England ENG 181-7 (20) Australia AUS 174-7 (20) England won by 7 runs",
+      "score": "12h Match • Dubai, Dubai International Cricket Stadium Desert Vipers DV 118-9 (20) Gulf Giants GG 120-6 (18.3) Gulf Giants won by 4 wkts",
       "status": "Match Details"
     },
     {
-      "title": "14th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 81-7 (9) Andhra Warriors ANDW 82-2 (6.5) Andhra Warriors won by 8 wkts",
+      "title": "Final • Doha, West End Park International Cricket Stadium Pakistan A PAKA 216-9 (50) Sri Lanka A SLA 220-9 (41.3) Sri Lanka A won by 1 wkt",
       "team1": {
-        "name": "14th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 81",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "Final • Doha, West End Park International Cricket Stadium Pakistan A PAKA 216",
+        "flag": "https://flagcdn.com/w80/pk.png"
       },
       "team2": {
-        "name": "7 (9) Andhra Warriors ANDW 82",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "9 (50) Sri Lanka A SLA 220",
+        "flag": "https://flagcdn.com/w80/lk.png"
       },
-      "score": "14th Match, Group B • Bengaluru, Acharya Stadium Telangana Singhams TGS 81-7 (9) Andhra Warriors ANDW 82-2 (6.5) Andhra Warriors won by 8 wkts",
+      "score": "Final • Doha, West End Park International Cricket Stadium Pakistan A PAKA 216-9 (50) Sri Lanka A SLA 220-9 (41.3) Sri Lanka A won by 1 wkt",
       "status": "Match Details"
     },
     {
-      "title": "40th Match • Adelaide, South Australia, Karen Rolton Oval Adelaide Strikers Women ADSW 216-3 (20) Hobart Hurricanes Women HBHW 217-8 (20) Hobart Hurricanes Women won by 2 wkts",
+      "title": "13th Match • Paarl, Boland Park Knights KNG 603-9 d Boland BOL 320 & 157 (f/o) Knights won by an innings and 126 runs",
       "team1": {
-        "name": "40th Match • Adelaide, South Australia, Karen Rolton Oval Adelaide Strikers Women ADSW 216",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "3 (20) Hobart Hurricanes Women HBHW 217",
+        "name": "13th Match • Paarl, Boland Park Knights KNG 603",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "40th Match • Adelaide, South Australia, Karen Rolton Oval Adelaide Strikers Women ADSW 216-3 (20) Hobart Hurricanes Women HBHW 217-8 (20) Hobart Hurricanes Women won by 2 wkts",
+      "team2": {
+        "name": "9 d Boland BOL 320 & 157 (f/o) Knights won by an innings and 126 runs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "13th Match • Paarl, Boland Park Knights KNG 603-9 d Boland BOL 320 & 157 (f/o) Knights won by an innings and 126 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "9th Match • Benoni, Willowmoore Park Eastern Storm ESTORM 213-9 (50) Northern Cape NCAPE 216-3 (45.3) Northern Cape won by 7 wkts",
+      "team1": {
+        "name": "9th Match • Benoni, Willowmoore Park Eastern Storm ESTORM 213",
+        "flag": "https://flagcdn.com/w80/jm.png"
+      },
+      "team2": {
+        "name": "9 (50) Northern Cape NCAPE 216",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "9th Match • Benoni, Willowmoore Park Eastern Storm ESTORM 213-9 (50) Northern Cape NCAPE 216-3 (45.3) Northern Cape won by 7 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "17th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 35 (8.3) Andhra Warriors ANDW 37-1 (3.3) Andhra Warriors won by 9 wkts",
+      "team1": {
+        "name": "17th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 35 (8.3) Andhra Warriors ANDW 37",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "1 (3.3) Andhra Warriors won by 9 wkts",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "17th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 35 (8.3) Andhra Warriors ANDW 37-1 (3.3) Andhra Warriors won by 9 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "16th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 65-7 (9) JK Northern Warriors JKNW 34 (7.1) UP Kings won by 31 runs",
+      "team1": {
+        "name": "16th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 65",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "7 (9) JK Northern Warriors JKNW 34 (7.1) UP Kings won by 31 runs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "16th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 65-7 (9) JK Northern Warriors JKNW 34 (7.1) UP Kings won by 31 runs",
       "status": "Match Details"
     }
   ]
