@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-11-30 12:14:08 UTC",
-  "total_matches": 39,
+  "last_updated": "2026-12-01 02:34:01 UTC",
+  "total_matches": 28,
   "matches": [
     {
-      "title": "NZ vs IND - Stumps",
+      "title": "NZ vs IND - Rain",
       "team1": {
         "name": "NZ",
         "flag": "https://flagcdn.com/w80/nz.png"
@@ -13,33 +13,20 @@
         "name": "IND",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "NZ vs IND - Stumps",
+      "score": "NZ vs IND - Rain",
       "status": "Match Details"
     },
     {
-      "title": "MUM vs AP - AP won",
+      "title": "ADKR vs MIE - MIE won",
       "team1": {
-        "name": "MUM",
+        "name": "ADKR",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "AP",
+        "name": "MIE",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MUM vs AP - AP won",
-      "status": "Match Details"
-    },
-    {
-      "title": "DEL vs BRD - DEL opt to bat",
-      "team1": {
-        "name": "DEL",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "BRD",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "DEL vs BRD - DEL opt to bat",
+      "score": "ADKR vs MIE - MIE won",
       "status": "Match Details"
     },
     {
@@ -56,16 +43,29 @@
       "status": "Match Details"
     },
     {
-      "title": "ADKR vs MIE - Preview",
+      "title": "MLRW vs BRHW - Preview",
       "team1": {
-        "name": "ADKR",
+        "name": "MLRW",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "MIE",
+        "name": "BRHW",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "ADKR vs MIE - Preview",
+      "score": "MLRW vs BRHW - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "DEL vs BRD - BRD won",
+      "team1": {
+        "name": "DEL",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "BRD",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "DEL vs BRD - BRD won",
       "status": "Match Details"
     },
     {
@@ -95,32 +95,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Abu Dhabi Knight Riders vs Sharjah Warriorz 11th Match",
-      "team1": {
-        "name": "Abu Dhabi Knight Riders",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Sharjah Warriorz 11th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Abu Dhabi Knight Riders vs Sharjah Warriorz 11th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Desert Vipers vs Gulf Giants 12h Match",
-      "team1": {
-        "name": "Desert Vipers",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Gulf Giants 12h Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Desert Vipers vs Gulf Giants 12h Match",
-      "status": "Match Details"
-    },
-    {
       "title": "Abu Dhabi Knight Riders vs MI Emirates 13th Match",
       "team1": {
         "name": "Abu Dhabi Knight Riders",
@@ -131,6 +105,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Abu Dhabi Knight Riders vs MI Emirates 13th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Sharjah Warriorz vs Gulf Giants 14th Match",
+      "team1": {
+        "name": "Sharjah Warriorz",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Gulf Giants 14th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Sharjah Warriorz vs Gulf Giants 14th Match",
       "status": "Match Details"
     },
     {
@@ -173,29 +160,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Delhi vs Baroda LIVE 4th Match, Super League, Group A",
+      "title": "Delhi vs Baroda 4th Match, Super League, Group A",
       "team1": {
         "name": "Delhi",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Baroda LIVE 4th Match, Super League, Group A",
+        "name": "Baroda 4th Match, Super League, Group A",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Delhi vs Baroda LIVE 4th Match, Super League, Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Pakistan A vs Sri Lanka A Final",
-      "team1": {
-        "name": "Pakistan A",
-        "flag": "https://flagcdn.com/w80/pk.png"
-      },
-      "team2": {
-        "name": "Sri Lanka A Final",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "Pakistan A vs Sri Lanka A Final",
+      "score": "Delhi vs Baroda 4th Match, Super League, Group A",
       "status": "Match Details"
     },
     {
@@ -212,123 +186,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Knights vs Boland 13th Match",
-      "team1": {
-        "name": "Knights",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Boland 13th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Knights vs Boland 13th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Western Province vs Titans 14th Match",
-      "team1": {
-        "name": "Western Province",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Titans 14th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Western Province vs Titans 14th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Warriors vs Dolphins 15th Match",
-      "team1": {
-        "name": "Warriors",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Dolphins 15th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Warriors vs Dolphins 15th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Lions vs North West - Eastvaal Renault Dragons 16th Match",
-      "team1": {
-        "name": "Lions",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "North West",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Lions vs North West - Eastvaal Renault Dragons 16th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Eastern Storm vs Northern Cape 9th Match",
-      "team1": {
-        "name": "Eastern Storm",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Northern Cape 9th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Eastern Storm vs Northern Cape 9th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Telangana Singhams vs Andhra Warriors 14th Match, Group B",
-      "team1": {
-        "name": "Telangana Singhams",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Andhra Warriors 14th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Telangana Singhams vs Andhra Warriors 14th Match, Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Haryana Phoenix vs Chandigarh Royal Strikers 15th Match, Group B",
-      "team1": {
-        "name": "Haryana Phoenix",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chandigarh Royal Strikers 15th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Haryana Phoenix vs Chandigarh Royal Strikers 15th Match, Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "UP Kings vs JK Northern Warriors 16th Match, Group B",
-      "team1": {
-        "name": "UP Kings",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "JK Northern Warriors 16th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "UP Kings vs JK Northern Warriors 16th Match, Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Andaman Admirals vs Andhra Warriors 17th Match, Group B",
-      "team1": {
-        "name": "Andaman Admirals",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Andhra Warriors 17th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Andaman Admirals vs Andhra Warriors 17th Match, Group B",
-      "status": "Match Details"
-    },
-    {
       "title": "UP Kings vs Bihar Rising 18th Match, Group B",
       "team1": {
         "name": "UP Kings",
@@ -342,16 +199,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Haryana Phoenix vs JK Northern Warriors LIVE 19th Match, Group B",
+      "title": "Haryana Phoenix vs JK Northern Warriors 19th Match, Group B",
       "team1": {
         "name": "Haryana Phoenix",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "JK Northern Warriors LIVE 19th Match, Group B",
+        "name": "JK Northern Warriors 19th Match, Group B",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Haryana Phoenix vs JK Northern Warriors LIVE 19th Match, Group B",
+      "score": "Haryana Phoenix vs JK Northern Warriors 19th Match, Group B",
       "status": "Match Details"
     },
     {
@@ -407,6 +264,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Bihar Rising vs Chandigarh Royal Strikers 24th Match, Group B",
+      "team1": {
+        "name": "Bihar Rising",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chandigarh Royal Strikers 24th Match, Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Bihar Rising vs Chandigarh Royal Strikers 24th Match, Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Andaman Admirals vs Telangana Singhams 25th Match, Group B",
+      "team1": {
+        "name": "Andaman Admirals",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Telangana Singhams 25th Match, Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Andaman Admirals vs Telangana Singhams 25th Match, Group B",
+      "status": "Match Details"
+    },
+    {
       "title": "Central Districts vs Northern Districts 4th Match",
       "team1": {
         "name": "Central Districts",
@@ -459,6 +342,19 @@
       "status": "Match Details"
     },
     {
+      "title": "India Women U19 vs England Women U19 3rd unofficial T20I",
+      "team1": {
+        "name": "India Women U19",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "team2": {
+        "name": "England Women U19 3rd unofficial T20I",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "India Women U19 vs England Women U19 3rd unofficial T20I",
+      "status": "Match Details"
+    },
+    {
       "title": "India A Women vs England A Women 1st unofficial T20I",
       "team1": {
         "name": "India A Women",
@@ -469,45 +365,6 @@
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "score": "India A Women vs England A Women 1st unofficial T20I",
-      "status": "Match Details"
-    },
-    {
-      "title": "3rd Match, Super League, Group B • Nagpur, Vidarbha Cricket Association Ground, Civil Lines Mumbai MUM 188-8 (20) Andhra AP 194-6 (19.4) Andhra won by 4 wkts",
-      "team1": {
-        "name": "3rd Match, Super League, Group B • Nagpur, Vidarbha Cricket Association Ground, Civil Lines Mumbai MUM 188",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "8 (20) Andhra AP 194",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "3rd Match, Super League, Group B • Nagpur, Vidarbha Cricket Association Ground, Civil Lines Mumbai MUM 188-8 (20) Andhra AP 194-6 (19.4) Andhra won by 4 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "2nd Match, Super League, Group A • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Vidarbha VID 179-8 (20) Kerala KER 134 (18.2) Vidarbha won by 45 runs",
-      "team1": {
-        "name": "2nd Match, Super League, Group A • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Vidarbha VID 179",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "8 (20) Kerala KER 134 (18.2) Vidarbha won by 45 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "2nd Match, Super League, Group A • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Vidarbha VID 179-8 (20) Kerala KER 134 (18.2) Vidarbha won by 45 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "18th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 111-3 (9) Bihar Rising BHR 59 (8.1) UP Kings won by 52 runs",
-      "team1": {
-        "name": "18th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 111",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "3 (9) Bihar Rising BHR 59 (8.1) UP Kings won by 52 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "18th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 111-3 (9) Bihar Rising BHR 59 (8.1) UP Kings won by 52 runs",
       "status": "Match Details"
     }
   ]
