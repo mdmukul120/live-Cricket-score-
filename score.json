@@ -1,36 +1,49 @@
 {
   "status": "success",
-  "last_updated": "2026-12-01 19:53:48 UTC",
-  "total_matches": 33,
+  "last_updated": "2026-12-02 15:57:37 UTC",
+  "total_matches": 44,
   "matches": [
     {
-      "title": "GG vs SW - GG won",
+      "title": "DCP vs MIE - MIE opt to bowl",
       "team1": {
-        "name": "GG",
+        "name": "DCP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "SW",
+        "name": "MIE",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "GG vs SW - GG won",
+      "score": "DCP vs MIE - MIE opt to bowl",
       "status": "Match Details"
     },
     {
-      "title": "BAN vs RSA - RSA won",
+      "title": "PUN vs MUM - PUN won",
       "team1": {
-        "name": "BAN",
-        "flag": "https://flagcdn.com/w80/bd.png"
+        "name": "PUN",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
+        "name": "MUM",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "BAN vs RSA - RSA won",
+      "score": "PUN vs MUM - PUN won",
       "status": "Match Details"
     },
     {
-      "title": "AUS vs ENG - Preview",
+      "title": "DV vs ADKR - ADKR won",
+      "team1": {
+        "name": "DV",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "ADKR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "DV vs ADKR - ADKR won",
+      "status": "Match Details"
+    },
+    {
+      "title": "AUS vs ENG - AUS won",
       "team1": {
         "name": "AUS",
         "flag": "https://flagcdn.com/w80/au.png"
@@ -39,46 +52,20 @@
         "name": "ENG",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "AUS vs ENG - Preview",
+      "score": "AUS vs ENG - AUS won",
       "status": "Match Details"
     },
     {
-      "title": "BRD vs KER - Preview",
+      "title": "KER vs BRD - BRD won",
       "team1": {
-        "name": "BRD",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
         "name": "KER",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "BRD vs KER - Preview",
-      "status": "Match Details"
-    },
-    {
-      "title": "NZ vs IND - Draw",
-      "team1": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
       "team2": {
-        "name": "IND",
-        "flag": "https://flagcdn.com/w80/in.png"
+        "name": "BRD",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "NZ vs IND - Draw",
-      "status": "Match Details"
-    },
-    {
-      "title": "New Zealand vs India 2nd Test",
-      "team1": {
-        "name": "New Zealand",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
-        "name": "India 2nd Test",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "New Zealand vs India 2nd Test",
+      "score": "KER vs BRD - BRD won",
       "status": "Match Details"
     },
     {
@@ -121,42 +108,55 @@
       "status": "Match Details"
     },
     {
-      "title": "Abu Dhabi Knight Riders vs Desert Vipers 15th Match",
+      "title": "Desert Vipers vs Abu Dhabi Knight Riders 15th Match",
       "team1": {
-        "name": "Abu Dhabi Knight Riders",
+        "name": "Desert Vipers",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Desert Vipers 15th Match",
+        "name": "Abu Dhabi Knight Riders 15th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Abu Dhabi Knight Riders vs Desert Vipers 15th Match",
+      "score": "Desert Vipers vs Abu Dhabi Knight Riders 15th Match",
       "status": "Match Details"
     },
     {
-      "title": "Dubai Capitals vs MI Emirates 16th Match",
+      "title": "Dubai Capitals vs MI Emirates LIVE 16th Match",
       "team1": {
         "name": "Dubai Capitals",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "MI Emirates 16th Match",
+        "name": "MI Emirates LIVE 16th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Dubai Capitals vs MI Emirates 16th Match",
+      "score": "Dubai Capitals vs MI Emirates LIVE 16th Match",
       "status": "Match Details"
     },
     {
-      "title": "Baroda vs Kerala 5th Match, Super League, Group A",
+      "title": "Abu Dhabi Knight Riders vs Gulf Giants 17th Match",
       "team1": {
-        "name": "Baroda",
+        "name": "Abu Dhabi Knight Riders",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Kerala 5th Match, Super League, Group A",
+        "name": "Gulf Giants 17th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Baroda vs Kerala 5th Match, Super League, Group A",
+      "score": "Abu Dhabi Knight Riders vs Gulf Giants 17th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Kerala vs Baroda 5th Match, Super League, Group A",
+      "team1": {
+        "name": "Kerala",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Baroda 5th Match, Super League, Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Kerala vs Baroda 5th Match, Super League, Group A",
       "status": "Match Details"
     },
     {
@@ -212,29 +212,55 @@
       "status": "Match Details"
     },
     {
-      "title": "Telangana Singhams vs Haryana Phoenix 22nd Match, Group B",
+      "title": "Dolphins vs Boland 17th Match",
       "team1": {
-        "name": "Telangana Singhams",
+        "name": "Dolphins",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Haryana Phoenix 22nd Match, Group B",
+        "name": "Boland 17th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Telangana Singhams vs Haryana Phoenix 22nd Match, Group B",
+      "score": "Dolphins vs Boland 17th Match",
       "status": "Match Details"
     },
     {
-      "title": "UP Kings vs Andhra Warriors 23rd Match, Group B",
+      "title": "Knights vs Warriors 18th Match",
       "team1": {
-        "name": "UP Kings",
+        "name": "Knights",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Andhra Warriors 23rd Match, Group B",
+        "name": "Warriors 18th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "UP Kings vs Andhra Warriors 23rd Match, Group B",
+      "score": "Knights vs Warriors 18th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Titans vs Lions 19th Match",
+      "team1": {
+        "name": "Titans",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Lions 19th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Titans vs Lions 19th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab Titans vs Delhi Royals 1st Match",
+      "team1": {
+        "name": "Punjab Titans",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Delhi Royals 1st Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab Titans vs Delhi Royals 1st Match",
       "status": "Match Details"
     },
     {
@@ -290,55 +316,133 @@
       "status": "Match Details"
     },
     {
-      "title": "Chandigarh Royal Strikers vs UP Kings 28th Match, Group B",
+      "title": "UP Kings vs Chandigarh Royal Strikers 28th Match, Group B",
       "team1": {
-        "name": "Chandigarh Royal Strikers",
+        "name": "UP Kings",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "UP Kings 28th Match, Group B",
+        "name": "Chandigarh Royal Strikers 28th Match, Group B",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Chandigarh Royal Strikers vs UP Kings 28th Match, Group B",
+      "score": "UP Kings vs Chandigarh Royal Strikers 28th Match, Group B",
       "status": "Match Details"
     },
     {
-      "title": "TBC vs TBC 29th Match, Super 16 (B1 V B3)",
+      "title": "UP Kings vs Telangana Singhams 29th Match, Super 16 (B1 V B3)",
       "team1": {
-        "name": "TBC",
+        "name": "UP Kings",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "TBC 29th Match, Super 16 (B1 V B3)",
+        "name": "Telangana Singhams 29th Match, Super 16 (B1 V B3)",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "TBC vs TBC 29th Match, Super 16 (B1 V B3)",
+      "score": "UP Kings vs Telangana Singhams 29th Match, Super 16 (B1 V B3)",
       "status": "Match Details"
     },
     {
-      "title": "Canterbury vs Auckland 6th Match",
+      "title": "Andhra Warriors vs Chandigarh Royal Strikers 30th Match, Super 16 (B2 V B4)",
       "team1": {
-        "name": "Canterbury",
+        "name": "Andhra Warriors",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Auckland 6th Match",
+        "name": "Chandigarh Royal Strikers 30th Match, Super 16 (B2 V B4)",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Canterbury vs Auckland 6th Match",
+      "score": "Andhra Warriors vs Chandigarh Royal Strikers 30th Match, Super 16 (B2 V B4)",
       "status": "Match Details"
     },
     {
-      "title": "Melbourne Renegades Women vs Brisbane Heat Women Knockout",
+      "title": "WB Maa Dugga Warriors vs OD Kalinga Knights 31st Match, Group C",
       "team1": {
-        "name": "Melbourne Renegades Women",
+        "name": "WB Maa Dugga Warriors",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Brisbane Heat Women Knockout",
+        "name": "OD Kalinga Knights 31st Match, Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "WB Maa Dugga Warriors vs OD Kalinga Knights 31st Match, Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Gujarat Gladiators vs Assam Rhinos 32nd Match, Group C",
+      "team1": {
+        "name": "Gujarat Gladiators",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Assam Rhinos 32nd Match, Group C",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "Gujarat Gladiators vs Assam Rhinos 32nd Match, Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "UP Purvanchal vs Himachal Titans 33rd Match, Group C",
+      "team1": {
+        "name": "UP Purvanchal",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Himachal Titans 33rd Match, Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "UP Purvanchal vs Himachal Titans 33rd Match, Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "New South Wales vs Western Australia 16th Match",
+      "team1": {
+        "name": "New South Wales",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Western Australia 16th Match",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "New South Wales vs Western Australia 16th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Victoria vs Queensland 17th Match",
+      "team1": {
+        "name": "Victoria",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Queensland 17th Match",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "Victoria vs Queensland 17th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "South Australia vs Tasmania 18th Match",
+      "team1": {
+        "name": "South Australia",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "Tasmania 18th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "South Australia vs Tasmania 18th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Perth Scorchers Women vs Brisbane Heat Women Challenger",
+      "team1": {
+        "name": "Perth Scorchers Women",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Brisbane Heat Women Challenger",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "Melbourne Renegades Women vs Brisbane Heat Women Knockout",
+      "score": "Perth Scorchers Women vs Brisbane Heat Women Challenger",
       "status": "Match Details"
     },
     {
@@ -355,81 +459,120 @@
       "status": "Match Details"
     },
     {
-      "title": "1st ODI • East London, Buffalo Park Bangladesh BAN 245 (49.3) South Africa RSA 249-4 (36.5) South Africa won by 6 wkts",
+      "title": "India Women U19 vs England Women U19 4th unofficial T20I",
       "team1": {
-        "name": "1st ODI • East London, Buffalo Park Bangladesh BAN 245 (49.3) South Africa RSA 249",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "4 (36.5) South Africa won by 6 wkts",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "1st ODI • East London, Buffalo Park Bangladesh BAN 245 (49.3) South Africa RSA 249-4 (36.5) South Africa won by 6 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "14th Match • Sharjah, Sharjah Cricket Stadium Gulf Giants GG 203-6 (20) Sharjah Warriorz SW 153-9 (20) Gulf Giants won by 50 runs",
-      "team1": {
-        "name": "14th Match • Sharjah, Sharjah Cricket Stadium Gulf Giants GG 203",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "6 (20) Sharjah Warriorz SW 153",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "14th Match • Sharjah, Sharjah Cricket Stadium Gulf Giants GG 203-6 (20) Sharjah Warriorz SW 153-9 (20) Gulf Giants won by 50 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "1st Unofficial ODI • Pietermaritzburg, City Oval South Africa A RSAA 282-6 (50) England Lions ENGA 283-9 (49) England Lions won by 1 wkt",
-      "team1": {
-        "name": "1st Unofficial ODI • Pietermaritzburg, City Oval South Africa A RSAA 282",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "6 (50) England Lions ENGA 283",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "1st Unofficial ODI • Pietermaritzburg, City Oval South Africa A RSAA 282-6 (50) England Lions ENGA 283-9 (49) England Lions won by 1 wkt",
-      "status": "Match Details"
-    },
-    {
-      "title": "25th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 47-7 (9) Telangana Singhams TGS 49-2 (3.2) Telangana Singhams won by 8 wkts",
-      "team1": {
-        "name": "25th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 47",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "7 (9) Telangana Singhams TGS 49",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "25th Match, Group B • Bengaluru, Acharya Stadium Andaman Admirals AMA 47-7 (9) Telangana Singhams TGS 49-2 (3.2) Telangana Singhams won by 8 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "24th Match, Group B • Bengaluru, Acharya Stadium Chandigarh Royal Strikers CRS 76-5 (9) Bihar Rising BHR 71-7 (9) Chandigarh Royal Strikers won by 5 runs",
-      "team1": {
-        "name": "24th Match, Group B • Bengaluru, Acharya Stadium Chandigarh Royal Strikers CRS 76",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "5 (9) Bihar Rising BHR 71",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "24th Match, Group B • Bengaluru, Acharya Stadium Chandigarh Royal Strikers CRS 76-5 (9) Bihar Rising BHR 71-7 (9) Chandigarh Royal Strikers won by 5 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "3rd unofficial T20I • Surat, CB Patel International Cricket Stadium India Women U19 INDWU19 207-5 (20) England Women U19 ENGWU19 131 (17) India Women U19 won by 76 runs",
-      "team1": {
-        "name": "3rd unofficial T20I • Surat, CB Patel International Cricket Stadium India Women U19 INDWU19 207",
+        "name": "India Women U19",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "5 (20) England Women U19 ENGWU19 131 (17) India Women U19 won by 76 runs",
+        "name": "England Women U19 4th unofficial T20I",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "India Women U19 vs England Women U19 4th unofficial T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "India A Women vs England A Women 2nd unofficial T20I",
+      "team1": {
+        "name": "India A Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "3rd unofficial T20I • Surat, CB Patel International Cricket Stadium India Women U19 INDWU19 207-5 (20) England Women U19 ENGWU19 131 (17) India Women U19 won by 76 runs",
+      "team2": {
+        "name": "England A Women 2nd unofficial T20I",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "India A Women vs England A Women 2nd unofficial T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "5th T20I • Canberra, Manuka Oval Australia AUS 164 (19.4) England ENG 131 (19.2) Australia won by 33 runs",
+      "team1": {
+        "name": "5th T20I • Canberra, Manuka Oval Australia AUS 164 (19.4) England ENG 131 (19.2) Australia won by 33 runs",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "Team 2",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "5th T20I • Canberra, Manuka Oval Australia AUS 164 (19.4) England ENG 131 (19.2) Australia won by 33 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "15th Match • Abu Dhabi, Zayed Cricket Stadium Desert Vipers DV 138-8 (20) Abu Dhabi Knight Riders ADKR 139-4 (18.5) Abu Dhabi Knight Riders won by 6 wkts",
+      "team1": {
+        "name": "15th Match • Abu Dhabi, Zayed Cricket Stadium Desert Vipers DV 138",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "8 (20) Abu Dhabi Knight Riders ADKR 139",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "15th Match • Abu Dhabi, Zayed Cricket Stadium Desert Vipers DV 138-8 (20) Abu Dhabi Knight Riders ADKR 139-4 (18.5) Abu Dhabi Knight Riders won by 6 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "7th Match, Super League, Group A • Nagpur, Vidarbha Cricket Association Ground, Civil Lines Delhi DEL 182-6 (20) Vidarbha VID 183-5 (18.5) Vidarbha won by 5 wkts",
+      "team1": {
+        "name": "7th Match, Super League, Group A • Nagpur, Vidarbha Cricket Association Ground, Civil Lines Delhi DEL 182",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "6 (20) Vidarbha VID 183",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "7th Match, Super League, Group A • Nagpur, Vidarbha Cricket Association Ground, Civil Lines Delhi DEL 182-6 (20) Vidarbha VID 183-5 (18.5) Vidarbha won by 5 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "8th Match, Super League, Group B • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Punjab PUN 326-7 (20) Mumbai MUM 256 (19.2) Punjab won by 70 runs",
+      "team1": {
+        "name": "8th Match, Super League, Group B • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Punjab PUN 326",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "7 (20) Mumbai MUM 256 (19.2) Punjab won by 70 runs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "8th Match, Super League, Group B • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Punjab PUN 326-7 (20) Mumbai MUM 256 (19.2) Punjab won by 70 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "28th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 76-7 (9) Chandigarh Royal Strikers CRS 62-9 (9) UP Kings won by 14 runs",
+      "team1": {
+        "name": "28th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 76",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "7 (9) Chandigarh Royal Strikers CRS 62",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "28th Match, Group B • Bengaluru, Acharya Stadium UP Kings UPK 76-7 (9) Chandigarh Royal Strikers CRS 62-9 (9) UP Kings won by 14 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "27th Match, Group B • Bengaluru, Acharya Stadium Andhra Warriors ANDW 83-5 (9) Haryana Phoenix HYP 79-8 (9) Andhra Warriors won by 4 runs",
+      "team1": {
+        "name": "27th Match, Group B • Bengaluru, Acharya Stadium Andhra Warriors ANDW 83",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "5 (9) Haryana Phoenix HYP 79",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "27th Match, Group B • Bengaluru, Acharya Stadium Andhra Warriors ANDW 83-5 (9) Haryana Phoenix HYP 79-8 (9) Andhra Warriors won by 4 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "26th Match, Group B • Bengaluru, Acharya Stadium Bihar Rising BHR 93-7 (9) JK Northern Warriors JKNW 45 (7.4) Bihar Rising won by 48 runs",
+      "team1": {
+        "name": "26th Match, Group B • Bengaluru, Acharya Stadium Bihar Rising BHR 93",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "7 (9) JK Northern Warriors JKNW 45 (7.4) Bihar Rising won by 48 runs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "26th Match, Group B • Bengaluru, Acharya Stadium Bihar Rising BHR 93-7 (9) JK Northern Warriors JKNW 45 (7.4) Bihar Rising won by 48 runs",
       "status": "Match Details"
     }
   ]
