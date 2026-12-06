@@ -1,34 +1,8 @@
 {
   "status": "success",
-  "last_updated": "2026-12-05 23:56:47 UTC",
-  "total_matches": 41,
+  "last_updated": "2026-12-06 07:11:21 UTC",
+  "total_matches": 44,
   "matches": [
-    {
-      "title": "ADKR vs GG - GG won",
-      "team1": {
-        "name": "ADKR",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "GG",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "ADKR vs GG - GG won",
-      "status": "Match Details"
-    },
-    {
-      "title": "PRSW vs SYSW - SYSW won",
-      "team1": {
-        "name": "PRSW",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "SYSW",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "PRSW vs SYSW - SYSW won",
-      "status": "Match Details"
-    },
     {
       "title": "MIE vs SW - Preview",
       "team1": {
@@ -56,29 +30,42 @@
       "status": "Match Details"
     },
     {
-      "title": "NSW vs WA - Lead by 61",
+      "title": "ADKR vs GG - GG won",
       "team1": {
-        "name": "NSW",
+        "name": "ADKR",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "WA",
+        "name": "GG",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "NSW vs WA - Lead by 61",
+      "score": "ADKR vs GG - GG won",
       "status": "Match Details"
     },
     {
-      "title": "Bhutan vs Bahrain 3rd Match",
+      "title": "PRSW vs SYSW - SYSW won",
       "team1": {
-        "name": "Bhutan",
+        "name": "PRSW",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Bahrain 3rd Match",
+        "name": "SYSW",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Bhutan vs Bahrain 3rd Match",
+      "score": "PRSW vs SYSW - SYSW won",
+      "status": "Match Details"
+    },
+    {
+      "title": "RSA vs BAN - RSA won",
+      "team1": {
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "BAN",
+        "flag": "https://flagcdn.com/w80/bd.png"
+      },
+      "score": "RSA vs BAN - RSA won",
       "status": "Match Details"
     },
     {
@@ -92,6 +79,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Nepal A vs Thailand 4th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Bahrain vs Maldives 5th Match",
+      "team1": {
+        "name": "Bahrain",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Maldives 5th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Bahrain vs Maldives 5th Match",
       "status": "Match Details"
     },
     {
@@ -134,16 +134,42 @@
       "status": "Match Details"
     },
     {
-      "title": "Italy vs Namibia 6th Match",
+      "title": "Namibia vs Italy LIVE 6th Match",
       "team1": {
-        "name": "Italy",
+        "name": "Namibia",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Namibia 6th Match",
+        "name": "Italy LIVE 6th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Italy vs Namibia 6th Match",
+      "score": "Namibia vs Italy LIVE 6th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Kuwait vs Jersey 7th Match",
+      "team1": {
+        "name": "Kuwait",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Jersey 7th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Kuwait vs Jersey 7th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Canada vs United Arab Emirates 8th Match",
+      "team1": {
+        "name": "Canada",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "United Arab Emirates 8th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Canada vs United Arab Emirates 8th Match",
       "status": "Match Details"
     },
     {
@@ -303,16 +329,16 @@
       "status": "Match Details"
     },
     {
-      "title": "New South Wales vs Western Australia LIVE 16th Match",
+      "title": "New South Wales vs Western Australia 16th Match",
       "team1": {
         "name": "New South Wales",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Western Australia LIVE 16th Match",
+        "name": "Western Australia 16th Match",
         "flag": "https://flagcdn.com/w80/au.png"
       },
-      "score": "New South Wales vs Western Australia LIVE 16th Match",
+      "score": "New South Wales vs Western Australia 16th Match",
       "status": "Match Details"
     },
     {
@@ -524,16 +550,29 @@
       "status": "Match Details"
     },
     {
-      "title": "19th Match • Abu Dhabi, Zayed Cricket Stadium Abu Dhabi Knight Riders ADKR 177-8 (20) Gulf Giants GG 178-4 (19.1) Gulf Giants won by 6 wkts",
+      "title": "18th Match • Adelaide, Adelaide Oval South Australia SAUS 277 & 256 Tasmania TAS 221 & 173 South Australia won by 139 runs",
       "team1": {
-        "name": "19th Match • Abu Dhabi, Zayed Cricket Stadium Abu Dhabi Knight Riders ADKR 177",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "18th Match • Adelaide, Adelaide Oval South Australia SAUS 277 & 256 Tasmania TAS 221 & 173 South Australia won by 139 runs",
+        "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "8 (20) Gulf Giants GG 178",
+        "name": "Team 2",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "19th Match • Abu Dhabi, Zayed Cricket Stadium Abu Dhabi Knight Riders ADKR 177-8 (20) Gulf Giants GG 178-4 (19.1) Gulf Giants won by 6 wkts",
+      "score": "18th Match • Adelaide, Adelaide Oval South Australia SAUS 277 & 256 Tasmania TAS 221 & 173 South Australia won by 139 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "16th Match • Sydney, Sydney Cricket Ground New South Wales NSW 405 & 136 Western Australia WA 451 & 91-1 Western Australia won by 9 wkts",
+      "team1": {
+        "name": "16th Match • Sydney, Sydney Cricket Ground New South Wales NSW 405 & 136 Western Australia WA 451 & 91",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "1 Western Australia won by 9 wkts",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "16th Match • Sydney, Sydney Cricket Ground New South Wales NSW 405 & 136 Western Australia WA 451 & 91-1 Western Australia won by 9 wkts",
       "status": "Match Details"
     }
   ]
