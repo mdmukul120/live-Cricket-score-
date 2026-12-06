@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-06 16:25:20 UTC",
-  "total_matches": 52,
+  "last_updated": "2026-12-06 22:52:41 UTC",
+  "total_matches": 41,
   "matches": [
     {
-      "title": "DCP vs DV - Need 150 to win",
+      "title": "DCP vs DV - DCP won",
       "team1": {
         "name": "DCP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -13,7 +13,7 @@
         "name": "DV",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "DCP vs DV - Need 150 to win",
+      "score": "DCP vs DV - DCP won",
       "status": "Match Details"
     },
     {
@@ -160,19 +160,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Abu Dhabi Knight Riders vs Gulf Giants 19th Match",
-      "team1": {
-        "name": "Abu Dhabi Knight Riders",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Gulf Giants 19th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Abu Dhabi Knight Riders vs Gulf Giants 19th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "Sharjah Warriorz vs MI Emirates 20th Match",
       "team1": {
         "name": "Sharjah Warriorz",
@@ -186,16 +173,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Dubai Capitals vs Desert Vipers LIVE 21st Match",
+      "title": "Dubai Capitals vs Desert Vipers 21st Match",
       "team1": {
         "name": "Dubai Capitals",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Desert Vipers LIVE 21st Match",
+        "name": "Desert Vipers 21st Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Dubai Capitals vs Desert Vipers LIVE 21st Match",
+      "score": "Dubai Capitals vs Desert Vipers 21st Match",
       "status": "Match Details"
     },
     {
@@ -329,19 +316,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Central Districts vs Otago 9th Match",
-      "team1": {
-        "name": "Central Districts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Otago 9th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Central Districts vs Otago 9th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "Auckland vs Wellington 7th Match",
       "team1": {
         "name": "Auckland",
@@ -368,29 +342,16 @@
       "status": "Match Details"
     },
     {
-      "title": "UP Purvanchal vs OD Kalinga Knights 40th Match, Group C",
+      "title": "Central Districts vs Otago 9th Match",
       "team1": {
-        "name": "UP Purvanchal",
+        "name": "Central Districts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "OD Kalinga Knights 40th Match, Group C",
+        "name": "Otago 9th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "UP Purvanchal vs OD Kalinga Knights 40th Match, Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Assam Rhinos vs Chola Kings Tamilnadu 41st Match, Group C",
-      "team1": {
-        "name": "Assam Rhinos",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "Chola Kings Tamilnadu 41st Match, Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Assam Rhinos vs Chola Kings Tamilnadu 41st Match, Group C",
+      "score": "Central Districts vs Otago 9th Match",
       "status": "Match Details"
     },
     {
@@ -433,16 +394,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Himachal Titans vs WB Maa Dugga Warriors LIVE 45th Match, Group C",
+      "title": "Himachal Titans vs WB Maa Dugga Warriors 45th Match, Group C",
       "team1": {
         "name": "Himachal Titans",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "WB Maa Dugga Warriors LIVE 45th Match, Group C",
+        "name": "WB Maa Dugga Warriors 45th Match, Group C",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Himachal Titans vs WB Maa Dugga Warriors LIVE 45th Match, Group C",
+      "score": "Himachal Titans vs WB Maa Dugga Warriors 45th Match, Group C",
       "status": "Match Details"
     },
     {
@@ -498,19 +459,6 @@
       "status": "Match Details"
     },
     {
-      "title": "New South Wales vs Western Australia 16th Match",
-      "team1": {
-        "name": "New South Wales",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Western Australia 16th Match",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "score": "New South Wales vs Western Australia 16th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "Victoria vs Queensland 17th Match",
       "team1": {
         "name": "Victoria",
@@ -521,6 +469,19 @@
         "flag": "https://flagcdn.com/w80/lk.png"
       },
       "score": "Victoria vs Queensland 17th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "New South Wales vs Western Australia 16th Match",
+      "team1": {
+        "name": "New South Wales",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Western Australia 16th Match",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "New South Wales vs Western Australia 16th Match",
       "status": "Match Details"
     },
     {
@@ -550,133 +511,29 @@
       "status": "Match Details"
     },
     {
-      "title": "20th Match • Abu Dhabi, Zayed Cricket Stadium Sharjah Warriorz SW 168-7 (20) MI Emirates MIE 169-4 (19.2) MI Emirates won by 6 wkts",
+      "title": "21st Match • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 154-6 (20) Desert Vipers DV 150-8 (20) Dubai Capitals won by 4 runs",
       "team1": {
-        "name": "20th Match • Abu Dhabi, Zayed Cricket Stadium Sharjah Warriorz SW 168",
+        "name": "21st Match • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 154",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "7 (20) MI Emirates MIE 169",
+        "name": "6 (20) Desert Vipers DV 150",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "20th Match • Abu Dhabi, Zayed Cricket Stadium Sharjah Warriorz SW 168-7 (20) MI Emirates MIE 169-4 (19.2) MI Emirates won by 6 wkts",
+      "score": "21st Match • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 154-6 (20) Desert Vipers DV 150-8 (20) Dubai Capitals won by 4 runs",
       "status": "Match Details"
     },
     {
-      "title": "Final • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Andhra AP 150 (20) Baroda BRD 154-3 (17) Baroda won by 7 wkts",
+      "title": "45th Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 65 (8.5) WB Maa Dugga Warriors WBMW 66-3 (6.1) WB Maa Dugga Warriors won by 7 wkts",
       "team1": {
-        "name": "Final • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Andhra AP 150 (20) Baroda BRD 154",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "3 (17) Baroda won by 7 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Final • Nagpur, Vidarbha Cricket Association Stadium, Jamtha Andhra AP 150 (20) Baroda BRD 154-3 (17) Baroda won by 7 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "3rd Unofficial ODI • Paarl, Boland Park South Africa A RSAA 319-8 (50) England Lions ENGA 320-4 (50) England Lions won by 6 wkts",
-      "team1": {
-        "name": "3rd Unofficial ODI • Paarl, Boland Park South Africa A RSAA 319",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "8 (50) England Lions ENGA 320",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "3rd Unofficial ODI • Paarl, Boland Park South Africa A RSAA 319-8 (50) England Lions ENGA 320-4 (50) England Lions won by 6 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "17th Match • Durban, Kingsmead Boland BOL 472-5 d Dolphins DOL 248 & 201 (f/o) Boland won by an innings and 23 runs",
-      "team1": {
-        "name": "17th Match • Durban, Kingsmead Boland BOL 472",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "5 d Dolphins DOL 248 & 201 (f/o) Boland won by an innings and 23 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "17th Match • Durban, Kingsmead Boland BOL 472-5 d Dolphins DOL 248 & 201 (f/o) Boland won by an innings and 23 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "18th Match • Bloemfontein, Mangaung Oval Knights KNG 274 & 341-9 d Warriors WAR 215 & 252 Knights won by 148 runs",
-      "team1": {
-        "name": "18th Match • Bloemfontein, Mangaung Oval Knights KNG 274 & 341",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "9 d Warriors WAR 215 & 252 Knights won by 148 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "18th Match • Bloemfontein, Mangaung Oval Knights KNG 274 & 341-9 d Warriors WAR 215 & 252 Knights won by 148 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "7th Match • Nairobi, Gymkhana Club Ground Haryana Warriors HW 112-7 (15) Nairobi Lions NL 115-4 (12.5) Nairobi Lions won by 6 wkts",
-      "team1": {
-        "name": "7th Match • Nairobi, Gymkhana Club Ground Haryana Warriors HW 112",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "7 (15) Nairobi Lions NL 115",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "7th Match • Nairobi, Gymkhana Club Ground Haryana Warriors HW 112-7 (15) Nairobi Lions NL 115-4 (12.5) Nairobi Lions won by 6 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "6th Match • Nairobi, Gymkhana Club Ground London Giants LG 154-8 (15) Meru Thunders MT 155-3 (14.3) Meru Thunders won by 7 wkts",
-      "team1": {
-        "name": "6th Match • Nairobi, Gymkhana Club Ground London Giants LG 154",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "8 (15) Meru Thunders MT 155",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "6th Match • Nairobi, Gymkhana Club Ground London Giants LG 154-8 (15) Meru Thunders MT 155-3 (14.3) Meru Thunders won by 7 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "44th Match, Group C • Bengaluru, Acharya Stadium Delhi Dare Strikers DDS 88-7 (9) Assam Rhinos ASR 44-8 (9) Delhi Dare Strikers won by 44 runs",
-      "team1": {
-        "name": "44th Match, Group C • Bengaluru, Acharya Stadium Delhi Dare Strikers DDS 88",
+        "name": "45th Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 65 (8.5) WB Maa Dugga Warriors WBMW 66",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "7 (9) Assam Rhinos ASR 44",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "44th Match, Group C • Bengaluru, Acharya Stadium Delhi Dare Strikers DDS 88-7 (9) Assam Rhinos ASR 44-8 (9) Delhi Dare Strikers won by 44 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "43rd Match, Group C • Bengaluru, Acharya Stadium Chola Kings Tamilnadu CKT 77-7 (9) OD Kalinga Knights ODK 78-8 (9) OD Kalinga Knights won by 2 wkts",
-      "team1": {
-        "name": "43rd Match, Group C • Bengaluru, Acharya Stadium Chola Kings Tamilnadu CKT 77",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "7 (9) OD Kalinga Knights ODK 78",
+        "name": "3 (6.1) WB Maa Dugga Warriors won by 7 wkts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "43rd Match, Group C • Bengaluru, Acharya Stadium Chola Kings Tamilnadu CKT 77-7 (9) OD Kalinga Knights ODK 78-8 (9) OD Kalinga Knights won by 2 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "42nd Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 70-9 (9) Delhi Dare Strikers DDS 61 (8.5) Himachal Titans won by 9 runs",
-      "team1": {
-        "name": "42nd Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 70",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "9 (9) Delhi Dare Strikers DDS 61 (8.5) Himachal Titans won by 9 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "42nd Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 70-9 (9) Delhi Dare Strikers DDS 61 (8.5) Himachal Titans won by 9 runs",
+      "score": "45th Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 65 (8.5) WB Maa Dugga Warriors WBMW 66-3 (6.1) WB Maa Dugga Warriors won by 7 wkts",
       "status": "Match Details"
     }
   ]
