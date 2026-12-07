@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-06 22:52:41 UTC",
-  "total_matches": 41,
+  "last_updated": "2026-12-07 03:59:28 UTC",
+  "total_matches": 40,
   "matches": [
+    {
+      "title": "RSA vs BAN - Preview",
+      "team1": {
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "BAN",
+        "flag": "https://flagcdn.com/w80/bd.png"
+      },
+      "score": "RSA vs BAN - Preview",
+      "status": "Match Details"
+    },
     {
       "title": "DCP vs DV - DCP won",
       "team1": {
@@ -14,6 +27,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "DCP vs DV - DCP won",
+      "status": "Match Details"
+    },
+    {
+      "title": "GG vs MIE - Preview",
+      "team1": {
+        "name": "GG",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "MIE",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "GG vs MIE - Preview",
       "status": "Match Details"
     },
     {
@@ -30,19 +56,6 @@
       "status": "Match Details"
     },
     {
-      "title": "RSA vs BAN - Preview",
-      "team1": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "BAN",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "score": "RSA vs BAN - Preview",
-      "status": "Match Details"
-    },
-    {
       "title": "AP vs BRD - BRD won",
       "team1": {
         "name": "AP",
@@ -53,19 +66,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "AP vs BRD - BRD won",
-      "status": "Match Details"
-    },
-    {
-      "title": "PRSW vs SYSW - SYSW won",
-      "team1": {
-        "name": "PRSW",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "SYSW",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "PRSW vs SYSW - SYSW won",
       "status": "Match Details"
     },
     {
@@ -134,29 +134,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Kuwait vs Jersey 7th Match",
+      "title": "Kuwait vs Jersey LIVE 7th Match",
       "team1": {
         "name": "Kuwait",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Jersey 7th Match",
+        "name": "Jersey LIVE 7th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Kuwait vs Jersey 7th Match",
+      "score": "Kuwait vs Jersey LIVE 7th Match",
       "status": "Match Details"
     },
     {
-      "title": "Canada vs United Arab Emirates 8th Match",
+      "title": "United Arab Emirates vs Canada LIVE 8th Match",
       "team1": {
-        "name": "Canada",
+        "name": "United Arab Emirates",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "United Arab Emirates 8th Match",
+        "name": "Canada LIVE 8th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Canada vs United Arab Emirates 8th Match",
+      "score": "United Arab Emirates vs Canada LIVE 8th Match",
       "status": "Match Details"
     },
     {
@@ -329,29 +329,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Northern Districts vs Canterbury 8th Match",
+      "title": "Northern Districts vs Canterbury LIVE 8th Match",
       "team1": {
         "name": "Northern Districts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Canterbury 8th Match",
+        "name": "Canterbury LIVE 8th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Northern Districts vs Canterbury 8th Match",
+      "score": "Northern Districts vs Canterbury LIVE 8th Match",
       "status": "Match Details"
     },
     {
-      "title": "Central Districts vs Otago 9th Match",
+      "title": "Central Districts vs Otago LIVE 9th Match",
       "team1": {
         "name": "Central Districts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Otago 9th Match",
+        "name": "Otago LIVE 9th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Central Districts vs Otago 9th Match",
+      "score": "Central Districts vs Otago LIVE 9th Match",
       "status": "Match Details"
     },
     {
@@ -459,19 +459,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Victoria vs Queensland 17th Match",
-      "team1": {
-        "name": "Victoria",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Queensland 17th Match",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "Victoria vs Queensland 17th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "New South Wales vs Western Australia 16th Match",
       "team1": {
         "name": "New South Wales",
@@ -482,6 +469,19 @@
         "flag": "https://flagcdn.com/w80/au.png"
       },
       "score": "New South Wales vs Western Australia 16th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Victoria vs Queensland 17th Match",
+      "team1": {
+        "name": "Victoria",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Queensland 17th Match",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "Victoria vs Queensland 17th Match",
       "status": "Match Details"
     },
     {
@@ -511,29 +511,16 @@
       "status": "Match Details"
     },
     {
-      "title": "21st Match • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 154-6 (20) Desert Vipers DV 150-8 (20) Dubai Capitals won by 4 runs",
+      "title": "India A Women vs England A Women 1st unofficial ODI",
       "team1": {
-        "name": "21st Match • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 154",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "India A Women",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "6 (20) Desert Vipers DV 150",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "21st Match • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 154-6 (20) Desert Vipers DV 150-8 (20) Dubai Capitals won by 4 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "45th Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 65 (8.5) WB Maa Dugga Warriors WBMW 66-3 (6.1) WB Maa Dugga Warriors won by 7 wkts",
-      "team1": {
-        "name": "45th Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 65 (8.5) WB Maa Dugga Warriors WBMW 66",
+        "name": "England A Women 1st unofficial ODI",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "team2": {
-        "name": "3 (6.1) WB Maa Dugga Warriors won by 7 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "45th Match, Group C • Bengaluru, Acharya Stadium Himachal Titans HCT 65 (8.5) WB Maa Dugga Warriors WBMW 66-3 (6.1) WB Maa Dugga Warriors won by 7 wkts",
+      "score": "India A Women vs England A Women 1st unofficial ODI",
       "status": "Match Details"
     }
   ]
