@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-07 15:01:46 UTC",
-  "total_matches": 39,
+  "last_updated": "2026-12-08 04:16:19 UTC",
+  "total_matches": 36,
   "matches": [
     {
-      "title": "BAN vs RSA - BAN opt to bat",
+      "title": "BAN vs RSA - RSA won",
       "team1": {
         "name": "BAN",
         "flag": "https://flagcdn.com/w80/bd.png"
@@ -13,11 +13,11 @@
         "name": "RSA",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "BAN vs RSA - BAN opt to bat",
+      "score": "BAN vs RSA - RSA won",
       "status": "Match Details"
     },
     {
-      "title": "MIE vs GG - GG opt to bowl",
+      "title": "MIE vs GG - GG won",
       "team1": {
         "name": "MIE",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -26,20 +26,33 @@
         "name": "GG",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MIE vs GG - GG opt to bowl",
+      "score": "MIE vs GG - GG won",
       "status": "Match Details"
     },
     {
-      "title": "INDWA vs ENGAW - Preview",
+      "title": "ENGAW vs INDWA - INDWA opt to bowl",
       "team1": {
-        "name": "INDWA",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
         "name": "ENGAW",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "INDWA vs ENGAW - Preview",
+      "team2": {
+        "name": "INDWA",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "ENGAW vs INDWA - INDWA opt to bowl",
+      "status": "Match Details"
+    },
+    {
+      "title": "AUS vs NZ - Preview",
+      "team1": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "AUS vs NZ - Preview",
       "status": "Match Details"
     },
     {
@@ -56,29 +69,29 @@
       "status": "Match Details"
     },
     {
-      "title": "AP vs BRD - BRD won",
+      "title": "Australia vs New Zealand 1st Test",
       "team1": {
-        "name": "AP",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "Australia",
+        "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "BRD",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "New Zealand 1st Test",
+        "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "AP vs BRD - BRD won",
+      "score": "Australia vs New Zealand 1st Test",
       "status": "Match Details"
     },
     {
-      "title": "Bangladesh vs South Africa LIVE 3rd ODI",
+      "title": "Bangladesh vs South Africa 3rd ODI",
       "team1": {
         "name": "Bangladesh",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
       "team2": {
-        "name": "South Africa LIVE 3rd ODI",
+        "name": "South Africa 3rd ODI",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "Bangladesh vs South Africa LIVE 3rd ODI",
+      "score": "Bangladesh vs South Africa 3rd ODI",
       "status": "Match Details"
     },
     {
@@ -134,6 +147,19 @@
       "status": "Match Details"
     },
     {
+      "title": "Bahrain vs Thailand 9th Match",
+      "team1": {
+        "name": "Bahrain",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Thailand 9th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Bahrain vs Thailand 9th Match",
+      "status": "Match Details"
+    },
+    {
       "title": "Kuwait vs Jersey 7th Match",
       "team1": {
         "name": "Kuwait",
@@ -160,29 +186,42 @@
       "status": "Match Details"
     },
     {
-      "title": "Dubai Capitals vs Desert Vipers 21st Match",
+      "title": "Canada vs Italy 9th Match",
       "team1": {
-        "name": "Dubai Capitals",
+        "name": "Canada",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Desert Vipers 21st Match",
+        "name": "Italy 9th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Dubai Capitals vs Desert Vipers 21st Match",
+      "score": "Canada vs Italy 9th Match",
       "status": "Match Details"
     },
     {
-      "title": "MI Emirates vs Gulf Giants LIVE 22nd Match",
+      "title": "Jersey vs Uganda 10th Match",
+      "team1": {
+        "name": "Jersey",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uganda 10th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Jersey vs Uganda 10th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "MI Emirates vs Gulf Giants 22nd Match",
       "team1": {
         "name": "MI Emirates",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Gulf Giants LIVE 22nd Match",
+        "name": "Gulf Giants 22nd Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MI Emirates vs Gulf Giants LIVE 22nd Match",
+      "score": "MI Emirates vs Gulf Giants 22nd Match",
       "status": "Match Details"
     },
     {
@@ -196,19 +235,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Dubai Capitals vs Sharjah Warriorz 23rd Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "South Africa A vs England Lions 3rd Unofficial ODI",
-      "team1": {
-        "name": "South Africa A",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "England Lions 3rd Unofficial ODI",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "South Africa A vs England Lions 3rd Unofficial ODI",
       "status": "Match Details"
     },
     {
@@ -264,71 +290,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Auckland vs Wellington 7th Match",
-      "team1": {
-        "name": "Auckland",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Wellington 7th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Auckland vs Wellington 7th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Northern Districts vs Canterbury 8th Match",
-      "team1": {
-        "name": "Northern Districts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Canterbury 8th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Northern Districts vs Canterbury 8th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Central Districts vs Otago 9th Match",
-      "team1": {
-        "name": "Central Districts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Otago 9th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Central Districts vs Otago 9th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Delhi Dare Strikers vs Assam Rhinos 44th Match, Group C",
-      "team1": {
-        "name": "Delhi Dare Strikers",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Assam Rhinos 44th Match, Group C",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Delhi Dare Strikers vs Assam Rhinos 44th Match, Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Himachal Titans vs WB Maa Dugga Warriors 45th Match, Group C",
-      "team1": {
-        "name": "Himachal Titans",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "WB Maa Dugga Warriors 45th Match, Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Himachal Titans vs WB Maa Dugga Warriors 45th Match, Group C",
-      "status": "Match Details"
-    },
-    {
       "title": "UP Purvanchal vs Gujarat Badgers 46th Match, Group C",
       "team1": {
         "name": "UP Purvanchal",
@@ -355,16 +316,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Himachal Titans vs Assam Rhinos LIVE 48th Match, Group C",
+      "title": "Himachal Titans vs Assam Rhinos 48th Match, Group C",
       "team1": {
         "name": "Himachal Titans",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Assam Rhinos LIVE 48th Match, Group C",
+        "name": "Assam Rhinos 48th Match, Group C",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "Himachal Titans vs Assam Rhinos LIVE 48th Match, Group C",
+      "score": "Himachal Titans vs Assam Rhinos 48th Match, Group C",
       "status": "Match Details"
     },
     {
@@ -420,94 +381,94 @@
       "status": "Match Details"
     },
     {
-      "title": "India A Women vs England A Women 1st unofficial ODI",
+      "title": "Delhi Dare Strikers vs UP Purvanchal 53rd Match, Group C",
       "team1": {
-        "name": "India A Women",
+        "name": "Delhi Dare Strikers",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "UP Purvanchal 53rd Match, Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Delhi Dare Strikers vs UP Purvanchal 53rd Match, Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Auckland vs Wellington LIVE 7th Match",
+      "team1": {
+        "name": "Auckland",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Wellington LIVE 7th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Auckland vs Wellington LIVE 7th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Northern Districts vs Canterbury LIVE 8th Match",
+      "team1": {
+        "name": "Northern Districts",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Canterbury LIVE 8th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Northern Districts vs Canterbury LIVE 8th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Central Districts vs Otago LIVE 9th Match",
+      "team1": {
+        "name": "Central Districts",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Otago LIVE 9th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Central Districts vs Otago LIVE 9th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Nepal vs India A 1st T20",
+      "team1": {
+        "name": "Nepal",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "India A 1st T20",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "Nepal vs India A 1st T20",
+      "status": "Match Details"
+    },
+    {
+      "title": "West Indies Women vs Pakistan Women 1st T20I",
+      "team1": {
+        "name": "West Indies Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "England A Women 1st unofficial ODI",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "Pakistan Women 1st T20I",
+        "flag": "https://flagcdn.com/w80/pk.png"
       },
-      "score": "India A Women vs England A Women 1st unofficial ODI",
+      "score": "West Indies Women vs Pakistan Women 1st T20I",
       "status": "Match Details"
     },
     {
-      "title": "6th Match • Gelephu, Gelephu International Cricket Ground Bhutan BTN 101-9 (20) Thailand THAI 106-6 (16.2) Thailand won by 4 wkts",
+      "title": "England A Women vs India A Women LIVE 1st unofficial ODI",
       "team1": {
-        "name": "6th Match • Gelephu, Gelephu International Cricket Ground Bhutan BTN 101",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "9 (20) Thailand THAI 106",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "6th Match • Gelephu, Gelephu International Cricket Ground Bhutan BTN 101-9 (20) Thailand THAI 106-6 (16.2) Thailand won by 4 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "7th Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 175-7 (50) Jersey JER 178-6 (39.3) Jersey won by 4 wkts",
-      "team1": {
-        "name": "7th Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 175",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "7 (50) Jersey JER 178",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "7th Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 175-7 (50) Jersey JER 178-6 (39.3) Jersey won by 4 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "8th Match • Kathmandu, Mulpani Cricket Ground United Arab Emirates UAE 219 (48.4) Canada CAN 220-8 (49.1) Canada won by 2 wkts",
-      "team1": {
-        "name": "8th Match • Kathmandu, Mulpani Cricket Ground United Arab Emirates UAE 219 (48.4) Canada CAN 220",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "8 (49.1) Canada won by 2 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "8th Match • Kathmandu, Mulpani Cricket Ground United Arab Emirates UAE 219 (48.4) Canada CAN 220-8 (49.1) Canada won by 2 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "9th Match • Nairobi, Gymkhana Club Ground Haryana Warriors HW 80-3 (7) Punjab Titans PT 75-3 (7) Haryana Warriors won by 5 runs  -  7 over game due to wet outfield",
-      "team1": {
-        "name": "9th Match • Nairobi, Gymkhana Club Ground Haryana Warriors HW 80",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "3 (7) Punjab Titans PT 75",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "9th Match • Nairobi, Gymkhana Club Ground Haryana Warriors HW 80-3 (7) Punjab Titans PT 75-3 (7) Haryana Warriors won by 5 runs  -  7 over game due to wet outfield",
-      "status": "Match Details"
-    },
-    {
-      "title": "47th Match, Group C • Bengaluru, Acharya Stadium Delhi Dare Strikers DDS 68-9 (9) OD Kalinga Knights ODK 73-3 (8) OD Kalinga Knights won by 7 wkts",
-      "team1": {
-        "name": "47th Match, Group C • Bengaluru, Acharya Stadium Delhi Dare Strikers DDS 68",
+        "name": "England A Women",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "9 (9) OD Kalinga Knights ODK 73",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "India A Women LIVE 1st unofficial ODI",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "47th Match, Group C • Bengaluru, Acharya Stadium Delhi Dare Strikers DDS 68-9 (9) OD Kalinga Knights ODK 73-3 (8) OD Kalinga Knights won by 7 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "46th Match, Group C • Bengaluru, Acharya Stadium UP Purvanchal UPP 88-4 (9) Gujarat Badgers GB 89-4 (7.3) Gujarat Badgers won by 6 wkts",
-      "team1": {
-        "name": "46th Match, Group C • Bengaluru, Acharya Stadium UP Purvanchal UPP 88",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "4 (9) Gujarat Badgers GB 89",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "46th Match, Group C • Bengaluru, Acharya Stadium UP Purvanchal UPP 88-4 (9) Gujarat Badgers GB 89-4 (7.3) Gujarat Badgers won by 6 wkts",
+      "score": "England A Women vs India A Women LIVE 1st unofficial ODI",
       "status": "Match Details"
     }
   ]
