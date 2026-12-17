@@ -1,10 +1,36 @@
 {
   "status": "success",
-  "last_updated": "2026-12-17 02:46:50 UTC",
-  "total_matches": 61,
+  "last_updated": "2026-12-17 08:57:30 UTC",
+  "total_matches": 67,
   "matches": [
     {
-      "title": "NZ vs AUS - NZ opt to bat",
+      "title": "ENG vs RSA - ENG opt to bat",
+      "team1": {
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "ENG vs RSA - ENG opt to bat",
+      "status": "Match Details"
+    },
+    {
+      "title": "HBH vs BRH - BRH opt to bowl",
+      "team1": {
+        "name": "HBH",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "BRH",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "HBH vs BRH - BRH opt to bowl",
+      "status": "Match Details"
+    },
+    {
+      "title": "NZ vs AUS - Stumps",
       "team1": {
         "name": "NZ",
         "flag": "https://flagcdn.com/w80/nz.png"
@@ -13,7 +39,7 @@
         "name": "AUS",
         "flag": "https://flagcdn.com/w80/au.png"
       },
-      "score": "NZ vs AUS - NZ opt to bat",
+      "score": "NZ vs AUS - Stumps",
       "status": "Match Details"
     },
     {
@@ -30,42 +56,16 @@
       "status": "Match Details"
     },
     {
-      "title": "RSA vs ENG - Preview",
+      "title": "MIE vs DCP - Preview",
       "team1": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "RSA vs ENG - Preview",
-      "status": "Match Details"
-    },
-    {
-      "title": "HBH vs BRH - Preview",
-      "team1": {
-        "name": "HBH",
+        "name": "MIE",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "BRH",
+        "name": "DCP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "HBH vs BRH - Preview",
-      "status": "Match Details"
-    },
-    {
-      "title": "ADKR vs GG - ADKR won",
-      "team1": {
-        "name": "ADKR",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "GG",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "ADKR vs GG - ADKR won",
+      "score": "MIE vs DCP - Preview",
       "status": "Match Details"
     },
     {
@@ -95,29 +95,16 @@
       "status": "Match Details"
     },
     {
-      "title": "South Africa vs England 1st Test",
+      "title": "England vs South Africa LIVE 1st Test",
       "team1": {
-        "name": "South Africa",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "England 1st Test",
+        "name": "England",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "South Africa vs England 1st Test",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bahrain vs Maldives 3rd Match",
-      "team1": {
-        "name": "Bahrain",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
       "team2": {
-        "name": "Maldives 3rd Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "South Africa LIVE 1st Test",
+        "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "Bahrain vs Maldives 3rd Match",
+      "score": "England vs South Africa LIVE 1st Test",
       "status": "Match Details"
     },
     {
@@ -134,16 +121,42 @@
       "status": "Match Details"
     },
     {
-      "title": "Italy vs Kuwait 21st Match",
+      "title": "Bhutan vs Maldives 5th Match",
       "team1": {
-        "name": "Italy",
+        "name": "Bhutan",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Kuwait 21st Match",
+        "name": "Maldives 5th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Italy vs Kuwait 21st Match",
+      "score": "Bhutan vs Maldives 5th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Maldives vs Bahrain 6th Match",
+      "team1": {
+        "name": "Maldives",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Bahrain 6th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Maldives vs Bahrain 6th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Kuwait vs Italy LIVE 21st Match",
+      "team1": {
+        "name": "Kuwait",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Italy LIVE 21st Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Kuwait vs Italy LIVE 21st Match",
       "status": "Match Details"
     },
     {
@@ -157,6 +170,32 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Jersey vs Canada 22nd Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Nepal vs Namibia 23rd Match",
+      "team1": {
+        "name": "Nepal",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Namibia 23rd Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Nepal vs Namibia 23rd Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Uganda vs United Arab Emirates 24th Match",
+      "team1": {
+        "name": "Uganda",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "United Arab Emirates 24th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Uganda vs United Arab Emirates 24th Match",
       "status": "Match Details"
     },
     {
@@ -225,16 +264,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Hobart Hurricanes vs Brisbane Heat 4th Match",
+      "title": "Hobart Hurricanes vs Brisbane Heat LIVE 4th Match",
       "team1": {
         "name": "Hobart Hurricanes",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Brisbane Heat 4th Match",
+        "name": "Brisbane Heat LIVE 4th Match",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "Hobart Hurricanes vs Brisbane Heat 4th Match",
+      "score": "Hobart Hurricanes vs Brisbane Heat LIVE 4th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Melbourne Stars vs Adelaide Strikers 5th Match",
+      "team1": {
+        "name": "Melbourne Stars",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Adelaide Strikers 5th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Melbourne Stars vs Adelaide Strikers 5th Match",
       "status": "Match Details"
     },
     {
@@ -287,32 +339,6 @@
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "score": "Odisha vs Assam Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Railways vs Andhra Group A",
-      "team1": {
-        "name": "Railways",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Andhra Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Railways vs Andhra Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Tamil Nadu vs Uttarakhand Group A",
-      "team1": {
-        "name": "Tamil Nadu",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Uttarakhand Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Tamil Nadu vs Uttarakhand Group A",
       "status": "Match Details"
     },
     {
@@ -443,6 +469,45 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Maharashtra vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Railways vs Andhra Group A",
+      "team1": {
+        "name": "Railways",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Andhra Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Railways vs Andhra Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "Tamil Nadu vs Uttarakhand Group A",
+      "team1": {
+        "name": "Tamil Nadu",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uttarakhand Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Tamil Nadu vs Uttarakhand Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "South Africa A vs England Lions 2nd Unofficial Test",
+      "team1": {
+        "name": "South Africa A",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "England Lions 2nd Unofficial Test",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "South Africa A vs England Lions 2nd Unofficial Test",
       "status": "Match Details"
     },
     {
@@ -732,6 +797,19 @@
       "status": "Match Details"
     },
     {
+      "title": "Sri Lanka Women vs Australia Women 2nd ODI",
+      "team1": {
+        "name": "Sri Lanka Women",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "team2": {
+        "name": "Australia Women 2nd ODI",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "Sri Lanka Women vs Australia Women 2nd ODI",
+      "status": "Match Details"
+    },
+    {
       "title": "West Indies Women vs Pakistan Women 2nd ODI",
       "team1": {
         "name": "West Indies Women",
@@ -758,19 +836,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Bangladesh Women U19 vs United Arab Emirates Women U19 11th Match, Group B",
-      "team1": {
-        "name": "Bangladesh Women U19",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "United Arab Emirates Women U19 11th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Bangladesh Women U19 vs United Arab Emirates Women U19 11th Match, Group B",
-      "status": "Match Details"
-    },
-    {
       "title": "Sri Lanka Women U19 vs Nepal Women U19 12th Match, Group B",
       "team1": {
         "name": "Sri Lanka Women U19",
@@ -784,16 +849,29 @@
       "status": "Match Details"
     },
     {
-      "title": "12h Match • Dunedin, University Oval Otago OTG 291 & 140 Northern Districts ND 411 & 25-0 Northern Districts won by 10 wkts",
+      "title": "Sri Lanka Women U19 vs Pakistan Women U19 Semi Final 1 (B1 v A2)",
       "team1": {
-        "name": "12h Match • Dunedin, University Oval Otago OTG 291 & 140 Northern Districts ND 411 & 25",
+        "name": "Sri Lanka Women U19",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "team2": {
+        "name": "Pakistan Women U19 Semi Final 1 (B1 v A2)",
+        "flag": "https://flagcdn.com/w80/pk.png"
+      },
+      "score": "Sri Lanka Women U19 vs Pakistan Women U19 Semi Final 1 (B1 v A2)",
+      "status": "Match Details"
+    },
+    {
+      "title": "11th Match • Christchurch, Hagley Oval Wellington WEL 235 & 139 Canterbury CNTBRY 303 & 72-1 Canterbury won by 9 wkts",
+      "team1": {
+        "name": "11th Match • Christchurch, Hagley Oval Wellington WEL 235 & 139 Canterbury CNTBRY 303 & 72",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "0 Northern Districts won by 10 wkts",
+        "name": "1 Canterbury won by 9 wkts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "12h Match • Dunedin, University Oval Otago OTG 291 & 140 Northern Districts ND 411 & 25-0 Northern Districts won by 10 wkts",
+      "score": "11th Match • Christchurch, Hagley Oval Wellington WEL 235 & 139 Canterbury CNTBRY 303 & 72-1 Canterbury won by 9 wkts",
       "status": "Match Details"
     }
   ]
