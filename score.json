@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated": "2026-12-17 15:43:38 UTC",
-  "total_matches": 56,
+  "last_updated": "2026-12-17 20:01:17 UTC",
+  "total_matches": 48,
   "matches": [
     {
       "title": "ENG vs RSA - Stumps",
@@ -17,7 +17,7 @@
       "status": "Match Details"
     },
     {
-      "title": "DCP vs MIE - MIE opt to bowl",
+      "title": "DCP vs MIE - DCP won",
       "team1": {
         "name": "DCP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -26,7 +26,7 @@
         "name": "MIE",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "DCP vs MIE - MIE opt to bowl",
+      "score": "DCP vs MIE - DCP won",
       "status": "Match Details"
     },
     {
@@ -66,19 +66,6 @@
         "flag": "https://flagcdn.com/w80/lk.png"
       },
       "score": "IND vs SL - IND won",
-      "status": "Match Details"
-    },
-    {
-      "title": "India vs Sri Lanka 2nd ODI",
-      "team1": {
-        "name": "India",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Sri Lanka 2nd ODI",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "India vs Sri Lanka 2nd ODI",
       "status": "Match Details"
     },
     {
@@ -212,68 +199,42 @@
       "status": "Match Details"
     },
     {
-      "title": "Mali vs Gambia 4th T20I",
-      "team1": {
-        "name": "Mali",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Gambia 4th T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Mali vs Gambia 4th T20I",
-      "status": "Match Details"
-    },
-    {
-      "title": "Gambia vs Mali LIVE 5th T20I",
+      "title": "Gambia vs Mali 5th T20I",
       "team1": {
         "name": "Gambia",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Mali LIVE 5th T20I",
+        "name": "Mali 5th T20I",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Gambia vs Mali LIVE 5th T20I",
+      "score": "Gambia vs Mali 5th T20I",
       "status": "Match Details"
     },
     {
-      "title": "Abu Dhabi Knight Riders vs Gulf Giants Qualifier 1",
-      "team1": {
-        "name": "Abu Dhabi Knight Riders",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Gulf Giants Qualifier 1",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Abu Dhabi Knight Riders vs Gulf Giants Qualifier 1",
-      "status": "Match Details"
-    },
-    {
-      "title": "Dubai Capitals vs MI Emirates LIVE Eliminator",
+      "title": "Dubai Capitals vs MI Emirates Eliminator",
       "team1": {
         "name": "Dubai Capitals",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "MI Emirates LIVE Eliminator",
+        "name": "MI Emirates Eliminator",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Dubai Capitals vs MI Emirates LIVE Eliminator",
+      "score": "Dubai Capitals vs MI Emirates Eliminator",
       "status": "Match Details"
     },
     {
-      "title": "Gulf Giants vs TBC Qualifier 2",
+      "title": "Gulf Giants vs Dubai Capitals Qualifier 2",
       "team1": {
         "name": "Gulf Giants",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "TBC Qualifier 2",
+        "name": "Dubai Capitals Qualifier 2",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Gulf Giants vs TBC Qualifier 2",
+      "score": "Gulf Giants vs Dubai Capitals Qualifier 2",
       "status": "Match Details"
     },
     {
@@ -407,32 +368,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Uttara Raptors vs Chhattisgarh Cheetahs 84th Match, Group A",
-      "team1": {
-        "name": "Uttara Raptors",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chhattisgarh Cheetahs 84th Match, Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Uttara Raptors vs Chhattisgarh Cheetahs 84th Match, Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Karunada Gaja Pade vs Rajasthani Yodhas 85th Match, Group A",
-      "team1": {
-        "name": "Karunada Gaja Pade",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthani Yodhas 85th Match, Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Karunada Gaja Pade vs Rajasthani Yodhas 85th Match, Group A",
-      "status": "Match Details"
-    },
-    {
       "title": "Uttara Raptors vs Kerala Kathakali Kings XI 86th Match, Group A",
       "team1": {
         "name": "Uttara Raptors",
@@ -472,29 +407,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Rajasthani Yodhas vs Kadhamba Kings Goa LIVE 89th Match, Super 16 (A1 V A3)",
+      "title": "Rajasthani Yodhas vs Kadhamba Kings Goa 89th Match, Super 16 (A1 V A3)",
       "team1": {
         "name": "Rajasthani Yodhas",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Kadhamba Kings Goa LIVE 89th Match, Super 16 (A1 V A3)",
+        "name": "Kadhamba Kings Goa 89th Match, Super 16 (A1 V A3)",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Rajasthani Yodhas vs Kadhamba Kings Goa LIVE 89th Match, Super 16 (A1 V A3)",
+      "score": "Rajasthani Yodhas vs Kadhamba Kings Goa 89th Match, Super 16 (A1 V A3)",
       "status": "Match Details"
     },
     {
-      "title": "TBC vs TBC 90th Match, Super 16 (A2 V A4)",
+      "title": "Uttara Raptors vs Mumbai Royals 90th Match, Super 16 (A2 V A4)",
       "team1": {
-        "name": "TBC",
+        "name": "Uttara Raptors",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "TBC 90th Match, Super 16 (A2 V A4)",
+        "name": "Mumbai Royals 90th Match, Super 16 (A2 V A4)",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "TBC vs TBC 90th Match, Super 16 (A2 V A4)",
+      "score": "Uttara Raptors vs Mumbai Royals 90th Match, Super 16 (A2 V A4)",
       "status": "Match Details"
     },
     {
@@ -576,19 +511,6 @@
       "status": "Match Details"
     },
     {
-      "title": "India Women vs South Africa Women 1st ODI",
-      "team1": {
-        "name": "India Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "South Africa Women 1st ODI",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "India Women vs South Africa Women 1st ODI",
-      "status": "Match Details"
-    },
-    {
       "title": "Sri Lanka Women vs Australia Women 2nd ODI",
       "team1": {
         "name": "Sri Lanka Women",
@@ -654,42 +576,42 @@
       "status": "Match Details"
     },
     {
-      "title": "21st Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 235-8 (50) Italy ITA 183 (43.1) Kuwait won by 52 runs",
+      "title": "5th T20I • Serrekunda, MRC Cricket Oval Gambia GM 157-9 (20) Mali MALI 128-8 (20) Gambia won by 29 runs",
       "team1": {
-        "name": "21st Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 235",
+        "name": "5th T20I • Serrekunda, MRC Cricket Oval Gambia GM 157",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "8 (50) Italy ITA 183 (43.1) Kuwait won by 52 runs",
+        "name": "9 (20) Mali MALI 128",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "21st Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 235-8 (50) Italy ITA 183 (43.1) Kuwait won by 52 runs",
+      "score": "5th T20I • Serrekunda, MRC Cricket Oval Gambia GM 157-9 (20) Mali MALI 128-8 (20) Gambia won by 29 runs",
       "status": "Match Details"
     },
     {
-      "title": "22nd Match • Kathmandu, Mulpani Cricket Ground Jersey JER 275-7 (50) Canada CAN 228 (44.2) Jersey won by 47 runs",
+      "title": "Eliminator • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 168-7 (20) MI Emirates MIE 163 (19.5) Dubai Capitals won by 5 runs",
       "team1": {
-        "name": "22nd Match • Kathmandu, Mulpani Cricket Ground Jersey JER 275",
+        "name": "Eliminator • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 168",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "7 (50) Canada CAN 228 (44.2) Jersey won by 47 runs",
+        "name": "7 (20) MI Emirates MIE 163 (19.5) Dubai Capitals won by 5 runs",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "22nd Match • Kathmandu, Mulpani Cricket Ground Jersey JER 275-7 (50) Canada CAN 228 (44.2) Jersey won by 47 runs",
+      "score": "Eliminator • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 168-7 (20) MI Emirates MIE 163 (19.5) Dubai Capitals won by 5 runs",
       "status": "Match Details"
     },
     {
-      "title": "4th Match • Hobart, Bellerive Oval Hobart Hurricanes HBH 157-8 (20) Brisbane Heat BRH 158-5 (19.2) Brisbane Heat won by 5 wkts",
+      "title": "89th Match, Super 16 (A1 V A3) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 106-7 (9) Kadhamba Kings Goa KKG 54-8 (9) Rajasthani Yodhas won by 52 runs",
       "team1": {
-        "name": "4th Match • Hobart, Bellerive Oval Hobart Hurricanes HBH 157",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "89th Match, Super 16 (A1 V A3) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 106",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "8 (20) Brisbane Heat BRH 158",
-        "flag": "https://flagcdn.com/w80/bd.png"
+        "name": "7 (9) Kadhamba Kings Goa KKG 54",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "4th Match • Hobart, Bellerive Oval Hobart Hurricanes HBH 157-8 (20) Brisbane Heat BRH 158-5 (19.2) Brisbane Heat won by 5 wkts",
+      "score": "89th Match, Super 16 (A1 V A3) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 106-7 (9) Kadhamba Kings Goa KKG 54-8 (9) Rajasthani Yodhas won by 52 runs",
       "status": "Match Details"
     },
     {
@@ -703,32 +625,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "88th Match, Group A • Bengaluru, Acharya Stadium Chhattisgarh Cheetahs CGC 32 (7.2) Mumbai Royals MUMR 34-4 (3) Mumbai Royals won by 6 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "87th Match, Group A • Bengaluru, Acharya Stadium Kadhamba Kings Goa KKG 132-3 (9) Vidarbha Kesari VIDK 66-9 (9) Kadhamba Kings Goa won by 66 runs",
-      "team1": {
-        "name": "87th Match, Group A • Bengaluru, Acharya Stadium Kadhamba Kings Goa KKG 132",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "3 (9) Vidarbha Kesari VIDK 66",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "87th Match, Group A • Bengaluru, Acharya Stadium Kadhamba Kings Goa KKG 132-3 (9) Vidarbha Kesari VIDK 66-9 (9) Kadhamba Kings Goa won by 66 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "86th Match, Group A • Bengaluru, Acharya Stadium Uttara Raptors UTR 118-3 (9) Kerala Kathakali Kings XI KKK XI 72 (9) Uttara Raptors won by 46 runs",
-      "team1": {
-        "name": "86th Match, Group A • Bengaluru, Acharya Stadium Uttara Raptors UTR 118",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "3 (9) Kerala Kathakali Kings XI KKK XI 72 (9) Uttara Raptors won by 46 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "86th Match, Group A • Bengaluru, Acharya Stadium Uttara Raptors UTR 118-3 (9) Kerala Kathakali Kings XI KKK XI 72 (9) Uttara Raptors won by 46 runs",
       "status": "Match Details"
     }
   ]
