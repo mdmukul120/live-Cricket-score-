@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-17 08:57:30 UTC",
-  "total_matches": 67,
+  "last_updated": "2026-12-17 15:43:38 UTC",
+  "total_matches": 56,
   "matches": [
     {
-      "title": "ENG vs RSA - ENG opt to bat",
+      "title": "ENG vs RSA - Stumps",
       "team1": {
         "name": "ENG",
         "flag": "https://flagcdn.com/w80/gb.png"
@@ -13,20 +13,20 @@
         "name": "RSA",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "ENG vs RSA - ENG opt to bat",
+      "score": "ENG vs RSA - Stumps",
       "status": "Match Details"
     },
     {
-      "title": "HBH vs BRH - BRH opt to bowl",
+      "title": "DCP vs MIE - MIE opt to bowl",
       "team1": {
-        "name": "HBH",
+        "name": "DCP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "BRH",
+        "name": "MIE",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "HBH vs BRH - BRH opt to bowl",
+      "score": "DCP vs MIE - MIE opt to bowl",
       "status": "Match Details"
     },
     {
@@ -43,6 +43,19 @@
       "status": "Match Details"
     },
     {
+      "title": "HBH vs BRH - BRH won",
+      "team1": {
+        "name": "HBH",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "BRH",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "HBH vs BRH - BRH won",
+      "status": "Match Details"
+    },
+    {
       "title": "IND vs SL - IND won",
       "team1": {
         "name": "IND",
@@ -53,19 +66,6 @@
         "flag": "https://flagcdn.com/w80/lk.png"
       },
       "score": "IND vs SL - IND won",
-      "status": "Match Details"
-    },
-    {
-      "title": "MIE vs DCP - Preview",
-      "team1": {
-        "name": "MIE",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "DCP",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "MIE vs DCP - Preview",
       "status": "Match Details"
     },
     {
@@ -95,29 +95,16 @@
       "status": "Match Details"
     },
     {
-      "title": "England vs South Africa LIVE 1st Test",
+      "title": "England vs South Africa 1st Test",
       "team1": {
         "name": "England",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "South Africa LIVE 1st Test",
+        "name": "South Africa 1st Test",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "England vs South Africa LIVE 1st Test",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bhutan vs Bahrain 4th Match",
-      "team1": {
-        "name": "Bhutan",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Bahrain 4th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Bhutan vs Bahrain 4th Match",
+      "score": "England vs South Africa 1st Test",
       "status": "Match Details"
     },
     {
@@ -147,16 +134,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Kuwait vs Italy LIVE 21st Match",
+      "title": "Kuwait vs Italy 21st Match",
       "team1": {
         "name": "Kuwait",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Italy LIVE 21st Match",
+        "name": "Italy 21st Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Kuwait vs Italy LIVE 21st Match",
+      "score": "Kuwait vs Italy 21st Match",
       "status": "Match Details"
     },
     {
@@ -199,6 +186,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Thailand vs Uzbekistan 1st Match",
+      "team1": {
+        "name": "Thailand",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uzbekistan 1st Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Thailand vs Uzbekistan 1st Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Singapore vs Philippines 2nd Match",
+      "team1": {
+        "name": "Singapore",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Philippines 2nd Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Singapore vs Philippines 2nd Match",
+      "status": "Match Details"
+    },
+    {
       "title": "Mali vs Gambia 4th T20I",
       "team1": {
         "name": "Mali",
@@ -212,16 +225,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Gambia vs Mali 5th T20I",
+      "title": "Gambia vs Mali LIVE 5th T20I",
       "team1": {
         "name": "Gambia",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Mali 5th T20I",
+        "name": "Mali LIVE 5th T20I",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Gambia vs Mali 5th T20I",
+      "score": "Gambia vs Mali LIVE 5th T20I",
       "status": "Match Details"
     },
     {
@@ -238,42 +251,42 @@
       "status": "Match Details"
     },
     {
-      "title": "MI Emirates vs Dubai Capitals Eliminator",
+      "title": "Dubai Capitals vs MI Emirates LIVE Eliminator",
       "team1": {
-        "name": "MI Emirates",
+        "name": "Dubai Capitals",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Dubai Capitals Eliminator",
+        "name": "MI Emirates LIVE Eliminator",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MI Emirates vs Dubai Capitals Eliminator",
+      "score": "Dubai Capitals vs MI Emirates LIVE Eliminator",
       "status": "Match Details"
     },
     {
-      "title": "Adelaide Strikers vs Sydney Thunder 3rd Match",
+      "title": "Gulf Giants vs TBC Qualifier 2",
       "team1": {
-        "name": "Adelaide Strikers",
+        "name": "Gulf Giants",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Sydney Thunder 3rd Match",
+        "name": "TBC Qualifier 2",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Adelaide Strikers vs Sydney Thunder 3rd Match",
+      "score": "Gulf Giants vs TBC Qualifier 2",
       "status": "Match Details"
     },
     {
-      "title": "Hobart Hurricanes vs Brisbane Heat LIVE 4th Match",
+      "title": "Hobart Hurricanes vs Brisbane Heat 4th Match",
       "team1": {
         "name": "Hobart Hurricanes",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Brisbane Heat LIVE 4th Match",
+        "name": "Brisbane Heat 4th Match",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "Hobart Hurricanes vs Brisbane Heat LIVE 4th Match",
+      "score": "Hobart Hurricanes vs Brisbane Heat 4th Match",
       "status": "Match Details"
     },
     {
@@ -287,214 +300,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Melbourne Stars vs Adelaide Strikers 5th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bengal vs Karnataka Group D",
-      "team1": {
-        "name": "Bengal",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "Karnataka Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Bengal vs Karnataka Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Tripura vs Puducherry Group D",
-      "team1": {
-        "name": "Tripura",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Puducherry Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Tripura vs Puducherry Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Uttar Pradesh vs Kerala Group D",
-      "team1": {
-        "name": "Uttar Pradesh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Kerala Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Uttar Pradesh vs Kerala Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Odisha vs Assam Group D",
-      "team1": {
-        "name": "Odisha",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Assam Group D",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Odisha vs Assam Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Vidarbha vs Madhya Pradesh Group A",
-      "team1": {
-        "name": "Vidarbha",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Madhya Pradesh Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Vidarbha vs Madhya Pradesh Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bihar vs Baroda Group A",
-      "team1": {
-        "name": "Bihar",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Baroda Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Bihar vs Baroda Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Jammu and Kashmir vs Mumbai Group B",
-      "team1": {
-        "name": "Jammu and Kashmir",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Mumbai Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Jammu and Kashmir vs Mumbai Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Saurashtra vs Gujarat Group B",
-      "team1": {
-        "name": "Saurashtra",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "Gujarat Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Saurashtra vs Gujarat Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Hyderabad vs Services Group B",
-      "team1": {
-        "name": "Hyderabad",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Services Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Hyderabad vs Services Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Haryana vs Jharkhand Group B",
-      "team1": {
-        "name": "Haryana",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Jharkhand Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Haryana vs Jharkhand Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Delhi vs Punjab Group C",
-      "team1": {
-        "name": "Delhi",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Punjab Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Delhi vs Punjab Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Himachal Pradesh vs Chandigarh Group C",
-      "team1": {
-        "name": "Himachal Pradesh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chandigarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Himachal Pradesh vs Chandigarh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Chhattisgarh vs Goa Group C",
-      "team1": {
-        "name": "Chhattisgarh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Goa Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Chhattisgarh vs Goa Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Maharashtra vs Rajasthan Group C",
-      "team1": {
-        "name": "Maharashtra",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Maharashtra vs Rajasthan Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Railways vs Andhra Group A",
-      "team1": {
-        "name": "Railways",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Andhra Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Railways vs Andhra Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Tamil Nadu vs Uttarakhand Group A",
-      "team1": {
-        "name": "Tamil Nadu",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Uttarakhand Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Tamil Nadu vs Uttarakhand Group A",
       "status": "Match Details"
     },
     {
@@ -550,81 +355,55 @@
       "status": "Match Details"
     },
     {
-      "title": "Boland vs Lions 22nd Match",
+      "title": "Lions vs Boland 22nd Match",
       "team1": {
-        "name": "Boland",
+        "name": "Lions",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Lions 22nd Match",
+        "name": "Boland 22nd Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Boland vs Lions 22nd Match",
+      "score": "Lions vs Boland 22nd Match",
       "status": "Match Details"
     },
     {
-      "title": "Warriors vs Western Province 23rd Match",
+      "title": "Western Province vs Warriors 23rd Match",
       "team1": {
-        "name": "Warriors",
+        "name": "Western Province",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Western Province 23rd Match",
+        "name": "Warriors 23rd Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Warriors vs Western Province 23rd Match",
+      "score": "Western Province vs Warriors 23rd Match",
       "status": "Match Details"
     },
     {
-      "title": "Dolphins vs Titans 24th Match",
+      "title": "Titans vs Dolphins 24th Match",
       "team1": {
-        "name": "Dolphins",
+        "name": "Titans",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Titans 24th Match",
+        "name": "Dolphins 24th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Dolphins vs Titans 24th Match",
+      "score": "Titans vs Dolphins 24th Match",
       "status": "Match Details"
     },
     {
-      "title": "North West - Eastvaal Renault Dragons vs Knights 25th Match",
+      "title": "Knights vs North West - Eastvaal Renault Dragons 25th Match",
       "team1": {
+        "name": "Knights",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
         "name": "North West",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "team2": {
-        "name": "Eastvaal Renault Dragons",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "North West - Eastvaal Renault Dragons vs Knights 25th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Kadhamba Kings Goa vs Mumbai Royals 82nd Match, Group A",
-      "team1": {
-        "name": "Kadhamba Kings Goa",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Mumbai Royals 82nd Match, Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Kadhamba Kings Goa vs Mumbai Royals 82nd Match, Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Karunada Gaja Pade vs Vidarbha Kesari 83rd Match, Group A",
-      "team1": {
-        "name": "Karunada Gaja Pade",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Vidarbha Kesari 83rd Match, Group A",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Karunada Gaja Pade vs Vidarbha Kesari 83rd Match, Group A",
+      "score": "Knights vs North West - Eastvaal Renault Dragons 25th Match",
       "status": "Match Details"
     },
     {
@@ -667,81 +446,94 @@
       "status": "Match Details"
     },
     {
-      "title": "Mumbai Royals vs Chhattisgarh Cheetahs 87th Match, Group A",
+      "title": "Kadhamba Kings Goa vs Vidarbha Kesari 87th Match, Group A",
       "team1": {
-        "name": "Mumbai Royals",
+        "name": "Kadhamba Kings Goa",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Chhattisgarh Cheetahs 87th Match, Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Mumbai Royals vs Chhattisgarh Cheetahs 87th Match, Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Vidarbha Kesari vs Kadhamba Kings Goa 88th Match, Group A",
-      "team1": {
-        "name": "Vidarbha Kesari",
+        "name": "Vidarbha Kesari 87th Match, Group A",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "team2": {
-        "name": "Kadhamba Kings Goa 88th Match, Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Vidarbha Kesari vs Kadhamba Kings Goa 88th Match, Group A",
+      "score": "Kadhamba Kings Goa vs Vidarbha Kesari 87th Match, Group A",
       "status": "Match Details"
     },
     {
-      "title": "TBC vs TBC 89th Match, Super 16 (A1 V A3)",
+      "title": "Chhattisgarh Cheetahs vs Mumbai Royals 88th Match, Group A",
+      "team1": {
+        "name": "Chhattisgarh Cheetahs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Mumbai Royals 88th Match, Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Chhattisgarh Cheetahs vs Mumbai Royals 88th Match, Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "Rajasthani Yodhas vs Kadhamba Kings Goa LIVE 89th Match, Super 16 (A1 V A3)",
+      "team1": {
+        "name": "Rajasthani Yodhas",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Kadhamba Kings Goa LIVE 89th Match, Super 16 (A1 V A3)",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Rajasthani Yodhas vs Kadhamba Kings Goa LIVE 89th Match, Super 16 (A1 V A3)",
+      "status": "Match Details"
+    },
+    {
+      "title": "TBC vs TBC 90th Match, Super 16 (A2 V A4)",
       "team1": {
         "name": "TBC",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "TBC 89th Match, Super 16 (A1 V A3)",
+        "name": "TBC 90th Match, Super 16 (A2 V A4)",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "TBC vs TBC 89th Match, Super 16 (A1 V A3)",
+      "score": "TBC vs TBC 90th Match, Super 16 (A2 V A4)",
       "status": "Match Details"
     },
     {
-      "title": "Arunachal Pradesh vs Nagaland Plate",
+      "title": "Jharkhand Vanguard vs Hima Hawks North East 91st Match, Group D",
       "team1": {
-        "name": "Arunachal Pradesh",
+        "name": "Jharkhand Vanguard",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Nagaland Plate",
+        "name": "Hima Hawks North East 91st Match, Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Arunachal Pradesh vs Nagaland Plate",
+      "score": "Jharkhand Vanguard vs Hima Hawks North East 91st Match, Group D",
       "status": "Match Details"
     },
     {
-      "title": "Mizoram vs Meghalaya Plate",
+      "title": "Real Challengers Bengaluru vs Coral Strikers Lakshadweep 92nd Match, Group D",
       "team1": {
-        "name": "Mizoram",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "Real Challengers Bengaluru",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "Meghalaya Plate",
+        "name": "Coral Strikers Lakshadweep 92nd Match, Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Mizoram vs Meghalaya Plate",
+      "score": "Real Challengers Bengaluru vs Coral Strikers Lakshadweep 92nd Match, Group D",
       "status": "Match Details"
     },
     {
-      "title": "Manipur vs Sikkim Plate",
+      "title": "MP Malwa Royals vs Punjab Golden Fighters 93rd Match, Group D",
       "team1": {
-        "name": "Manipur",
+        "name": "MP Malwa Royals",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Sikkim Plate",
+        "name": "Punjab Golden Fighters 93rd Match, Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Manipur vs Sikkim Plate",
+      "score": "MP Malwa Royals vs Punjab Golden Fighters 93rd Match, Group D",
       "status": "Match Details"
     },
     {
@@ -771,16 +563,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Mpumalanga Rhinos vs Limpopo 15th Match",
+      "title": "Limpopo vs Mpumalanga Rhinos 15th Match",
       "team1": {
-        "name": "Mpumalanga Rhinos",
+        "name": "Limpopo",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Limpopo 15th Match",
+        "name": "Mpumalanga Rhinos 15th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Mpumalanga Rhinos vs Limpopo 15th Match",
+      "score": "Limpopo vs Mpumalanga Rhinos 15th Match",
       "status": "Match Details"
     },
     {
@@ -836,19 +628,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Sri Lanka Women U19 vs Nepal Women U19 12th Match, Group B",
-      "team1": {
-        "name": "Sri Lanka Women U19",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "team2": {
-        "name": "Nepal Women U19 12th Match, Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Sri Lanka Women U19 vs Nepal Women U19 12th Match, Group B",
-      "status": "Match Details"
-    },
-    {
       "title": "Sri Lanka Women U19 vs Pakistan Women U19 Semi Final 1 (B1 v A2)",
       "team1": {
         "name": "Sri Lanka Women U19",
@@ -862,16 +641,94 @@
       "status": "Match Details"
     },
     {
-      "title": "11th Match • Christchurch, Hagley Oval Wellington WEL 235 & 139 Canterbury CNTBRY 303 & 72-1 Canterbury won by 9 wkts",
+      "title": "India Women U19 vs Bangladesh Women U19 Semi Final 2 (A1 v B2)",
       "team1": {
-        "name": "11th Match • Christchurch, Hagley Oval Wellington WEL 235 & 139 Canterbury CNTBRY 303 & 72",
+        "name": "India Women U19",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "team2": {
+        "name": "Bangladesh Women U19 Semi Final 2 (A1 v B2)",
+        "flag": "https://flagcdn.com/w80/bd.png"
+      },
+      "score": "India Women U19 vs Bangladesh Women U19 Semi Final 2 (A1 v B2)",
+      "status": "Match Details"
+    },
+    {
+      "title": "21st Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 235-8 (50) Italy ITA 183 (43.1) Kuwait won by 52 runs",
+      "team1": {
+        "name": "21st Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 235",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "1 Canterbury won by 9 wkts",
+        "name": "8 (50) Italy ITA 183 (43.1) Kuwait won by 52 runs",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "11th Match • Christchurch, Hagley Oval Wellington WEL 235 & 139 Canterbury CNTBRY 303 & 72-1 Canterbury won by 9 wkts",
+      "score": "21st Match • Kirtipur, Tribhuvan University International Cricket Ground Kuwait KUW 235-8 (50) Italy ITA 183 (43.1) Kuwait won by 52 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "22nd Match • Kathmandu, Mulpani Cricket Ground Jersey JER 275-7 (50) Canada CAN 228 (44.2) Jersey won by 47 runs",
+      "team1": {
+        "name": "22nd Match • Kathmandu, Mulpani Cricket Ground Jersey JER 275",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "7 (50) Canada CAN 228 (44.2) Jersey won by 47 runs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "22nd Match • Kathmandu, Mulpani Cricket Ground Jersey JER 275-7 (50) Canada CAN 228 (44.2) Jersey won by 47 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "4th Match • Hobart, Bellerive Oval Hobart Hurricanes HBH 157-8 (20) Brisbane Heat BRH 158-5 (19.2) Brisbane Heat won by 5 wkts",
+      "team1": {
+        "name": "4th Match • Hobart, Bellerive Oval Hobart Hurricanes HBH 157",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "8 (20) Brisbane Heat BRH 158",
+        "flag": "https://flagcdn.com/w80/bd.png"
+      },
+      "score": "4th Match • Hobart, Bellerive Oval Hobart Hurricanes HBH 157-8 (20) Brisbane Heat BRH 158-5 (19.2) Brisbane Heat won by 5 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "88th Match, Group A • Bengaluru, Acharya Stadium Chhattisgarh Cheetahs CGC 32 (7.2) Mumbai Royals MUMR 34-4 (3) Mumbai Royals won by 6 wkts",
+      "team1": {
+        "name": "88th Match, Group A • Bengaluru, Acharya Stadium Chhattisgarh Cheetahs CGC 32 (7.2) Mumbai Royals MUMR 34",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "4 (3) Mumbai Royals won by 6 wkts",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "88th Match, Group A • Bengaluru, Acharya Stadium Chhattisgarh Cheetahs CGC 32 (7.2) Mumbai Royals MUMR 34-4 (3) Mumbai Royals won by 6 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "87th Match, Group A • Bengaluru, Acharya Stadium Kadhamba Kings Goa KKG 132-3 (9) Vidarbha Kesari VIDK 66-9 (9) Kadhamba Kings Goa won by 66 runs",
+      "team1": {
+        "name": "87th Match, Group A • Bengaluru, Acharya Stadium Kadhamba Kings Goa KKG 132",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "3 (9) Vidarbha Kesari VIDK 66",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "87th Match, Group A • Bengaluru, Acharya Stadium Kadhamba Kings Goa KKG 132-3 (9) Vidarbha Kesari VIDK 66-9 (9) Kadhamba Kings Goa won by 66 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "86th Match, Group A • Bengaluru, Acharya Stadium Uttara Raptors UTR 118-3 (9) Kerala Kathakali Kings XI KKK XI 72 (9) Uttara Raptors won by 46 runs",
+      "team1": {
+        "name": "86th Match, Group A • Bengaluru, Acharya Stadium Uttara Raptors UTR 118",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "3 (9) Kerala Kathakali Kings XI KKK XI 72 (9) Uttara Raptors won by 46 runs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "86th Match, Group A • Bengaluru, Acharya Stadium Uttara Raptors UTR 118-3 (9) Kerala Kathakali Kings XI KKK XI 72 (9) Uttara Raptors won by 46 runs",
       "status": "Match Details"
     }
   ]
