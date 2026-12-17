@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated": "2026-12-17 20:01:17 UTC",
-  "total_matches": 48,
+  "last_updated": "2026-12-17 23:33:31 UTC",
+  "total_matches": 46,
   "matches": [
     {
       "title": "ENG vs RSA - Stumps",
@@ -277,19 +277,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Auckland vs Central Districts 10th Match",
-      "team1": {
-        "name": "Auckland",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Central Districts 10th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Auckland vs Central Districts 10th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "Wellington vs Canterbury 11th Match",
       "team1": {
         "name": "Wellington",
@@ -313,6 +300,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Otago vs Northern Districts 12h Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Auckland vs Central Districts LIVE 10th Match",
+      "team1": {
+        "name": "Auckland",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Central Districts LIVE 10th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Auckland vs Central Districts LIVE 10th Match",
       "status": "Match Details"
     },
     {
@@ -537,16 +537,16 @@
       "status": "Match Details"
     },
     {
-      "title": "New Zealand Women vs Bangladesh Women 1st ODI",
+      "title": "Bangladesh Women vs New Zealand Women LIVE 1st ODI",
       "team1": {
-        "name": "New Zealand Women",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
-        "name": "Bangladesh Women 1st ODI",
+        "name": "Bangladesh Women",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "New Zealand Women vs Bangladesh Women 1st ODI",
+      "team2": {
+        "name": "New Zealand Women LIVE 1st ODI",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "Bangladesh Women vs New Zealand Women LIVE 1st ODI",
       "status": "Match Details"
     },
     {
@@ -599,32 +599,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Eliminator • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 168-7 (20) MI Emirates MIE 163 (19.5) Dubai Capitals won by 5 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "89th Match, Super 16 (A1 V A3) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 106-7 (9) Kadhamba Kings Goa KKG 54-8 (9) Rajasthani Yodhas won by 52 runs",
-      "team1": {
-        "name": "89th Match, Super 16 (A1 V A3) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 106",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "7 (9) Kadhamba Kings Goa KKG 54",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "89th Match, Super 16 (A1 V A3) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 106-7 (9) Kadhamba Kings Goa KKG 54-8 (9) Rajasthani Yodhas won by 52 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "88th Match, Group A • Bengaluru, Acharya Stadium Chhattisgarh Cheetahs CGC 32 (7.2) Mumbai Royals MUMR 34-4 (3) Mumbai Royals won by 6 wkts",
-      "team1": {
-        "name": "88th Match, Group A • Bengaluru, Acharya Stadium Chhattisgarh Cheetahs CGC 32 (7.2) Mumbai Royals MUMR 34",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "4 (3) Mumbai Royals won by 6 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "88th Match, Group A • Bengaluru, Acharya Stadium Chhattisgarh Cheetahs CGC 32 (7.2) Mumbai Royals MUMR 34-4 (3) Mumbai Royals won by 6 wkts",
       "status": "Match Details"
     }
   ]
