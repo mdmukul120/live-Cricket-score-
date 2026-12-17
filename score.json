@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-16 22:33:30 UTC",
-  "total_matches": 64,
+  "last_updated": "2026-12-17 02:46:50 UTC",
+  "total_matches": 61,
   "matches": [
+    {
+      "title": "NZ vs AUS - NZ opt to bat",
+      "team1": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "team2": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "NZ vs AUS - NZ opt to bat",
+      "status": "Match Details"
+    },
     {
       "title": "IND vs SL - IND won",
       "team1": {
@@ -14,45 +27,6 @@
         "flag": "https://flagcdn.com/w80/lk.png"
       },
       "score": "IND vs SL - IND won",
-      "status": "Match Details"
-    },
-    {
-      "title": "ADKR vs GG - ADKR won",
-      "team1": {
-        "name": "ADKR",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "GG",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "ADKR vs GG - ADKR won",
-      "status": "Match Details"
-    },
-    {
-      "title": "INDW vs RSAW - INDW won",
-      "team1": {
-        "name": "INDW",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "RSAW",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "INDW vs RSAW - INDW won",
-      "status": "Match Details"
-    },
-    {
-      "title": "AUS vs NZ - Preview",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "AUS vs NZ - Preview",
       "status": "Match Details"
     },
     {
@@ -69,6 +43,32 @@
       "status": "Match Details"
     },
     {
+      "title": "HBH vs BRH - Preview",
+      "team1": {
+        "name": "HBH",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "BRH",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "HBH vs BRH - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "ADKR vs GG - ADKR won",
+      "team1": {
+        "name": "ADKR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "GG",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "ADKR vs GG - ADKR won",
+      "status": "Match Details"
+    },
+    {
       "title": "India vs Sri Lanka 2nd ODI",
       "team1": {
         "name": "India",
@@ -82,16 +82,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand 2nd Test",
+      "title": "New Zealand vs Australia 2nd Test",
       "team1": {
-        "name": "Australia",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "New Zealand 2nd Test",
+        "name": "New Zealand",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "Australia vs New Zealand 2nd Test",
+      "team2": {
+        "name": "Australia 2nd Test",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "New Zealand vs Australia 2nd Test",
       "status": "Match Details"
     },
     {
@@ -238,32 +238,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Uttar Pradesh vs Kerala Group D",
-      "team1": {
-        "name": "Uttar Pradesh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Kerala Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Uttar Pradesh vs Kerala Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Odisha vs Assam Group D",
-      "team1": {
-        "name": "Odisha",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Assam Group D",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Odisha vs Assam Group D",
-      "status": "Match Details"
-    },
-    {
       "title": "Bengal vs Karnataka Group D",
       "team1": {
         "name": "Bengal",
@@ -287,6 +261,32 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Tripura vs Puducherry Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Uttar Pradesh vs Kerala Group D",
+      "team1": {
+        "name": "Uttar Pradesh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Kerala Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Uttar Pradesh vs Kerala Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Odisha vs Assam Group D",
+      "team1": {
+        "name": "Odisha",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Assam Group D",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "Odisha vs Assam Group D",
       "status": "Match Details"
     },
     {
@@ -732,19 +732,6 @@
       "status": "Match Details"
     },
     {
-      "title": "West Indies Women vs Pakistan Women 1st ODI",
-      "team1": {
-        "name": "West Indies Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Pakistan Women 1st ODI",
-        "flag": "https://flagcdn.com/w80/pk.png"
-      },
-      "score": "West Indies Women vs Pakistan Women 1st ODI",
-      "status": "Match Details"
-    },
-    {
       "title": "West Indies Women vs Pakistan Women 2nd ODI",
       "team1": {
         "name": "West Indies Women",
@@ -797,42 +784,16 @@
       "status": "Match Details"
     },
     {
-      "title": "4th T20I • Serrekunda, MRC Cricket Oval Mali MALI 60 (12) Gambia GM 61-2 (9.1) Gambia won by 8 wkts",
+      "title": "12h Match • Dunedin, University Oval Otago OTG 291 & 140 Northern Districts ND 411 & 25-0 Northern Districts won by 10 wkts",
       "team1": {
-        "name": "4th T20I • Serrekunda, MRC Cricket Oval Mali MALI 60 (12) Gambia GM 61",
+        "name": "12h Match • Dunedin, University Oval Otago OTG 291 & 140 Northern Districts ND 411 & 25",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "2 (9.1) Gambia won by 8 wkts",
+        "name": "0 Northern Districts won by 10 wkts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "4th T20I • Serrekunda, MRC Cricket Oval Mali MALI 60 (12) Gambia GM 61-2 (9.1) Gambia won by 8 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Qualifier 1 • Abu Dhabi, Zayed Cricket Stadium Abu Dhabi Knight Riders ADKR 220-6 (20) Gulf Giants GG 182-5 (20) Abu Dhabi Knight Riders won by 38 runs",
-      "team1": {
-        "name": "Qualifier 1 • Abu Dhabi, Zayed Cricket Stadium Abu Dhabi Knight Riders ADKR 220",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "6 (20) Gulf Giants GG 182",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Qualifier 1 • Abu Dhabi, Zayed Cricket Stadium Abu Dhabi Knight Riders ADKR 220-6 (20) Gulf Giants GG 182-5 (20) Abu Dhabi Knight Riders won by 38 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "85th Match, Group A • Bengaluru, Acharya Stadium Karunada Gaja Pade KGP 61 (9) Rajasthani Yodhas RAJY 62-4 (6.1) Rajasthani Yodhas won by 6 wkts",
-      "team1": {
-        "name": "85th Match, Group A • Bengaluru, Acharya Stadium Karunada Gaja Pade KGP 61 (9) Rajasthani Yodhas RAJY 62",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "4 (6.1) Rajasthani Yodhas won by 6 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "85th Match, Group A • Bengaluru, Acharya Stadium Karunada Gaja Pade KGP 61 (9) Rajasthani Yodhas RAJY 62-4 (6.1) Rajasthani Yodhas won by 6 wkts",
+      "score": "12h Match • Dunedin, University Oval Otago OTG 291 & 140 Northern Districts ND 411 & 25-0 Northern Districts won by 10 wkts",
       "status": "Match Details"
     }
   ]
