@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-17 23:33:31 UTC",
-  "total_matches": 46,
+  "last_updated": "2026-12-18 02:42:15 UTC",
+  "total_matches": 47,
   "matches": [
+    {
+      "title": "NZ vs AUS - NZ opt to bat",
+      "team1": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "team2": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "NZ vs AUS - NZ opt to bat",
+      "status": "Match Details"
+    },
     {
       "title": "ENG vs RSA - Stumps",
       "team1": {
@@ -14,6 +27,19 @@
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "score": "ENG vs RSA - Stumps",
+      "status": "Match Details"
+    },
+    {
+      "title": "MLS vs ADS - Preview",
+      "team1": {
+        "name": "MLS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "ADS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "MLS vs ADS - Preview",
       "status": "Match Details"
     },
     {
@@ -30,42 +56,16 @@
       "status": "Match Details"
     },
     {
-      "title": "NZ vs AUS - Stumps",
+      "title": "GG vs DCP - Preview",
       "team1": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "score": "NZ vs AUS - Stumps",
-      "status": "Match Details"
-    },
-    {
-      "title": "HBH vs BRH - BRH won",
-      "team1": {
-        "name": "HBH",
+        "name": "GG",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "BRH",
+        "name": "DCP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "HBH vs BRH - BRH won",
-      "status": "Match Details"
-    },
-    {
-      "title": "IND vs SL - IND won",
-      "team1": {
-        "name": "IND",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "SL",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "IND vs SL - IND won",
+      "score": "GG vs DCP - Preview",
       "status": "Match Details"
     },
     {
@@ -199,6 +199,19 @@
       "status": "Match Details"
     },
     {
+      "title": "Philippines vs Uzbekistan 3rd Match",
+      "team1": {
+        "name": "Philippines",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uzbekistan 3rd Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Philippines vs Uzbekistan 3rd Match",
+      "status": "Match Details"
+    },
+    {
       "title": "Gambia vs Mali 5th T20I",
       "team1": {
         "name": "Gambia",
@@ -277,6 +290,19 @@
       "status": "Match Details"
     },
     {
+      "title": "Auckland vs Central Districts 10th Match",
+      "team1": {
+        "name": "Auckland",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Central Districts 10th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Auckland vs Central Districts 10th Match",
+      "status": "Match Details"
+    },
+    {
       "title": "Wellington vs Canterbury 11th Match",
       "team1": {
         "name": "Wellington",
@@ -300,19 +326,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Otago vs Northern Districts 12h Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Auckland vs Central Districts LIVE 10th Match",
-      "team1": {
-        "name": "Auckland",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Central Districts LIVE 10th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Auckland vs Central Districts LIVE 10th Match",
       "status": "Match Details"
     },
     {
@@ -576,29 +589,29 @@
       "status": "Match Details"
     },
     {
-      "title": "5th T20I • Serrekunda, MRC Cricket Oval Gambia GM 157-9 (20) Mali MALI 128-8 (20) Gambia won by 29 runs",
+      "title": "10th Match • Napier, McLean Park Auckland AKL 147 & 261 Central Districts CD 127 & 285-7 Central Districts won by 3 wkts",
       "team1": {
-        "name": "5th T20I • Serrekunda, MRC Cricket Oval Gambia GM 157",
+        "name": "10th Match • Napier, McLean Park Auckland AKL 147 & 261 Central Districts CD 127 & 285",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "9 (20) Mali MALI 128",
+        "name": "7 Central Districts won by 3 wkts",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "5th T20I • Serrekunda, MRC Cricket Oval Gambia GM 157-9 (20) Mali MALI 128-8 (20) Gambia won by 29 runs",
+      "score": "10th Match • Napier, McLean Park Auckland AKL 147 & 261 Central Districts CD 127 & 285-7 Central Districts won by 3 wkts",
       "status": "Match Details"
     },
     {
-      "title": "Eliminator • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 168-7 (20) MI Emirates MIE 163 (19.5) Dubai Capitals won by 5 runs",
+      "title": "2nd ODI • Roseau, Dominica, Windsor Park West Indies Women WIW 295-7 (50) Pakistan Women PAKW 256-9 (50) West Indies Women won by 39 runs",
       "team1": {
-        "name": "Eliminator • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 168",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "2nd ODI • Roseau, Dominica, Windsor Park West Indies Women WIW 295",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "7 (20) MI Emirates MIE 163 (19.5) Dubai Capitals won by 5 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "7 (50) Pakistan Women PAKW 256",
+        "flag": "https://flagcdn.com/w80/pk.png"
       },
-      "score": "Eliminator • Dubai, Dubai International Cricket Stadium Dubai Capitals DCP 168-7 (20) MI Emirates MIE 163 (19.5) Dubai Capitals won by 5 runs",
+      "score": "2nd ODI • Roseau, Dominica, Windsor Park West Indies Women WIW 295-7 (50) Pakistan Women PAKW 256-9 (50) West Indies Women won by 39 runs",
       "status": "Match Details"
     }
   ]
