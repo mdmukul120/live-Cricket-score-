@@ -1,34 +1,8 @@
 {
   "status": "success",
-  "last_updated": "2026-12-18 15:34:28 UTC",
-  "total_matches": 77,
+  "last_updated": "2026-12-18 23:36:02 UTC",
+  "total_matches": 67,
   "matches": [
-    {
-      "title": "ENG vs RSA - Stumps",
-      "team1": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "ENG vs RSA - Stumps",
-      "status": "Match Details"
-    },
-    {
-      "title": "GG vs DCP - DCP opt to bowl",
-      "team1": {
-        "name": "GG",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "DCP",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "GG vs DCP - DCP opt to bowl",
-      "status": "Match Details"
-    },
     {
       "title": "NZ vs AUS - Stumps",
       "team1": {
@@ -56,6 +30,19 @@
       "status": "Match Details"
     },
     {
+      "title": "ENG vs RSA - Stumps",
+      "team1": {
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "ENG vs RSA - Stumps",
+      "status": "Match Details"
+    },
+    {
       "title": "RSAW vs INDW - Preview",
       "team1": {
         "name": "RSAW",
@@ -66,6 +53,19 @@
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "score": "RSAW vs INDW - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "INDWA vs ENGAW - Preview",
+      "team1": {
+        "name": "INDWA",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "team2": {
+        "name": "ENGAW",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "INDWA vs ENGAW - Preview",
       "status": "Match Details"
     },
     {
@@ -238,42 +238,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Gambia vs Mali 5th T20I",
-      "team1": {
-        "name": "Gambia",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Mali 5th T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Gambia vs Mali 5th T20I",
-      "status": "Match Details"
-    },
-    {
-      "title": "Dubai Capitals vs MI Emirates Eliminator",
-      "team1": {
-        "name": "Dubai Capitals",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "MI Emirates Eliminator",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Dubai Capitals vs MI Emirates Eliminator",
-      "status": "Match Details"
-    },
-    {
-      "title": "Gulf Giants vs Dubai Capitals LIVE Qualifier 2",
+      "title": "Gulf Giants vs Dubai Capitals Qualifier 2",
       "team1": {
         "name": "Gulf Giants",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Dubai Capitals LIVE Qualifier 2",
+        "name": "Dubai Capitals Qualifier 2",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Gulf Giants vs Dubai Capitals LIVE Qualifier 2",
+      "score": "Gulf Giants vs Dubai Capitals Qualifier 2",
       "status": "Match Details"
     },
     {
@@ -352,71 +326,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Bengal vs Odisha Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Mumbai vs Jharkhand Group B",
-      "team1": {
-        "name": "Mumbai",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Jharkhand Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Mumbai vs Jharkhand Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Chandigarh vs Goa Group C",
-      "team1": {
-        "name": "Chandigarh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Goa Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Chandigarh vs Goa Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Maharashtra Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Maharashtra Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Maharashtra Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Himachal Pradesh vs Chhattisgarh Group C",
-      "team1": {
-        "name": "Himachal Pradesh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chhattisgarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Himachal Pradesh vs Chhattisgarh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Delhi vs Rajasthan Group C",
-      "team1": {
-        "name": "Delhi",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Delhi vs Rajasthan Group C",
       "status": "Match Details"
     },
     {
@@ -511,16 +420,81 @@
       "status": "Match Details"
     },
     {
-      "title": "England Lions vs South Africa A LIVE 2nd Unofficial Test",
+      "title": "Mumbai vs Jharkhand Group B",
+      "team1": {
+        "name": "Mumbai",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Jharkhand Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Mumbai vs Jharkhand Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Chandigarh vs Goa Group C",
+      "team1": {
+        "name": "Chandigarh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Goa Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Chandigarh vs Goa Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Maharashtra Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Maharashtra Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Maharashtra Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Himachal Pradesh vs Chhattisgarh Group C",
+      "team1": {
+        "name": "Himachal Pradesh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chhattisgarh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Himachal Pradesh vs Chhattisgarh Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Delhi vs Rajasthan Group C",
+      "team1": {
+        "name": "Delhi",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Delhi vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "England Lions vs South Africa A 2nd Unofficial Test",
       "team1": {
         "name": "England Lions",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "South Africa A LIVE 2nd Unofficial Test",
+        "name": "South Africa A 2nd Unofficial Test",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "England Lions vs South Africa A LIVE 2nd Unofficial Test",
+      "score": "England Lions vs South Africa A 2nd Unofficial Test",
       "status": "Match Details"
     },
     {
@@ -615,32 +589,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Chhattisgarh Cheetahs vs Mumbai Royals 88th Match, Group A",
-      "team1": {
-        "name": "Chhattisgarh Cheetahs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Mumbai Royals 88th Match, Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Chhattisgarh Cheetahs vs Mumbai Royals 88th Match, Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Rajasthani Yodhas vs Kadhamba Kings Goa 89th Match, Super 16 (A1 V A3)",
-      "team1": {
-        "name": "Rajasthani Yodhas",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Kadhamba Kings Goa 89th Match, Super 16 (A1 V A3)",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Rajasthani Yodhas vs Kadhamba Kings Goa 89th Match, Super 16 (A1 V A3)",
-      "status": "Match Details"
-    },
-    {
       "title": "Uttara Raptors vs Mumbai Royals 90th Match, Super 16 (A2 V A4)",
       "team1": {
         "name": "Uttara Raptors",
@@ -680,16 +628,16 @@
       "status": "Match Details"
     },
     {
-      "title": "MP Malwa Royals vs Punjab Golden Fighters LIVE 93rd Match, Group D",
+      "title": "MP Malwa Royals vs Punjab Golden Fighters 93rd Match, Group D",
       "team1": {
         "name": "MP Malwa Royals",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Punjab Golden Fighters LIVE 93rd Match, Group D",
+        "name": "Punjab Golden Fighters 93rd Match, Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MP Malwa Royals vs Punjab Golden Fighters LIVE 93rd Match, Group D",
+      "score": "MP Malwa Royals vs Punjab Golden Fighters 93rd Match, Group D",
       "status": "Match Details"
     },
     {
@@ -914,94 +862,16 @@
       "status": "Match Details"
     },
     {
-      "title": "6th Match • Gelephu, Gelephu International Cricket Ground Bahrain BHR 180-4 (20) Maldives MDV 109-9 (20) Bahrain won by 71 runs",
+      "title": "Qualifier 2 • Sharjah, Sharjah Cricket Stadium Gulf Giants GG 164 (20) Dubai Capitals DCP 114 (18.2) Gulf Giants won by 50 runs",
       "team1": {
-        "name": "6th Match • Gelephu, Gelephu International Cricket Ground Bahrain BHR 180",
+        "name": "Qualifier 2 • Sharjah, Sharjah Cricket Stadium Gulf Giants GG 164 (20) Dubai Capitals DCP 114 (18.2) Gulf Giants won by 50 runs",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "4 (20) Maldives MDV 109",
+        "name": "Team 2",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "6th Match • Gelephu, Gelephu International Cricket Ground Bahrain BHR 180-4 (20) Maldives MDV 109-9 (20) Bahrain won by 71 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "23rd Match • Kirtipur, Tribhuvan University International Cricket Ground Nepal NEP 240-8 (50) Namibia NAM 232 (50) Nepal won by 8 runs",
-      "team1": {
-        "name": "23rd Match • Kirtipur, Tribhuvan University International Cricket Ground Nepal NEP 240",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "8 (50) Namibia NAM 232 (50) Nepal won by 8 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "23rd Match • Kirtipur, Tribhuvan University International Cricket Ground Nepal NEP 240-8 (50) Namibia NAM 232 (50) Nepal won by 8 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "5th Match • Melbourne, Melbourne Cricket Ground Adelaide Strikers ADS 155-5 (20) Melbourne Stars MLS 157-5 (19.2) Melbourne Stars won by 5 wkts",
-      "team1": {
-        "name": "5th Match • Melbourne, Melbourne Cricket Ground Adelaide Strikers ADS 155",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "5 (20) Melbourne Stars MLS 157",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "5th Match • Melbourne, Melbourne Cricket Ground Adelaide Strikers ADS 155-5 (20) Melbourne Stars MLS 157-5 (19.2) Melbourne Stars won by 5 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "92nd Match, Group D • Bengaluru, Acharya Stadium Real Challengers Bengaluru RCBNG 102-5 (9) Coral Strikers Lakshadweep CSL 32-8 (9) Real Challengers Bengaluru won by 70 runs",
-      "team1": {
-        "name": "92nd Match, Group D • Bengaluru, Acharya Stadium Real Challengers Bengaluru RCBNG 102",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "5 (9) Coral Strikers Lakshadweep CSL 32",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "92nd Match, Group D • Bengaluru, Acharya Stadium Real Challengers Bengaluru RCBNG 102-5 (9) Coral Strikers Lakshadweep CSL 32-8 (9) Real Challengers Bengaluru won by 70 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "91st Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 105-5 (9) Hima Hawks North East HHNE 39 (7.4) Jharkhand Vanguard won by 66 runs",
-      "team1": {
-        "name": "91st Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 105",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "5 (9) Hima Hawks North East HHNE 39 (7.4) Jharkhand Vanguard won by 66 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "91st Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 105-5 (9) Hima Hawks North East HHNE 39 (7.4) Jharkhand Vanguard won by 66 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "90th Match, Super 16 (A2 V A4) • Bengaluru, Acharya Stadium Uttara Raptors UTR 85-8 (9) Mumbai Royals MUMR 88-4 (7.5) Mumbai Royals won by 6 wkts",
-      "team1": {
-        "name": "90th Match, Super 16 (A2 V A4) • Bengaluru, Acharya Stadium Uttara Raptors UTR 85",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "8 (9) Mumbai Royals MUMR 88",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "90th Match, Super 16 (A2 V A4) • Bengaluru, Acharya Stadium Uttara Raptors UTR 85-8 (9) Mumbai Royals MUMR 88-4 (7.5) Mumbai Royals won by 6 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Semi Final 2 (A1 v B2) • Dubai, ICC Academy Ground No 2 India Women U19 INDWU19 141-4 (20) Bangladesh Women U19 BANWU19 86 (17.3) India Women U19 won by 55 runs",
-      "team1": {
-        "name": "Semi Final 2 (A1 v B2) • Dubai, ICC Academy Ground No 2 India Women U19 INDWU19 141",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "4 (20) Bangladesh Women U19 BANWU19 86 (17.3) India Women U19 won by 55 runs",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "score": "Semi Final 2 (A1 v B2) • Dubai, ICC Academy Ground No 2 India Women U19 INDWU19 141-4 (20) Bangladesh Women U19 BANWU19 86 (17.3) India Women U19 won by 55 runs",
+      "score": "Qualifier 2 • Sharjah, Sharjah Cricket Stadium Gulf Giants GG 164 (20) Dubai Capitals DCP 114 (18.2) Gulf Giants won by 50 runs",
       "status": "Match Details"
     }
   ]
