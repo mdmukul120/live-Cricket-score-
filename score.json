@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated": "2026-12-19 18:52:46 UTC",
-  "total_matches": 68,
+  "last_updated": "2026-12-19 21:52:54 UTC",
+  "total_matches": 64,
   "matches": [
     {
       "title": "SL vs IND - IND won",
@@ -17,7 +17,7 @@
       "status": "Match Details"
     },
     {
-      "title": "INDW vs RSAW - Need 149 off 42b",
+      "title": "INDW vs RSAW - INDW won",
       "team1": {
         "name": "INDW",
         "flag": "https://flagcdn.com/w80/in.png"
@@ -26,7 +26,7 @@
         "name": "RSAW",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "INDW vs RSAW - Need 149 off 42b",
+      "score": "INDW vs RSAW - INDW won",
       "status": "Match Details"
     },
     {
@@ -251,6 +251,19 @@
       "status": "Match Details"
     },
     {
+      "title": "Uttar Pradesh vs Puducherry Group D",
+      "team1": {
+        "name": "Uttar Pradesh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Puducherry Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Uttar Pradesh vs Puducherry Group D",
+      "status": "Match Details"
+    },
+    {
       "title": "Assam vs Karnataka Group D",
       "team1": {
         "name": "Assam",
@@ -287,19 +300,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Bengal vs Odisha Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Uttar Pradesh vs Puducherry Group D",
-      "team1": {
-        "name": "Uttar Pradesh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Puducherry Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Uttar Pradesh vs Puducherry Group D",
       "status": "Match Details"
     },
     {
@@ -563,19 +563,6 @@
       "status": "Match Details"
     },
     {
-      "title": "MP Malwa Royals vs Punjab Golden Fighters 93rd Match, Group D",
-      "team1": {
-        "name": "MP Malwa Royals",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Punjab Golden Fighters 93rd Match, Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "MP Malwa Royals vs Punjab Golden Fighters 93rd Match, Group D",
-      "status": "Match Details"
-    },
-    {
       "title": "Jharkhand Vanguard vs South Zone PDC 94th Match, Group D",
       "team1": {
         "name": "Jharkhand Vanguard",
@@ -758,16 +745,16 @@
       "status": "Match Details"
     },
     {
-      "title": "India Women vs South Africa Women LIVE 2nd ODI",
+      "title": "India Women vs South Africa Women 2nd ODI",
       "team1": {
         "name": "India Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "South Africa Women LIVE 2nd ODI",
+        "name": "South Africa Women 2nd ODI",
         "flag": "https://flagcdn.com/w80/za.png"
       },
-      "score": "India Women vs South Africa Women LIVE 2nd ODI",
+      "score": "India Women vs South Africa Women 2nd ODI",
       "status": "Match Details"
     },
     {
@@ -823,32 +810,6 @@
       "status": "Match Details"
     },
     {
-      "title": "3rd ODI • Ahmedabad, Narendra Modi Stadium Sri Lanka SL 311-5 (50) India IND 314-1 (47.2) India won by 9 wkts",
-      "team1": {
-        "name": "3rd ODI • Ahmedabad, Narendra Modi Stadium Sri Lanka SL 311",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "team2": {
-        "name": "5 (50) India IND 314",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "3rd ODI • Ahmedabad, Narendra Modi Stadium Sri Lanka SL 311-5 (50) India IND 314-1 (47.2) India won by 9 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Final • Gelephu, Gelephu International Cricket Ground Bahrain BHR 173-5 (20) Bhutan BTN 129-9 (20) Bahrain won by 44 runs",
-      "team1": {
-        "name": "Final • Gelephu, Gelephu International Cricket Ground Bahrain BHR 173",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "5 (20) Bhutan BTN 129",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Final • Gelephu, Gelephu International Cricket Ground Bahrain BHR 173-5 (20) Bhutan BTN 129-9 (20) Bahrain won by 44 runs",
-      "status": "Match Details"
-    },
-    {
       "title": "97th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 103-6 (9) Jharkhand Vanguard JHV 73-6 (9) Punjab Golden Fighters won by 30 runs",
       "team1": {
         "name": "97th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 103",
@@ -862,29 +823,16 @@
       "status": "Match Details"
     },
     {
-      "title": "96th Match, Group D • Bengaluru, Acharya Stadium MP Malwa Royals MPMR 76-7 (9) Coral Strikers Lakshadweep CSL 44-9 (9) MP Malwa Royals won by 32 runs",
+      "title": "2nd ODI • Cape Town, Newlands India Women INDW 366-5 (50) South Africa Women RSAW 236 (46) India Women won by 130 runs",
       "team1": {
-        "name": "96th Match, Group D • Bengaluru, Acharya Stadium MP Malwa Royals MPMR 76",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "2nd ODI • Cape Town, Newlands India Women INDW 366",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "7 (9) Coral Strikers Lakshadweep CSL 44",
-        "flag": "https://flagcdn.com/w80/lk.png"
+        "name": "5 (50) South Africa Women RSAW 236 (46) India Women won by 130 runs",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "96th Match, Group D • Bengaluru, Acharya Stadium MP Malwa Royals MPMR 76-7 (9) Coral Strikers Lakshadweep CSL 44-9 (9) MP Malwa Royals won by 32 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "95th Match, Group D • Bengaluru, Acharya Stadium Hima Hawks North East HHNE 44 (8.5) Real Challengers Bengaluru RCBNG 50-5 (7) Real Challengers Bengaluru won by 5 wkts",
-      "team1": {
-        "name": "95th Match, Group D • Bengaluru, Acharya Stadium Hima Hawks North East HHNE 44 (8.5) Real Challengers Bengaluru RCBNG 50",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "5 (7) Real Challengers Bengaluru won by 5 wkts",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "95th Match, Group D • Bengaluru, Acharya Stadium Hima Hawks North East HHNE 44 (8.5) Real Challengers Bengaluru RCBNG 50-5 (7) Real Challengers Bengaluru won by 5 wkts",
+      "score": "2nd ODI • Cape Town, Newlands India Women INDW 366-5 (50) South Africa Women RSAW 236 (46) India Women won by 130 runs",
       "status": "Match Details"
     }
   ]
