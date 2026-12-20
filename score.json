@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated": "2026-12-20 20:02:21 UTC",
-  "total_matches": 61,
+  "last_updated": "2026-12-20 23:26:16 UTC",
+  "total_matches": 58,
   "matches": [
     {
       "title": "NZ vs AUS - Stumps",
@@ -43,16 +43,16 @@
       "status": "Match Details"
     },
     {
-      "title": "NZW vs BANW - Preview",
+      "title": "BANW vs NZW - Rain",
       "team1": {
-        "name": "NZW",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
         "name": "BANW",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "NZW vs BANW - Preview",
+      "team2": {
+        "name": "NZW",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "BANW vs NZW - Rain",
       "status": "Match Details"
     },
     {
@@ -693,29 +693,29 @@
       "status": "Match Details"
     },
     {
-      "title": "West Indies Women vs Pakistan Women 3rd ODI",
+      "title": "Pakistan Women vs West Indies Women 3rd ODI",
       "team1": {
-        "name": "West Indies Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Pakistan Women 3rd ODI",
+        "name": "Pakistan Women",
         "flag": "https://flagcdn.com/w80/pk.png"
       },
-      "score": "West Indies Women vs Pakistan Women 3rd ODI",
+      "team2": {
+        "name": "West Indies Women 3rd ODI",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "Pakistan Women vs West Indies Women 3rd ODI",
       "status": "Match Details"
     },
     {
-      "title": "New Zealand Women vs Bangladesh Women 2nd ODI",
+      "title": "Bangladesh Women vs New Zealand Women 2nd ODI",
       "team1": {
-        "name": "New Zealand Women",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
-        "name": "Bangladesh Women 2nd ODI",
+        "name": "Bangladesh Women",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "New Zealand Women vs Bangladesh Women 2nd ODI",
+      "team2": {
+        "name": "New Zealand Women 2nd ODI",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "Bangladesh Women vs New Zealand Women 2nd ODI",
       "status": "Match Details"
     },
     {
@@ -745,19 +745,6 @@
       "status": "Match Details"
     },
     {
-      "title": "1st Test • Johannesburg, The Wanderers Stadium England ENG 372 & 328-8 d South Africa RSA 150 & 332 England won by 218 runs",
-      "team1": {
-        "name": "1st Test • Johannesburg, The Wanderers Stadium England ENG 372 & 328",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "8 d South Africa RSA 150 & 332 England won by 218 runs",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "1st Test • Johannesburg, The Wanderers Stadium England ENG 372 & 328-8 d South Africa RSA 150 & 332 England won by 218 runs",
-      "status": "Match Details"
-    },
-    {
       "title": "Final • Dubai, Dubai International Cricket Stadium Gulf Giants GG 144-4 (20) Abu Dhabi Knight Riders ADKR 145-0 (16.1) Abu Dhabi Knight Riders won by 10 wkts",
       "team1": {
         "name": "Final • Dubai, Dubai International Cricket Stadium Gulf Giants GG 144",
@@ -768,32 +755,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Final • Dubai, Dubai International Cricket Stadium Gulf Giants GG 144-4 (20) Abu Dhabi Knight Riders ADKR 145-0 (16.1) Abu Dhabi Knight Riders won by 10 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "101st Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 118-3 (9) Coral Strikers Lakshadweep CSL 60-4 (9) Maharashtra Super Strikers won by 58 runs",
-      "team1": {
-        "name": "101st Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 118",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "3 (9) Coral Strikers Lakshadweep CSL 60",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "101st Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 118-3 (9) Coral Strikers Lakshadweep CSL 60-4 (9) Maharashtra Super Strikers won by 58 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "100th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 81-6 (9) South Zone PDC SZP 42-9 (9) Punjab Golden Fighters won by 39 runs",
-      "team1": {
-        "name": "100th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 81",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "6 (9) South Zone PDC SZP 42",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "100th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 81-6 (9) South Zone PDC SZP 42-9 (9) Punjab Golden Fighters won by 39 runs",
       "status": "Match Details"
     }
   ]
