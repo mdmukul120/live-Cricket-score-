@@ -1,10 +1,23 @@
 {
   "status": "success",
-  "last_updated": "2026-12-20 16:07:09 UTC",
-  "total_matches": 72,
+  "last_updated": "2026-12-20 20:02:21 UTC",
+  "total_matches": 61,
   "matches": [
     {
-      "title": "GG vs ADKR - GG opt to bat",
+      "title": "NZ vs AUS - Stumps",
+      "team1": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "team2": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "NZ vs AUS - Stumps",
+      "status": "Match Details"
+    },
+    {
+      "title": "GG vs ADKR - ADKR won",
       "team1": {
         "name": "GG",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -13,7 +26,7 @@
         "name": "ADKR",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "GG vs ADKR - GG opt to bat",
+      "score": "GG vs ADKR - ADKR won",
       "status": "Match Details"
     },
     {
@@ -30,55 +43,29 @@
       "status": "Match Details"
     },
     {
-      "title": "NZ vs AUS - Stumps",
+      "title": "NZW vs BANW - Preview",
       "team1": {
-        "name": "NZ",
+        "name": "NZW",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
       "team2": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
+        "name": "BANW",
+        "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "NZ vs AUS - Stumps",
+      "score": "NZW vs BANW - Preview",
       "status": "Match Details"
     },
     {
-      "title": "HBH vs PRS - PRS won",
+      "title": "TN vs AP - Preview",
       "team1": {
-        "name": "HBH",
+        "name": "TN",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "PRS",
+        "name": "AP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "HBH vs PRS - PRS won",
-      "status": "Match Details"
-    },
-    {
-      "title": "SL vs IND - IND won",
-      "team1": {
-        "name": "SL",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "team2": {
-        "name": "IND",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "SL vs IND - IND won",
-      "status": "Match Details"
-    },
-    {
-      "title": "Sri Lanka vs India 3rd ODI",
-      "team1": {
-        "name": "Sri Lanka",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "team2": {
-        "name": "India 3rd ODI",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "Sri Lanka vs India 3rd ODI",
+      "score": "TN vs AP - Preview",
       "status": "Match Details"
     },
     {
@@ -108,19 +95,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Jersey vs Italy 26th Match",
-      "team1": {
-        "name": "Jersey",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Italy 26th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Jersey vs Italy 26th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "United Arab Emirates vs Namibia 25th Match",
       "team1": {
         "name": "United Arab Emirates",
@@ -131,6 +105,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "United Arab Emirates vs Namibia 25th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Jersey vs Italy 26th Match",
+      "team1": {
+        "name": "Jersey",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Italy 26th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Jersey vs Italy 26th Match",
       "status": "Match Details"
     },
     {
@@ -199,16 +186,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Gulf Giants vs Abu Dhabi Knight Riders LIVE Final",
+      "title": "Gulf Giants vs Abu Dhabi Knight Riders Final",
       "team1": {
         "name": "Gulf Giants",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Abu Dhabi Knight Riders LIVE Final",
+        "name": "Abu Dhabi Knight Riders Final",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Gulf Giants vs Abu Dhabi Knight Riders LIVE Final",
+      "score": "Gulf Giants vs Abu Dhabi Knight Riders Final",
       "status": "Match Details"
     },
     {
@@ -287,19 +274,6 @@
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "score": "Tripura vs Assam Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Railways vs Vidarbha Group A",
-      "team1": {
-        "name": "Railways",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Vidarbha Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Railways vs Vidarbha Group A",
       "status": "Match Details"
     },
     {
@@ -446,6 +420,19 @@
       "status": "Match Details"
     },
     {
+      "title": "Railways vs Vidarbha Group A",
+      "team1": {
+        "name": "Railways",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Vidarbha Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Railways vs Vidarbha Group A",
+      "status": "Match Details"
+    },
+    {
       "title": "England Lions vs South Africa A 2nd Unofficial Test",
       "team1": {
         "name": "England Lions",
@@ -550,32 +537,6 @@
       "status": "Match Details"
     },
     {
-      "title": "MP Malwa Royals vs Coral Strikers Lakshadweep 96th Match, Group D",
-      "team1": {
-        "name": "MP Malwa Royals",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Coral Strikers Lakshadweep 96th Match, Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "MP Malwa Royals vs Coral Strikers Lakshadweep 96th Match, Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab Golden Fighters vs Jharkhand Vanguard 97th Match, Group D",
-      "team1": {
-        "name": "Punjab Golden Fighters",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Jharkhand Vanguard 97th Match, Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab Golden Fighters vs Jharkhand Vanguard 97th Match, Group D",
-      "status": "Match Details"
-    },
-    {
       "title": "South Zone PDC vs Maharashtra Super Strikers 98th Match, Group D",
       "team1": {
         "name": "South Zone PDC",
@@ -615,16 +576,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Maharashtra Super Strikers vs Coral Strikers Lakshadweep LIVE 101st Match, Group D",
+      "title": "Maharashtra Super Strikers vs Coral Strikers Lakshadweep 101st Match, Group D",
       "team1": {
         "name": "Maharashtra Super Strikers",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Coral Strikers Lakshadweep LIVE 101st Match, Group D",
+        "name": "Coral Strikers Lakshadweep 101st Match, Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Maharashtra Super Strikers vs Coral Strikers Lakshadweep LIVE 101st Match, Group D",
+      "score": "Maharashtra Super Strikers vs Coral Strikers Lakshadweep 101st Match, Group D",
       "status": "Match Details"
     },
     {
@@ -719,19 +680,6 @@
       "status": "Match Details"
     },
     {
-      "title": "India Women vs South Africa Women 2nd ODI",
-      "team1": {
-        "name": "India Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "South Africa Women 2nd ODI",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "India Women vs South Africa Women 2nd ODI",
-      "status": "Match Details"
-    },
-    {
       "title": "Australia Women vs Sri Lanka Women 3rd ODI",
       "team1": {
         "name": "Australia Women",
@@ -810,68 +758,29 @@
       "status": "Match Details"
     },
     {
-      "title": "6th Match • Bangkok, Terdthai Cricket Ground Singapore SIN 165-5 (20) Philippines PHI 167-4 (19) Philippines won by 6 wkts",
+      "title": "Final • Dubai, Dubai International Cricket Stadium Gulf Giants GG 144-4 (20) Abu Dhabi Knight Riders ADKR 145-0 (16.1) Abu Dhabi Knight Riders won by 10 wkts",
       "team1": {
-        "name": "6th Match • Bangkok, Terdthai Cricket Ground Singapore SIN 165",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "5 (20) Philippines PHI 167",
+        "name": "Final • Dubai, Dubai International Cricket Stadium Gulf Giants GG 144",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "6th Match • Bangkok, Terdthai Cricket Ground Singapore SIN 165-5 (20) Philippines PHI 167-4 (19) Philippines won by 6 wkts",
+      "team2": {
+        "name": "4 (20) Abu Dhabi Knight Riders ADKR 145",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Final • Dubai, Dubai International Cricket Stadium Gulf Giants GG 144-4 (20) Abu Dhabi Knight Riders ADKR 145-0 (16.1) Abu Dhabi Knight Riders won by 10 wkts",
       "status": "Match Details"
     },
     {
-      "title": "5th Match • Bangkok, Terdthai Cricket Ground Philippines PHI 157-4 (20) Thailand THAI 154-7 (20) Philippines won by 3 runs",
+      "title": "101st Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 118-3 (9) Coral Strikers Lakshadweep CSL 60-4 (9) Maharashtra Super Strikers won by 58 runs",
       "team1": {
-        "name": "5th Match • Bangkok, Terdthai Cricket Ground Philippines PHI 157",
-        "flag": "https://flagcdn.com/w80/bd.png"
+        "name": "101st Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 118",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "4 (20) Thailand THAI 154",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "3 (9) Coral Strikers Lakshadweep CSL 60",
+        "flag": "https://flagcdn.com/w80/lk.png"
       },
-      "score": "5th Match • Bangkok, Terdthai Cricket Ground Philippines PHI 157-4 (20) Thailand THAI 154-7 (20) Philippines won by 3 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "25th Match • Kirtipur, Tribhuvan University International Cricket Ground United Arab Emirates UAE 228-8 (50) Namibia NAM 207-8 (50) United Arab Emirates won by 21 runs",
-      "team1": {
-        "name": "25th Match • Kirtipur, Tribhuvan University International Cricket Ground United Arab Emirates UAE 228",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "8 (50) Namibia NAM 207",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "25th Match • Kirtipur, Tribhuvan University International Cricket Ground United Arab Emirates UAE 228-8 (50) Namibia NAM 207-8 (50) United Arab Emirates won by 21 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "26th Match • Kathmandu, Mulpani Cricket Ground Jersey JER 308-4 (50) Italy ITA 289 (50) Jersey won by 19 runs",
-      "team1": {
-        "name": "26th Match • Kathmandu, Mulpani Cricket Ground Jersey JER 308",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "4 (50) Italy ITA 289 (50) Jersey won by 19 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "26th Match • Kathmandu, Mulpani Cricket Ground Jersey JER 308-4 (50) Italy ITA 289 (50) Jersey won by 19 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "7th Match • Perth, Perth Stadium Hobart Hurricanes HBH 130 (18.4) Perth Scorchers PRS 131-4 (14) Perth Scorchers won by 6 wkts",
-      "team1": {
-        "name": "7th Match • Perth, Perth Stadium Hobart Hurricanes HBH 130 (18.4) Perth Scorchers PRS 131",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "4 (14) Perth Scorchers won by 6 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "7th Match • Perth, Perth Stadium Hobart Hurricanes HBH 130 (18.4) Perth Scorchers PRS 131-4 (14) Perth Scorchers won by 6 wkts",
+      "score": "101st Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 118-3 (9) Coral Strikers Lakshadweep CSL 60-4 (9) Maharashtra Super Strikers won by 58 runs",
       "status": "Match Details"
     },
     {
@@ -885,58 +794,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "100th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 81-6 (9) South Zone PDC SZP 42-9 (9) Punjab Golden Fighters won by 39 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "99th Match, Group D • Bengaluru, Acharya Stadium Hima Hawks North East HHNE 56 (8.3) MP Malwa Royals MPMR 57-4 (7.3) MP Malwa Royals won by 6 wkts",
-      "team1": {
-        "name": "99th Match, Group D • Bengaluru, Acharya Stadium Hima Hawks North East HHNE 56 (8.3) MP Malwa Royals MPMR 57",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "4 (7.3) MP Malwa Royals won by 6 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "99th Match, Group D • Bengaluru, Acharya Stadium Hima Hawks North East HHNE 56 (8.3) MP Malwa Royals MPMR 57-4 (7.3) MP Malwa Royals won by 6 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "98th Match, Group D • Bengaluru, Acharya Stadium South Zone PDC SZP 56 (9) Maharashtra Super Strikers MSS 57-0 (3.5) Maharashtra Super Strikers won by 10 wkts",
-      "team1": {
-        "name": "98th Match, Group D • Bengaluru, Acharya Stadium South Zone PDC SZP 56 (9) Maharashtra Super Strikers MSS 57",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "0 (3.5) Maharashtra Super Strikers won by 10 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "98th Match, Group D • Bengaluru, Acharya Stadium South Zone PDC SZP 56 (9) Maharashtra Super Strikers MSS 57-0 (3.5) Maharashtra Super Strikers won by 10 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "3rd ODI • Dambulla, Rangiri Dambulla International Stadium Australia Women AUSW 332-5 (50) Sri Lanka Women SLW 281-9 (50) Australia Women won by 51 runs",
-      "team1": {
-        "name": "3rd ODI • Dambulla, Rangiri Dambulla International Stadium Australia Women AUSW 332",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "5 (50) Sri Lanka Women SLW 281",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "3rd ODI • Dambulla, Rangiri Dambulla International Stadium Australia Women AUSW 332-5 (50) Sri Lanka Women SLW 281-9 (50) Australia Women won by 51 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Final • Dubai, ICC Academy Ground No 2 India Women U19 INDWU19 172-4 (20) Sri Lanka Women U19 SLWU19 107-9 (20) India Women U19 won by 65 runs",
-      "team1": {
-        "name": "Final • Dubai, ICC Academy Ground No 2 India Women U19 INDWU19 172",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "4 (20) Sri Lanka Women U19 SLWU19 107",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "Final • Dubai, ICC Academy Ground No 2 India Women U19 INDWU19 172-4 (20) Sri Lanka Women U19 SLWU19 107-9 (20) India Women U19 won by 65 runs",
       "status": "Match Details"
     }
   ]
