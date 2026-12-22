@@ -1,34 +1,8 @@
 {
   "status": "success",
-  "last_updated": "2026-12-22 01:45:38 UTC",
-  "total_matches": 47,
+  "last_updated": "2026-12-22 08:01:37 UTC",
+  "total_matches": 44,
   "matches": [
-    {
-      "title": "NZ vs AUS - NZ won",
-      "team1": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "score": "NZ vs AUS - NZ won",
-      "status": "Match Details"
-    },
-    {
-      "title": "MLS vs BRH - BRH won",
-      "team1": {
-        "name": "MLS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "BRH",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "MLS vs BRH - BRH won",
-      "status": "Match Details"
-    },
     {
       "title": "IND vs SL - Preview",
       "team1": {
@@ -43,6 +17,19 @@
       "status": "Match Details"
     },
     {
+      "title": "MLR vs SYS - SYS opt to bowl",
+      "team1": {
+        "name": "MLR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "SYS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "MLR vs SYS - SYS opt to bowl",
+      "status": "Match Details"
+    },
+    {
       "title": "RSAW vs INDW - Preview",
       "team1": {
         "name": "RSAW",
@@ -53,6 +40,19 @@
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "score": "RSAW vs INDW - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "NZ vs AUS - NZ won",
+      "team1": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "team2": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "score": "NZ vs AUS - NZ won",
       "status": "Match Details"
     },
     {
@@ -82,19 +82,6 @@
       "status": "Match Details"
     },
     {
-      "title": "New Zealand vs Australia 2nd Test",
-      "team1": {
-        "name": "New Zealand",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
-        "name": "Australia 2nd Test",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "score": "New Zealand vs Australia 2nd Test",
-      "status": "Match Details"
-    },
-    {
       "title": "England vs South Africa 1st Test",
       "team1": {
         "name": "England",
@@ -105,32 +92,6 @@
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "score": "England vs South Africa 1st Test",
-      "status": "Match Details"
-    },
-    {
-      "title": "Nepal vs Kuwait 27th Match",
-      "team1": {
-        "name": "Nepal",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Kuwait 27th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Nepal vs Kuwait 27th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Canada vs Uganda 28th Match",
-      "team1": {
-        "name": "Canada",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Uganda 28th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Canada vs Uganda 28th Match",
       "status": "Match Details"
     },
     {
@@ -160,6 +121,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Nepal vs Kuwait 27th Match",
+      "team1": {
+        "name": "Nepal",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Kuwait 27th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Nepal vs Kuwait 27th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Canada vs Uganda 28th Match",
+      "team1": {
+        "name": "Canada",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uganda 28th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Canada vs Uganda 28th Match",
+      "status": "Match Details"
+    },
+    {
       "title": "Melbourne Stars vs Brisbane Heat 8th Match",
       "team1": {
         "name": "Melbourne Stars",
@@ -173,16 +160,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Sydney Sixers vs Melbourne Renegades 9th Match",
+      "title": "Melbourne Renegades vs Sydney Sixers 9th Match",
       "team1": {
-        "name": "Sydney Sixers",
+        "name": "Melbourne Renegades",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Melbourne Renegades 9th Match",
+        "name": "Sydney Sixers 9th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Sydney Sixers vs Melbourne Renegades 9th Match",
+      "score": "Melbourne Renegades vs Sydney Sixers 9th Match",
       "status": "Match Details"
     },
     {
@@ -235,58 +222,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Assam vs Tripura Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Chhattisgarh Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chhattisgarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Chhattisgarh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Goa vs Rajasthan Group C",
-      "team1": {
-        "name": "Goa",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Goa vs Rajasthan Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Delhi vs Chandigarh Group C",
-      "team1": {
-        "name": "Delhi",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chandigarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Delhi vs Chandigarh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Maharashtra vs Himachal Pradesh Group C",
-      "team1": {
-        "name": "Maharashtra",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Himachal Pradesh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Maharashtra vs Himachal Pradesh Group C",
       "status": "Match Details"
     },
     {
@@ -391,6 +326,58 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Gujarat vs Haryana Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Chhattisgarh Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chhattisgarh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Chhattisgarh Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Goa vs Rajasthan Group C",
+      "team1": {
+        "name": "Goa",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Goa vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Delhi vs Chandigarh Group C",
+      "team1": {
+        "name": "Delhi",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chandigarh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Delhi vs Chandigarh Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Maharashtra vs Himachal Pradesh Group C",
+      "team1": {
+        "name": "Maharashtra",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Himachal Pradesh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Maharashtra vs Himachal Pradesh Group C",
       "status": "Match Details"
     },
     {
@@ -560,32 +547,6 @@
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "score": "South Africa Women vs India Women 3rd ODI",
-      "status": "Match Details"
-    },
-    {
-      "title": "Pakistan Women vs West Indies Women 3rd ODI",
-      "team1": {
-        "name": "Pakistan Women",
-        "flag": "https://flagcdn.com/w80/pk.png"
-      },
-      "team2": {
-        "name": "West Indies Women 3rd ODI",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "Pakistan Women vs West Indies Women 3rd ODI",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bangladesh Women vs New Zealand Women 2nd ODI",
-      "team1": {
-        "name": "Bangladesh Women",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "New Zealand Women 2nd ODI",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "Bangladesh Women vs New Zealand Women 2nd ODI",
       "status": "Match Details"
     },
     {
