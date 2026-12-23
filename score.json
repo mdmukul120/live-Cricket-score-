@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated": "2026-12-22 21:05:45 UTC",
-  "total_matches": 26,
+  "last_updated": "2026-12-23 01:19:38 UTC",
+  "total_matches": 23,
   "matches": [
     {
       "title": "SL vs IND - IND won",
@@ -43,16 +43,16 @@
       "status": "Match Details"
     },
     {
-      "title": "NZW vs BANW - Preview",
+      "title": "BANW vs NZW - Innings Break",
       "team1": {
-        "name": "NZW",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
         "name": "BANW",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "NZW vs BANW - Preview",
+      "team2": {
+        "name": "NZW",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "BANW vs NZW - Innings Break",
       "status": "Match Details"
     },
     {
@@ -277,16 +277,16 @@
       "status": "Match Details"
     },
     {
-      "title": "New Zealand Women vs Bangladesh Women 3rd ODI",
+      "title": "Bangladesh Women vs New Zealand Women 3rd ODI",
       "team1": {
-        "name": "New Zealand Women",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "team2": {
-        "name": "Bangladesh Women 3rd ODI",
+        "name": "Bangladesh Women",
         "flag": "https://flagcdn.com/w80/bd.png"
       },
-      "score": "New Zealand Women vs Bangladesh Women 3rd ODI",
+      "team2": {
+        "name": "New Zealand Women 3rd ODI",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "Bangladesh Women vs New Zealand Women 3rd ODI",
       "status": "Match Details"
     },
     {
@@ -300,45 +300,6 @@
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "score": "England A Women vs India A Women Only unofficial Test",
-      "status": "Match Details"
-    },
-    {
-      "title": "1st T20I • Rajkot, Niranjan Shah Stadium, Khandheri Sri Lanka SL 168-8 (20) India IND 169-5 (16.3) India won by 5 wkts",
-      "team1": {
-        "name": "1st T20I • Rajkot, Niranjan Shah Stadium, Khandheri Sri Lanka SL 168",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "team2": {
-        "name": "8 (20) India IND 169",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "1st T20I • Rajkot, Niranjan Shah Stadium, Khandheri Sri Lanka SL 168-8 (20) India IND 169-5 (16.3) India won by 5 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "109th Match, Group D • Bengaluru, Acharya Stadium Real Challengers Bengaluru RCBNG 84-3 (9) Maharashtra Super Strikers MSS 86-0 (6) Maharashtra Super Strikers won by 10 wkts",
-      "team1": {
-        "name": "109th Match, Group D • Bengaluru, Acharya Stadium Real Challengers Bengaluru RCBNG 84",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "3 (9) Maharashtra Super Strikers MSS 86",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "109th Match, Group D • Bengaluru, Acharya Stadium Real Challengers Bengaluru RCBNG 84-3 (9) Maharashtra Super Strikers MSS 86-0 (6) Maharashtra Super Strikers won by 10 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "3rd ODI • Bloemfontein, Mangaung Oval India Women INDW 378-5 (50) South Africa Women RSAW 224 (38.3) India Women won by 154 runs",
-      "team1": {
-        "name": "3rd ODI • Bloemfontein, Mangaung Oval India Women INDW 378",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "5 (50) South Africa Women RSAW 224 (38.3) India Women won by 154 runs",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "3rd ODI • Bloemfontein, Mangaung Oval India Women INDW 378-5 (50) South Africa Women RSAW 224 (38.3) India Women won by 154 runs",
       "status": "Match Details"
     }
   ]
