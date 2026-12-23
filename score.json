@@ -1,32 +1,32 @@
 {
   "status": "success",
-  "last_updated": "2026-12-23 07:28:53 UTC",
-  "total_matches": 43,
+  "last_updated": "2026-12-23 15:07:45 UTC",
+  "total_matches": 45,
   "matches": [
     {
-      "title": "SL vs IND - IND won",
+      "title": "IND vs SL - Preview",
       "team1": {
-        "name": "SL",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "team2": {
         "name": "IND",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "SL vs IND - IND won",
+      "team2": {
+        "name": "SL",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "IND vs SL - Preview",
       "status": "Match Details"
     },
     {
-      "title": "ADS vs SYT - Preview",
+      "title": "SYT vs ADS - ADS won",
       "team1": {
-        "name": "ADS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
         "name": "SYT",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "ADS vs SYT - Preview",
+      "team2": {
+        "name": "ADS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "SYT vs ADS - ADS won",
       "status": "Match Details"
     },
     {
@@ -43,29 +43,29 @@
       "status": "Match Details"
     },
     {
-      "title": "BANW vs NZW - NZW won",
-      "team1": {
-        "name": "BANW",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "NZW",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "BANW vs NZW - NZW won",
-      "status": "Match Details"
-    },
-    {
-      "title": "MLR vs SYS - MLR won",
+      "title": "MLR vs HBH - Preview",
       "team1": {
         "name": "MLR",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "SYS",
+        "name": "HBH",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MLR vs SYS - MLR won",
+      "score": "MLR vs HBH - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "KAR vs PDC - Preview",
+      "team1": {
+        "name": "KAR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "PDC",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "KAR vs PDC - Preview",
       "status": "Match Details"
     },
     {
@@ -82,16 +82,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Thailand vs Philippines 2nd T20I",
+      "title": "India vs Sri Lanka 2nd T20I",
       "team1": {
-        "name": "Thailand",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "India",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "Philippines 2nd T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "Sri Lanka 2nd T20I",
+        "flag": "https://flagcdn.com/w80/lk.png"
       },
-      "score": "Thailand vs Philippines 2nd T20I",
+      "score": "India vs Sri Lanka 2nd T20I",
       "status": "Match Details"
     },
     {
@@ -121,29 +121,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Melbourne Renegades vs Sydney Sixers 9th Match",
+      "title": "Sydney Thunder vs Adelaide Strikers 10th Match",
+      "team1": {
+        "name": "Sydney Thunder",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Adelaide Strikers 10th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Sydney Thunder vs Adelaide Strikers 10th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Melbourne Renegades vs Hobart Hurricanes 11th Match",
       "team1": {
         "name": "Melbourne Renegades",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Sydney Sixers 9th Match",
+        "name": "Hobart Hurricanes 11th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Melbourne Renegades vs Sydney Sixers 9th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Adelaide Strikers vs Sydney Thunder 10th Match",
-      "team1": {
-        "name": "Adelaide Strikers",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Sydney Thunder 10th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Adelaide Strikers vs Sydney Thunder 10th Match",
+      "score": "Melbourne Renegades vs Hobart Hurricanes 11th Match",
       "status": "Match Details"
     },
     {
@@ -196,58 +196,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Karnataka vs Puducherry Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Services vs Haryana Group B",
-      "team1": {
-        "name": "Services",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Haryana Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Services vs Haryana Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Jammu and Kashmir vs Saurashtra Group B",
-      "team1": {
-        "name": "Jammu and Kashmir",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Saurashtra Group B",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Jammu and Kashmir vs Saurashtra Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Himachal Pradesh vs Rajasthan Group C",
-      "team1": {
-        "name": "Himachal Pradesh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Himachal Pradesh vs Rajasthan Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Delhi vs Chhattisgarh Group C",
-      "team1": {
-        "name": "Delhi",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chhattisgarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Delhi vs Chhattisgarh Group C",
       "status": "Match Details"
     },
     {
@@ -355,29 +303,55 @@
       "status": "Match Details"
     },
     {
-      "title": "MP Malwa Royals vs Real Challengers Bengaluru 106th Match, Group D",
+      "title": "Services vs Haryana Group B",
       "team1": {
-        "name": "MP Malwa Royals",
+        "name": "Services",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Real Challengers Bengaluru 106th Match, Group D",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "Haryana Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MP Malwa Royals vs Real Challengers Bengaluru 106th Match, Group D",
+      "score": "Services vs Haryana Group B",
       "status": "Match Details"
     },
     {
-      "title": "Hima Hawks North East vs South Zone PDC 107th Match, Group D",
+      "title": "Jammu and Kashmir vs Saurashtra Group B",
       "team1": {
-        "name": "Hima Hawks North East",
+        "name": "Jammu and Kashmir",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "South Zone PDC 107th Match, Group D",
+        "name": "Saurashtra Group B",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "Jammu and Kashmir vs Saurashtra Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Himachal Pradesh vs Rajasthan Group C",
+      "team1": {
+        "name": "Himachal Pradesh",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Hima Hawks North East vs South Zone PDC 107th Match, Group D",
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Himachal Pradesh vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Delhi vs Chhattisgarh Group C",
+      "team1": {
+        "name": "Delhi",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chhattisgarh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Delhi vs Chhattisgarh Group C",
       "status": "Match Details"
     },
     {
@@ -420,42 +394,81 @@
       "status": "Match Details"
     },
     {
-      "title": "Real Challengers Bengaluru vs Punjab Golden Fighters 111th Match, Group D",
+      "title": "Punjab Golden Fighters vs Real Challengers Bengaluru 111th Match, Group D",
       "team1": {
-        "name": "Real Challengers Bengaluru",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "Punjab Golden Fighters 111th Match, Group D",
+        "name": "Punjab Golden Fighters",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Real Challengers Bengaluru vs Punjab Golden Fighters 111th Match, Group D",
+      "team2": {
+        "name": "Real Challengers Bengaluru 111th Match, Group D",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "Punjab Golden Fighters vs Real Challengers Bengaluru 111th Match, Group D",
       "status": "Match Details"
     },
     {
-      "title": "Coral Strikers Lakshadweep vs Hima Hawks North East 112th Match, Group D",
+      "title": "Hima Hawks North East vs Coral Strikers Lakshadweep LIVE 112th Match, Group D",
+      "team1": {
+        "name": "Hima Hawks North East",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Coral Strikers Lakshadweep LIVE 112th Match, Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Hima Hawks North East vs Coral Strikers Lakshadweep LIVE 112th Match, Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "MP Malwa Royals vs South Zone PDC 113th Match, Group D",
+      "team1": {
+        "name": "MP Malwa Royals",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "South Zone PDC 113th Match, Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "MP Malwa Royals vs South Zone PDC 113th Match, Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Jharkhand Vanguard vs Maharashtra Super Strikers 114th Match, Group D",
+      "team1": {
+        "name": "Jharkhand Vanguard",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Maharashtra Super Strikers 114th Match, Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Jharkhand Vanguard vs Maharashtra Super Strikers 114th Match, Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab Golden Fighters vs Hima Hawks North East 115th Match, Group D",
+      "team1": {
+        "name": "Punjab Golden Fighters",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Hima Hawks North East 115th Match, Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab Golden Fighters vs Hima Hawks North East 115th Match, Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Coral Strikers Lakshadweep vs Jharkhand Vanguard 116th Match, Group D",
       "team1": {
         "name": "Coral Strikers Lakshadweep",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Hima Hawks North East 112th Match, Group D",
+        "name": "Jharkhand Vanguard 116th Match, Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Coral Strikers Lakshadweep vs Hima Hawks North East 112th Match, Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "South Zone PDC vs MP Malwa Royals 113th Match, Group D",
-      "team1": {
-        "name": "South Zone PDC",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "MP Malwa Royals 113th Match, Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "South Zone PDC vs MP Malwa Royals 113th Match, Group D",
+      "score": "Coral Strikers Lakshadweep vs Jharkhand Vanguard 116th Match, Group D",
       "status": "Match Details"
     },
     {
@@ -524,42 +537,55 @@
       "status": "Match Details"
     },
     {
-      "title": "England A Women vs India A Women Only unofficial Test",
+      "title": "2nd T20I • Bangkok, Terdthai Cricket Ground Thailand THAI 216-5 (20) Uzbekistan UZ 97-7 (20) Thailand won by 119 runs",
       "team1": {
-        "name": "England A Women",
+        "name": "2nd T20I • Bangkok, Terdthai Cricket Ground Thailand THAI 216",
+        "flag": "https://flagcdn.com/w80/bd.png"
+      },
+      "team2": {
+        "name": "5 (20) Uzbekistan UZ 97",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "2nd T20I • Bangkok, Terdthai Cricket Ground Thailand THAI 216-5 (20) Uzbekistan UZ 97-7 (20) Thailand won by 119 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "10th Match • Adelaide, Adelaide Oval Sydney Thunder SYT 133-9 (20) Adelaide Strikers ADS 135-6 (17.4) Adelaide Strikers won by 4 wkts",
+      "team1": {
+        "name": "10th Match • Adelaide, Adelaide Oval Sydney Thunder SYT 133",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "9 (20) Adelaide Strikers ADS 135",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "10th Match • Adelaide, Adelaide Oval Sydney Thunder SYT 133-9 (20) Adelaide Strikers ADS 135-6 (17.4) Adelaide Strikers won by 4 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "111th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 72 (8) Real Challengers Bengaluru RCBNG 74-3 (8.1) Real Challengers Bengaluru won by 7 wkts",
+      "team1": {
+        "name": "111th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 72 (8) Real Challengers Bengaluru RCBNG 74",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "India A Women Only unofficial Test",
-        "flag": "https://flagcdn.com/w80/in.png"
+        "name": "3 (8.1) Real Challengers Bengaluru won by 7 wkts",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "England A Women vs India A Women Only unofficial Test",
+      "score": "111th Match, Group D • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 72 (8) Real Challengers Bengaluru RCBNG 74-3 (8.1) Real Challengers Bengaluru won by 7 wkts",
       "status": "Match Details"
     },
     {
-      "title": "1st T20I • Bangkok, Terdthai Cricket Ground Uzbekistan UZ 75 (16.1) Thailand THAI 76-1 (6.4) Thailand won by 9 wkts",
+      "title": "110th Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 100-6 (9) MP Malwa Royals MPMR 86-6 (9) Jharkhand Vanguard won by 14 runs",
       "team1": {
-        "name": "1st T20I • Bangkok, Terdthai Cricket Ground Uzbekistan UZ 75 (16.1) Thailand THAI 76",
-        "flag": "https://flagcdn.com/w80/bd.png"
+        "name": "110th Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 100",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "1 (6.4) Thailand won by 9 wkts",
+        "name": "6 (9) MP Malwa Royals MPMR 86",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "1st T20I • Bangkok, Terdthai Cricket Ground Uzbekistan UZ 75 (16.1) Thailand THAI 76-1 (6.4) Thailand won by 9 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "3rd ODI • Mount Maunganui, Bay Oval Bangladesh Women BANW 162 (49.4) New Zealand Women NZW 163-5 (30.3) New Zealand Women won by 5 wkts",
-      "team1": {
-        "name": "3rd ODI • Mount Maunganui, Bay Oval Bangladesh Women BANW 162 (49.4) New Zealand Women NZW 163",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "5 (30.3) New Zealand Women won by 5 wkts",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "3rd ODI • Mount Maunganui, Bay Oval Bangladesh Women BANW 162 (49.4) New Zealand Women NZW 163-5 (30.3) New Zealand Women won by 5 wkts",
+      "score": "110th Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 100-6 (9) MP Malwa Royals MPMR 86-6 (9) Jharkhand Vanguard won by 14 runs",
       "status": "Match Details"
     }
   ]
