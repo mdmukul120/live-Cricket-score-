@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "last_updated": "2026-12-25 00:29:27 UTC",
+  "last_updated": "2026-12-25 06:53:02 UTC",
   "total_matches": 36,
   "matches": [
     {
@@ -14,6 +14,19 @@
         "flag": "https://flagcdn.com/w80/lk.png"
       },
       "score": "IND vs SL - IND won",
+      "status": "Match Details"
+    },
+    {
+      "title": "AUS vs NZ - Preview",
+      "team1": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "AUS vs NZ - Preview",
       "status": "Match Details"
     },
     {
@@ -56,19 +69,6 @@
       "status": "Match Details"
     },
     {
-      "title": "DEL vs CG - CG won",
-      "team1": {
-        "name": "DEL",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "CG",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "DEL vs CG - CG won",
-      "status": "Match Details"
-    },
-    {
       "title": "India vs Sri Lanka 2nd T20I",
       "team1": {
         "name": "India",
@@ -95,16 +95,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Thailand vs Uzbekistan 3rd T20I",
+      "title": "Thailand vs Uzbekistan LIVE 3rd T20I",
       "team1": {
         "name": "Thailand",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Uzbekistan 3rd T20I",
+        "name": "Uzbekistan LIVE 3rd T20I",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Thailand vs Uzbekistan 3rd T20I",
+      "score": "Thailand vs Uzbekistan LIVE 3rd T20I",
       "status": "Match Details"
     },
     {
@@ -134,6 +134,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Tripura vs Odisha Group D",
+      "team1": {
+        "name": "Tripura",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Odisha Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Tripura vs Odisha Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Bengal vs Kerala Group D",
+      "team1": {
+        "name": "Bengal",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "Kerala Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Bengal vs Kerala Group D",
+      "status": "Match Details"
+    },
+    {
       "title": "Uttar Pradesh vs Assam Group D",
       "team1": {
         "name": "Uttar Pradesh",
@@ -160,29 +186,42 @@
       "status": "Match Details"
     },
     {
-      "title": "Tripura vs Odisha Group D",
+      "title": "Delhi vs Chhattisgarh Group C",
       "team1": {
-        "name": "Tripura",
+        "name": "Delhi",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Odisha Group D",
+        "name": "Chhattisgarh Group C",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Tripura vs Odisha Group D",
+      "score": "Delhi vs Chhattisgarh Group C",
       "status": "Match Details"
     },
     {
-      "title": "Bengal vs Kerala Group D",
+      "title": "Goa vs Maharashtra Group C",
       "team1": {
-        "name": "Bengal",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "Kerala Group D",
+        "name": "Goa",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Bengal vs Kerala Group D",
+      "team2": {
+        "name": "Maharashtra Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Goa vs Maharashtra Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Chandigarh Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chandigarh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Chandigarh Group C",
       "status": "Match Details"
     },
     {
@@ -300,45 +339,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Rajasthan vs Himachal Pradesh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Delhi vs Chhattisgarh Group C",
-      "team1": {
-        "name": "Delhi",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chhattisgarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Delhi vs Chhattisgarh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Goa vs Maharashtra Group C",
-      "team1": {
-        "name": "Goa",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Maharashtra Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Goa vs Maharashtra Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Chandigarh Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chandigarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Chandigarh Group C",
       "status": "Match Details"
     },
     {
