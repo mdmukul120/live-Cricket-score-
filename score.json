@@ -1,21 +1,8 @@
 {
   "status": "success",
-  "last_updated": "2026-12-25 14:30:49 UTC",
-  "total_matches": 21,
+  "last_updated": "2026-12-25 20:04:07 UTC",
+  "total_matches": 19,
   "matches": [
-    {
-      "title": "IND vs SL - IND won",
-      "team1": {
-        "name": "IND",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "SL",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "IND vs SL - IND won",
-      "status": "Match Details"
-    },
     {
       "title": "AUS vs NZ - Preview",
       "team1": {
@@ -27,6 +14,19 @@
         "flag": "https://flagcdn.com/w80/nz.png"
       },
       "score": "AUS vs NZ - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "IND vs SL - IND won",
+      "team1": {
+        "name": "IND",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "team2": {
+        "name": "SL",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "IND vs SL - IND won",
       "status": "Match Details"
     },
     {
@@ -66,19 +66,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "PRS vs MLS - Preview",
-      "status": "Match Details"
-    },
-    {
-      "title": "India vs Sri Lanka 2nd T20I",
-      "team1": {
-        "name": "India",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Sri Lanka 2nd T20I",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "India vs Sri Lanka 2nd T20I",
       "status": "Match Details"
     },
     {
@@ -160,45 +147,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Hima Hawks North East vs Punjab Golden Fighters 115th Match, Group D",
-      "team1": {
-        "name": "Hima Hawks North East",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Punjab Golden Fighters 115th Match, Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Hima Hawks North East vs Punjab Golden Fighters 115th Match, Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Jharkhand Vanguard vs Coral Strikers Lakshadweep 116th Match, Group D",
-      "team1": {
-        "name": "Jharkhand Vanguard",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Coral Strikers Lakshadweep 116th Match, Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Jharkhand Vanguard vs Coral Strikers Lakshadweep 116th Match, Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Maharashtra Super Strikers vs MP Malwa Royals 117th Match, Group D",
-      "team1": {
-        "name": "Maharashtra Super Strikers",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "MP Malwa Royals 117th Match, Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Maharashtra Super Strikers vs MP Malwa Royals 117th Match, Group D",
-      "status": "Match Details"
-    },
-    {
       "title": "South Zone PDC vs Real Challengers Bengaluru 118th Match, Group D",
       "team1": {
         "name": "South Zone PDC",
@@ -212,68 +160,94 @@
       "status": "Match Details"
     },
     {
-      "title": "Punjab Golden Fighters vs Maharashtra Super Strikers LIVE 119th Match, Super 16 (D1 V D3)",
+      "title": "Punjab Golden Fighters vs Maharashtra Super Strikers 119th Match, Super 16 (D1 V D3)",
       "team1": {
         "name": "Punjab Golden Fighters",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Maharashtra Super Strikers LIVE 119th Match, Super 16 (D1 V D3)",
+        "name": "Maharashtra Super Strikers 119th Match, Super 16 (D1 V D3)",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Punjab Golden Fighters vs Maharashtra Super Strikers LIVE 119th Match, Super 16 (D1 V D3)",
+      "score": "Punjab Golden Fighters vs Maharashtra Super Strikers 119th Match, Super 16 (D1 V D3)",
       "status": "Match Details"
     },
     {
-      "title": "Real Challengers Bengaluru vs Jharkhand Vanguard 120th Match, Super 16 (D2 V D4)",
+      "title": "Jharkhand Vanguard vs Real Challengers Bengaluru 120th Match, Super 16 (D2 V D4)",
       "team1": {
-        "name": "Real Challengers Bengaluru",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "Jharkhand Vanguard",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Jharkhand Vanguard 120th Match, Super 16 (D2 V D4)",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "Real Challengers Bengaluru 120th Match, Super 16 (D2 V D4)",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "Real Challengers Bengaluru vs Jharkhand Vanguard 120th Match, Super 16 (D2 V D4)",
+      "score": "Jharkhand Vanguard vs Real Challengers Bengaluru 120th Match, Super 16 (D2 V D4)",
       "status": "Match Details"
     },
     {
-      "title": "UP Kings vs TBC Qualifier 1 (Winner of 29th and Winner of 120th)",
+      "title": "UP Kings vs Real Challengers Bengaluru Qualifier 1 (Winner of 29th and Winner of 120th)",
       "team1": {
         "name": "UP Kings",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "TBC Qualifier 1 (Winner of 29th and Winner of 120th)",
-        "flag": "https://flagcdn.com/w80/jm.png"
+        "name": "Real Challengers Bengaluru Qualifier 1 (Winner of 29th and Winner of 120th)",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "UP Kings vs TBC Qualifier 1 (Winner of 29th and Winner of 120th)",
+      "score": "UP Kings vs Real Challengers Bengaluru Qualifier 1 (Winner of 29th and Winner of 120th)",
       "status": "Match Details"
     },
     {
-      "title": "4th T20I • Bangkok, Terdthai Cricket Ground Uzbekistan UZ 130-3 (20) Thailand THAI 133-5 (14.2) Thailand won by 5 wkts",
+      "title": "Andhra Warriors vs Maharashtra Super Strikers Qualifier 2 (Winner of 30th and Winner of 119th)",
       "team1": {
-        "name": "4th T20I • Bangkok, Terdthai Cricket Ground Uzbekistan UZ 130",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "3 (20) Thailand THAI 133",
+        "name": "Andhra Warriors",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "4th T20I • Bangkok, Terdthai Cricket Ground Uzbekistan UZ 130-3 (20) Thailand THAI 133-5 (14.2) Thailand won by 5 wkts",
+      "team2": {
+        "name": "Maharashtra Super Strikers Qualifier 2 (Winner of 30th and Winner of 119th)",
+        "flag": "https://flagcdn.com/w80/jm.png"
+      },
+      "score": "Andhra Warriors vs Maharashtra Super Strikers Qualifier 2 (Winner of 30th and Winner of 119th)",
       "status": "Match Details"
     },
     {
-      "title": "118th Match, Group D • Bengaluru, Acharya Stadium South Zone PDC SZP 66 (9) Real Challengers Bengaluru RCBNG 70-2 (6.5) Real Challengers Bengaluru won by 8 wkts",
+      "title": "South Africa Women vs India Women 1st T20I",
       "team1": {
-        "name": "118th Match, Group D • Bengaluru, Acharya Stadium South Zone PDC SZP 66 (9) Real Challengers Bengaluru RCBNG 70",
+        "name": "South Africa Women",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "India Women 1st T20I",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "South Africa Women vs India Women 1st T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "120th Match, Super 16 (D2 V D4) • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 72-8 (9) Real Challengers Bengaluru RCBNG 73-1 (7.4) Real Challengers Bengaluru won by 9 wkts",
+      "team1": {
+        "name": "120th Match, Super 16 (D2 V D4) • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 72",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "team2": {
-        "name": "2 (6.5) Real Challengers Bengaluru won by 8 wkts",
+        "name": "8 (9) Real Challengers Bengaluru RCBNG 73",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "118th Match, Group D • Bengaluru, Acharya Stadium South Zone PDC SZP 66 (9) Real Challengers Bengaluru RCBNG 70-2 (6.5) Real Challengers Bengaluru won by 8 wkts",
+      "score": "120th Match, Super 16 (D2 V D4) • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 72-8 (9) Real Challengers Bengaluru RCBNG 73-1 (7.4) Real Challengers Bengaluru won by 9 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "119th Match, Super 16 (D1 V D3) • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 62-9 (9) Maharashtra Super Strikers MSS 66-6 (7.3) Maharashtra Super Strikers won by 4 wkts",
+      "team1": {
+        "name": "119th Match, Super 16 (D1 V D3) • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 62",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "9 (9) Maharashtra Super Strikers MSS 66",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "119th Match, Super 16 (D1 V D3) • Bengaluru, Acharya Stadium Punjab Golden Fighters PGF 62-9 (9) Maharashtra Super Strikers MSS 66-6 (7.3) Maharashtra Super Strikers won by 4 wkts",
       "status": "Match Details"
     }
   ]
