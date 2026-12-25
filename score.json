@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_updated": "2026-12-24 20:21:30 UTC",
-  "total_matches": 38,
+  "last_updated": "2026-12-25 00:29:27 UTC",
+  "total_matches": 36,
   "matches": [
     {
       "title": "IND vs SL - IND won",
@@ -82,6 +82,19 @@
       "status": "Match Details"
     },
     {
+      "title": "Australia vs New Zealand 3rd Test",
+      "team1": {
+        "name": "Australia",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "New Zealand 3rd Test",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "Australia vs New Zealand 3rd Test",
+      "status": "Match Details"
+    },
+    {
       "title": "Thailand vs Uzbekistan 3rd T20I",
       "team1": {
         "name": "Thailand",
@@ -121,32 +134,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Tripura vs Odisha Group D",
-      "team1": {
-        "name": "Tripura",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Odisha Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Tripura vs Odisha Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bengal vs Kerala Group D",
-      "team1": {
-        "name": "Bengal",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "Kerala Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Bengal vs Kerala Group D",
-      "status": "Match Details"
-    },
-    {
       "title": "Uttar Pradesh vs Assam Group D",
       "team1": {
         "name": "Uttar Pradesh",
@@ -170,6 +157,32 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Karnataka vs Puducherry Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Tripura vs Odisha Group D",
+      "team1": {
+        "name": "Tripura",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Odisha Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Tripura vs Odisha Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Bengal vs Kerala Group D",
+      "team1": {
+        "name": "Bengal",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "Kerala Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Bengal vs Kerala Group D",
       "status": "Match Details"
     },
     {
@@ -456,45 +469,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Mizoram vs Nagaland Plate",
-      "status": "Match Details"
-    },
-    {
-      "title": "2nd T20I • Cuttack, Barabati Stadium India IND 191-8 (20) Sri Lanka SL 161-7 (20) India won by 30 runs",
-      "team1": {
-        "name": "2nd T20I • Cuttack, Barabati Stadium India IND 191",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "8 (20) Sri Lanka SL 161",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "2nd T20I • Cuttack, Barabati Stadium India IND 191-8 (20) Sri Lanka SL 161-7 (20) India won by 30 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "117th Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 113-6 (9) MP Malwa Royals MPMR 45 (9) Maharashtra Super Strikers won by 68 runs",
-      "team1": {
-        "name": "117th Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 113",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "6 (9) MP Malwa Royals MPMR 45 (9) Maharashtra Super Strikers won by 68 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "117th Match, Group D • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 113-6 (9) MP Malwa Royals MPMR 45 (9) Maharashtra Super Strikers won by 68 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "116th Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 76 (9) Coral Strikers Lakshadweep CSL 43-9 (9) Jharkhand Vanguard won by 33 runs",
-      "team1": {
-        "name": "116th Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 76 (9) Coral Strikers Lakshadweep CSL 43",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "9 (9) Jharkhand Vanguard won by 33 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "116th Match, Group D • Bengaluru, Acharya Stadium Jharkhand Vanguard JHV 76 (9) Coral Strikers Lakshadweep CSL 43-9 (9) Jharkhand Vanguard won by 33 runs",
       "status": "Match Details"
     }
   ]
