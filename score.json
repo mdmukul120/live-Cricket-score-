@@ -1,36 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-26 05:09:50 UTC",
-  "total_matches": 37,
+  "last_updated": "2026-12-26 11:42:36 UTC",
+  "total_matches": 40,
   "matches": [
     {
-      "title": "AUS vs NZ - NZ opt to bowl",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "AUS vs NZ - NZ opt to bowl",
-      "status": "Match Details"
-    },
-    {
-      "title": "IND vs SL - IND won",
-      "team1": {
-        "name": "IND",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "SL",
-        "flag": "https://flagcdn.com/w80/lk.png"
-      },
-      "score": "IND vs SL - IND won",
-      "status": "Match Details"
-    },
-    {
-      "title": "RSA vs ENG - Preview",
+      "title": "RSA vs ENG - RSA opt to bat",
       "team1": {
         "name": "RSA",
         "flag": "https://flagcdn.com/w80/za.png"
@@ -39,11 +13,50 @@
         "name": "ENG",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "RSA vs ENG - Preview",
+      "score": "RSA vs ENG - RSA opt to bat",
       "status": "Match Details"
     },
     {
-      "title": "SYS vs BRH - Preview",
+      "title": "MLS vs PRS - PRS opt to bowl",
+      "team1": {
+        "name": "MLS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "PRS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "MLS vs PRS - PRS opt to bowl",
+      "status": "Match Details"
+    },
+    {
+      "title": "AUS vs NZ - Stumps",
+      "team1": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "AUS vs NZ - Stumps",
+      "status": "Match Details"
+    },
+    {
+      "title": "RSAW vs INDW - Preview",
+      "team1": {
+        "name": "RSAW",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "INDW",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "RSAW vs INDW - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "SYS vs BRH - SYS won",
       "team1": {
         "name": "SYS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -52,20 +65,7 @@
         "name": "BRH",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "SYS vs BRH - Preview",
-      "status": "Match Details"
-    },
-    {
-      "title": "PRS vs MLS - Preview",
-      "team1": {
-        "name": "PRS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "MLS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "PRS vs MLS - Preview",
+      "score": "SYS vs BRH - SYS won",
       "status": "Match Details"
     },
     {
@@ -82,42 +82,16 @@
       "status": "Match Details"
     },
     {
-      "title": "South Africa vs England 2nd Test",
+      "title": "South Africa vs England LIVE 2nd Test",
       "team1": {
         "name": "South Africa",
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "England 2nd Test",
+        "name": "England LIVE 2nd Test",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "South Africa vs England 2nd Test",
-      "status": "Match Details"
-    },
-    {
-      "title": "Thailand vs Uzbekistan 3rd T20I",
-      "team1": {
-        "name": "Thailand",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Uzbekistan 3rd T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Thailand vs Uzbekistan 3rd T20I",
-      "status": "Match Details"
-    },
-    {
-      "title": "Uzbekistan vs Thailand 4th T20I",
-      "team1": {
-        "name": "Uzbekistan",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Thailand 4th T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Uzbekistan vs Thailand 4th T20I",
+      "score": "South Africa vs England LIVE 2nd Test",
       "status": "Match Details"
     },
     {
@@ -134,16 +108,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Perth Scorchers vs Melbourne Stars 13th Match",
+      "title": "Melbourne Stars vs Perth Scorchers LIVE 13th Match",
       "team1": {
-        "name": "Perth Scorchers",
+        "name": "Melbourne Stars",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Melbourne Stars 13th Match",
+        "name": "Perth Scorchers LIVE 13th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Perth Scorchers vs Melbourne Stars 13th Match",
+      "score": "Melbourne Stars vs Perth Scorchers LIVE 13th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Sydney Thunder vs Melbourne Renegades 14th Match",
+      "team1": {
+        "name": "Sydney Thunder",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Melbourne Renegades 14th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Sydney Thunder vs Melbourne Renegades 14th Match",
       "status": "Match Details"
     },
     {
@@ -186,32 +173,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Tripura vs Bengal Group D",
-      "team1": {
-        "name": "Tripura",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Bengal Group D",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "Tripura vs Bengal Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Karnataka vs Uttar Pradesh Group D",
-      "team1": {
-        "name": "Karnataka",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Uttar Pradesh Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Karnataka vs Uttar Pradesh Group D",
-      "status": "Match Details"
-    },
-    {
       "title": "Puducherry vs Assam Group D",
       "team1": {
         "name": "Puducherry",
@@ -235,6 +196,32 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Kerala vs Odisha Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Tripura vs Bengal Group D",
+      "team1": {
+        "name": "Tripura",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Bengal Group D",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "Tripura vs Bengal Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Karnataka vs Uttar Pradesh Group D",
+      "team1": {
+        "name": "Karnataka",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uttar Pradesh Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Karnataka vs Uttar Pradesh Group D",
       "status": "Match Details"
     },
     {
@@ -394,6 +381,45 @@
       "status": "Match Details"
     },
     {
+      "title": "Boland vs Western Province 26th Match",
+      "team1": {
+        "name": "Boland",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Western Province 26th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Boland vs Western Province 26th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Knights vs Titans 27th Match",
+      "team1": {
+        "name": "Knights",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Titans 27th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Knights vs Titans 27th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
+      "team1": {
+        "name": "North West",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Eastvaal Renault Dragons",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
+      "status": "Match Details"
+    },
+    {
       "title": "South Zone PDC vs Real Challengers Bengaluru 118th Match, Group D",
       "team1": {
         "name": "South Zone PDC",
@@ -482,6 +508,19 @@
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "score": "South Africa Women vs India Women 1st T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "12th Match • Sydney, Sydney Cricket Ground Sydney Sixers SYS 169-7 (20) Brisbane Heat BRH 142-6 (20) Sydney Sixers won by 27 runs",
+      "team1": {
+        "name": "12th Match • Sydney, Sydney Cricket Ground Sydney Sixers SYS 169",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "7 (20) Brisbane Heat BRH 142",
+        "flag": "https://flagcdn.com/w80/bd.png"
+      },
+      "score": "12th Match • Sydney, Sydney Cricket Ground Sydney Sixers SYS 169-7 (20) Brisbane Heat BRH 142-6 (20) Sydney Sixers won by 27 runs",
       "status": "Match Details"
     }
   ]
