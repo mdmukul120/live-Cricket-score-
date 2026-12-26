@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-26 11:42:36 UTC",
-  "total_matches": 40,
+  "last_updated": "2026-12-26 16:59:13 UTC",
+  "total_matches": 43,
   "matches": [
     {
-      "title": "RSA vs ENG - RSA opt to bat",
+      "title": "RSA vs ENG - Stumps",
       "team1": {
         "name": "RSA",
         "flag": "https://flagcdn.com/w80/za.png"
@@ -13,20 +13,20 @@
         "name": "ENG",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "RSA vs ENG - RSA opt to bat",
+      "score": "RSA vs ENG - Stumps",
       "status": "Match Details"
     },
     {
-      "title": "MLS vs PRS - PRS opt to bowl",
+      "title": "RSAW vs INDW - INDW opt to bowl",
       "team1": {
-        "name": "MLS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "RSAW",
+        "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "PRS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "INDW",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "MLS vs PRS - PRS opt to bowl",
+      "score": "RSAW vs INDW - INDW opt to bowl",
       "status": "Match Details"
     },
     {
@@ -43,29 +43,42 @@
       "status": "Match Details"
     },
     {
-      "title": "RSAW vs INDW - Preview",
+      "title": "IND vs SL - Preview",
       "team1": {
-        "name": "RSAW",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "INDW",
+        "name": "IND",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "RSAW vs INDW - Preview",
+      "team2": {
+        "name": "SL",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "IND vs SL - Preview",
       "status": "Match Details"
     },
     {
-      "title": "SYS vs BRH - SYS won",
+      "title": "MLS vs PRS - MLS won",
       "team1": {
-        "name": "SYS",
+        "name": "MLS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "BRH",
+        "name": "PRS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "SYS vs BRH - SYS won",
+      "score": "MLS vs PRS - MLS won",
+      "status": "Match Details"
+    },
+    {
+      "title": "India vs Sri Lanka 3rd T20I",
+      "team1": {
+        "name": "India",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "team2": {
+        "name": "Sri Lanka 3rd T20I",
+        "flag": "https://flagcdn.com/w80/lk.png"
+      },
+      "score": "India vs Sri Lanka 3rd T20I",
       "status": "Match Details"
     },
     {
@@ -82,16 +95,16 @@
       "status": "Match Details"
     },
     {
-      "title": "South Africa vs England LIVE 2nd Test",
+      "title": "South Africa vs England 2nd Test",
       "team1": {
         "name": "South Africa",
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "England LIVE 2nd Test",
+        "name": "England 2nd Test",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "South Africa vs England LIVE 2nd Test",
+      "score": "South Africa vs England 2nd Test",
       "status": "Match Details"
     },
     {
@@ -108,16 +121,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Melbourne Stars vs Perth Scorchers LIVE 13th Match",
+      "title": "Melbourne Stars vs Perth Scorchers 13th Match",
       "team1": {
         "name": "Melbourne Stars",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Perth Scorchers LIVE 13th Match",
+        "name": "Perth Scorchers 13th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Melbourne Stars vs Perth Scorchers LIVE 13th Match",
+      "score": "Melbourne Stars vs Perth Scorchers 13th Match",
       "status": "Match Details"
     },
     {
@@ -420,19 +433,6 @@
       "status": "Match Details"
     },
     {
-      "title": "South Zone PDC vs Real Challengers Bengaluru 118th Match, Group D",
-      "team1": {
-        "name": "South Zone PDC",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Real Challengers Bengaluru 118th Match, Group D",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "South Zone PDC vs Real Challengers Bengaluru 118th Match, Group D",
-      "status": "Match Details"
-    },
-    {
       "title": "Punjab Golden Fighters vs Maharashtra Super Strikers 119th Match, Super 16 (D1 V D3)",
       "team1": {
         "name": "Punjab Golden Fighters",
@@ -485,6 +485,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Gujarat Badgers vs Mumbai Royals Qualifier 3 (Winner of 60th and Winner of 90th)",
+      "team1": {
+        "name": "Gujarat Badgers",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Mumbai Royals Qualifier 3 (Winner of 60th and Winner of 90th)",
+        "flag": "https://flagcdn.com/w80/jm.png"
+      },
+      "score": "Gujarat Badgers vs Mumbai Royals Qualifier 3 (Winner of 60th and Winner of 90th)",
+      "status": "Match Details"
+    },
+    {
+      "title": "WB Maa Dugga Warriors vs Rajasthani Yodhas Qualifier 4 (Winner of 61st and Winner of 89th)",
+      "team1": {
+        "name": "WB Maa Dugga Warriors",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthani Yodhas Qualifier 4 (Winner of 61st and Winner of 89th)",
+        "flag": "https://flagcdn.com/w80/jm.png"
+      },
+      "score": "WB Maa Dugga Warriors vs Rajasthani Yodhas Qualifier 4 (Winner of 61st and Winner of 89th)",
+      "status": "Match Details"
+    },
+    {
       "title": "Sikkim vs Meghalaya Final",
       "team1": {
         "name": "Sikkim",
@@ -498,29 +524,42 @@
       "status": "Match Details"
     },
     {
-      "title": "South Africa Women vs India Women 1st T20I",
+      "title": "South Africa Women vs India Women LIVE 1st T20I",
       "team1": {
         "name": "South Africa Women",
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "India Women 1st T20I",
+        "name": "India Women LIVE 1st T20I",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "South Africa Women vs India Women 1st T20I",
+      "score": "South Africa Women vs India Women LIVE 1st T20I",
       "status": "Match Details"
     },
     {
-      "title": "12th Match • Sydney, Sydney Cricket Ground Sydney Sixers SYS 169-7 (20) Brisbane Heat BRH 142-6 (20) Sydney Sixers won by 27 runs",
+      "title": "13th Match • Perth, Perth Stadium Melbourne Stars MLS 179-9 (20) Perth Scorchers PRS 148-8 (20) Melbourne Stars won by 31 runs",
       "team1": {
-        "name": "12th Match • Sydney, Sydney Cricket Ground Sydney Sixers SYS 169",
+        "name": "13th Match • Perth, Perth Stadium Melbourne Stars MLS 179",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "7 (20) Brisbane Heat BRH 142",
-        "flag": "https://flagcdn.com/w80/bd.png"
+        "name": "9 (20) Perth Scorchers PRS 148",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "12th Match • Sydney, Sydney Cricket Ground Sydney Sixers SYS 169-7 (20) Brisbane Heat BRH 142-6 (20) Sydney Sixers won by 27 runs",
+      "score": "13th Match • Perth, Perth Stadium Melbourne Stars MLS 179-9 (20) Perth Scorchers PRS 148-8 (20) Melbourne Stars won by 31 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "Qualifier 1 (Winner of 29th and Winner of 120th) • Bengaluru, Acharya Stadium UP Kings UPK 88-6 (9) Real Challengers Bengaluru RCBNG 75-8 (9) UP Kings won by 13 runs",
+      "team1": {
+        "name": "Qualifier 1 (Winner of 29th and Winner of 120th) • Bengaluru, Acharya Stadium UP Kings UPK 88",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "6 (9) Real Challengers Bengaluru RCBNG 75",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "Qualifier 1 (Winner of 29th and Winner of 120th) • Bengaluru, Acharya Stadium UP Kings UPK 88-6 (9) Real Challengers Bengaluru RCBNG 75-8 (9) UP Kings won by 13 runs",
       "status": "Match Details"
     }
   ]
