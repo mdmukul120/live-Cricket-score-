@@ -1,23 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-27 12:24:40 UTC",
-  "total_matches": 56,
+  "last_updated": "2026-12-27 18:11:23 UTC",
+  "total_matches": 41,
   "matches": [
     {
-      "title": "RSA vs ENG - Trail by 30",
-      "team1": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "RSA vs ENG - Trail by 30",
-      "status": "Match Details"
-    },
-    {
-      "title": "IND vs SL - Preview",
+      "title": "IND vs SL - IND won",
       "team1": {
         "name": "IND",
         "flag": "https://flagcdn.com/w80/in.png"
@@ -26,20 +13,20 @@
         "name": "SL",
         "flag": "https://flagcdn.com/w80/lk.png"
       },
-      "score": "IND vs SL - Preview",
+      "score": "IND vs SL - IND won",
       "status": "Match Details"
     },
     {
-      "title": "SYT vs MLR - SYT won",
+      "title": "RSA vs ENG - Stumps",
       "team1": {
-        "name": "SYT",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "MLR",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "SYT vs MLR - SYT won",
+      "score": "RSA vs ENG - Stumps",
       "status": "Match Details"
     },
     {
@@ -53,6 +40,19 @@
         "flag": "https://flagcdn.com/w80/nz.png"
       },
       "score": "AUS vs NZ - Stumps",
+      "status": "Match Details"
+    },
+    {
+      "title": "SYT vs MLR - SYT won",
+      "team1": {
+        "name": "SYT",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "MLR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "SYT vs MLR - SYT won",
       "status": "Match Details"
     },
     {
@@ -95,29 +95,16 @@
       "status": "Match Details"
     },
     {
-      "title": "South Africa vs England LIVE 2nd Test",
+      "title": "South Africa vs England 2nd Test",
       "team1": {
         "name": "South Africa",
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "England LIVE 2nd Test",
+        "name": "England 2nd Test",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "South Africa vs England LIVE 2nd Test",
-      "status": "Match Details"
-    },
-    {
-      "title": "Melbourne Stars vs Perth Scorchers 13th Match",
-      "team1": {
-        "name": "Melbourne Stars",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Perth Scorchers 13th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Melbourne Stars vs Perth Scorchers 13th Match",
+      "score": "South Africa vs England 2nd Test",
       "status": "Match Details"
     },
     {
@@ -394,19 +381,6 @@
       "status": "Match Details"
     },
     {
-      "title": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
-      "team1": {
-        "name": "North West",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Eastvaal Renault Dragons",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "Western Province vs Boland 26th Match",
       "team1": {
         "name": "Western Province",
@@ -433,16 +407,16 @@
       "status": "Match Details"
     },
     {
-      "title": "UP Kings vs Real Challengers Bengaluru Qualifier 1 (Winner of 29th and Winner of 120th)",
+      "title": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
       "team1": {
-        "name": "UP Kings",
+        "name": "North West",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Real Challengers Bengaluru Qualifier 1 (Winner of 29th and Winner of 120th)",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "Eastvaal Renault Dragons",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "UP Kings vs Real Challengers Bengaluru Qualifier 1 (Winner of 29th and Winner of 120th)",
+      "score": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
       "status": "Match Details"
     },
     {
@@ -472,16 +446,29 @@
       "status": "Match Details"
     },
     {
-      "title": "WB Maa Dugga Warriors vs Rajasthani Yodhas Qualifier 4 (Winner of 61st and Winner of 89th)",
+      "title": "Rajasthani Yodhas vs WB Maa Dugga Warriors Qualifier 4 (Winner of 61st and Winner of 89th)",
       "team1": {
-        "name": "WB Maa Dugga Warriors",
+        "name": "Rajasthani Yodhas",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Rajasthani Yodhas Qualifier 4 (Winner of 61st and Winner of 89th)",
+        "name": "WB Maa Dugga Warriors Qualifier 4 (Winner of 61st and Winner of 89th)",
         "flag": "https://flagcdn.com/w80/jm.png"
       },
-      "score": "WB Maa Dugga Warriors vs Rajasthani Yodhas Qualifier 4 (Winner of 61st and Winner of 89th)",
+      "score": "Rajasthani Yodhas vs WB Maa Dugga Warriors Qualifier 4 (Winner of 61st and Winner of 89th)",
+      "status": "Match Details"
+    },
+    {
+      "title": "UP Kings vs Rajasthani Yodhas Semi Final 1 (Q1 v Q4)",
+      "team1": {
+        "name": "UP Kings",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthani Yodhas Semi Final 1 (Q1 v Q4)",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "UP Kings vs Rajasthani Yodhas Semi Final 1 (Q1 v Q4)",
       "status": "Match Details"
     },
     {
@@ -511,224 +498,42 @@
       "status": "Match Details"
     },
     {
-      "title": "14th Match • Sydney, Sydney Showground Stadium Sydney Thunder SYT 176-7 (20) Melbourne Renegades MLR 141 (19.1) Sydney Thunder won by 35 runs",
+      "title": "3rd T20I • Pune, Maharashtra Cricket Association Stadium India IND 259-6 (20) Sri Lanka SL 242 (19.4) India won by 17 runs",
       "team1": {
-        "name": "14th Match • Sydney, Sydney Showground Stadium Sydney Thunder SYT 176",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "7 (20) Melbourne Renegades MLR 141 (19.1) Sydney Thunder won by 35 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "14th Match • Sydney, Sydney Showground Stadium Sydney Thunder SYT 176-7 (20) Melbourne Renegades MLR 141 (19.1) Sydney Thunder won by 35 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group A • Rajkot, Niranjan Shah Stadium, Khandheri Tamil Nadu TN 237-8 (50) Baroda BRD 239-5 (27) Baroda won by 5 wkts",
-      "team1": {
-        "name": "Group A • Rajkot, Niranjan Shah Stadium, Khandheri Tamil Nadu TN 237",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "8 (50) Baroda BRD 239",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group A • Rajkot, Niranjan Shah Stadium, Khandheri Tamil Nadu TN 237-8 (50) Baroda BRD 239-5 (27) Baroda won by 5 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group C • Ahmedabad, Narendra Modi Stadium B Ground Chandigarh CDG 283-7 (50) Maharashtra MAH 284-7 (49) Maharashtra won by 3 wkts",
-      "team1": {
-        "name": "Group C • Ahmedabad, Narendra Modi Stadium B Ground Chandigarh CDG 283",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "7 (50) Maharashtra MAH 284",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group C • Ahmedabad, Narendra Modi Stadium B Ground Chandigarh CDG 283-7 (50) Maharashtra MAH 284-7 (49) Maharashtra won by 3 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group A • Rajkot, Sanosara Cricket Ground B Madhya Pradesh MP 323-6 (50) Railways RLYS 324-5 (49.1) Railways won by 5 wkts",
-      "team1": {
-        "name": "Group A • Rajkot, Sanosara Cricket Ground B Madhya Pradesh MP 323",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "6 (50) Railways RLYS 324",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group A • Rajkot, Sanosara Cricket Ground B Madhya Pradesh MP 323-6 (50) Railways RLYS 324-5 (49.1) Railways won by 5 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group C • Ahmedabad, Narendra Modi Stadium A Ground Punjab PUN 410-6 (50) Goa GOA 133 (28.4) Punjab won by 277 runs",
-      "team1": {
-        "name": "Group C • Ahmedabad, Narendra Modi Stadium A Ground Punjab PUN 410",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "6 (50) Goa GOA 133 (28.4) Punjab won by 277 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group C • Ahmedabad, Narendra Modi Stadium A Ground Punjab PUN 410-6 (50) Goa GOA 133 (28.4) Punjab won by 277 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group B • Alur, KSCA Cricket (2) Ground Gujarat GUJ 346-9 (50) Mumbai MUM 211 (36.3) Gujarat won by 135 runs",
-      "team1": {
-        "name": "Group B • Alur, KSCA Cricket (2) Ground Gujarat GUJ 346",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "9 (50) Mumbai MUM 211 (36.3) Gujarat won by 135 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group B • Alur, KSCA Cricket (2) Ground Gujarat GUJ 346-9 (50) Mumbai MUM 211 (36.3) Gujarat won by 135 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group A • Rajkot, Niranjan Shah Stadium C Vidarbha VID 369-7 (50) Bihar BIH 202 (46.1) Vidarbha won by 167 runs",
-      "team1": {
-        "name": "Group A • Rajkot, Niranjan Shah Stadium C Vidarbha VID 369",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "7 (50) Bihar BIH 202 (46.1) Vidarbha won by 167 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group A • Rajkot, Niranjan Shah Stadium C Vidarbha VID 369-7 (50) Bihar BIH 202 (46.1) Vidarbha won by 167 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group C • Ahmedabad, Gujarat College Ground Chhattisgarh CG 236 (47) Rajasthan RAJ 236 (49.5) Match tied  -  Rajasthan won the Super over",
-      "team1": {
-        "name": "Group C • Ahmedabad, Gujarat College Ground Chhattisgarh CG 236 (47) Rajasthan RAJ 236 (49.5) Match tied",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan won the Super over",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group C • Ahmedabad, Gujarat College Ground Chhattisgarh CG 236 (47) Rajasthan RAJ 236 (49.5) Match tied  -  Rajasthan won the Super over",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group B • Bengaluru, M. Chinnaswamy Stadium Saurashtra SAUR 289-8 (50) Haryana HAR 188 (39.4) Saurashtra won by 101 runs",
-      "team1": {
-        "name": "Group B • Bengaluru, M. Chinnaswamy Stadium Saurashtra SAUR 289",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "8 (50) Haryana HAR 188 (39.4) Saurashtra won by 101 runs",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Group B • Bengaluru, M. Chinnaswamy Stadium Saurashtra SAUR 289-8 (50) Haryana HAR 188 (39.4) Saurashtra won by 101 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group B • Alur, KSCA Cricket (3) Ground Jammu and Kashmir JK 368 (50) Services SER 238 (40.1) Jammu and Kashmir won by 130 runs",
-      "team1": {
-        "name": "Group B • Alur, KSCA Cricket (3) Ground Jammu and Kashmir JK 368 (50) Services SER 238 (40.1) Jammu and Kashmir won by 130 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Team 2",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group B • Alur, KSCA Cricket (3) Ground Jammu and Kashmir JK 368 (50) Services SER 238 (40.1) Jammu and Kashmir won by 130 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group A • Rajkot, Sanosara Cricket Ground A Uttarakhand UTK 356-7 (50) Andhra AP 332 (48.4) Uttarakhand won by 24 runs",
-      "team1": {
-        "name": "Group A • Rajkot, Sanosara Cricket Ground A Uttarakhand UTK 356",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "7 (50) Andhra AP 332 (48.4) Uttarakhand won by 24 runs",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group A • Rajkot, Sanosara Cricket Ground A Uttarakhand UTK 356-7 (50) Andhra AP 332 (48.4) Uttarakhand won by 24 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group C • Ahmedabad, ADSA Railways Cricket Ground Delhi DEL 379 (49.5) Himachal Pradesh HP 342 (48.5) Delhi won by 37 runs",
-      "team1": {
-        "name": "Group C • Ahmedabad, ADSA Railways Cricket Ground Delhi DEL 379 (49.5) Himachal Pradesh HP 342 (48.5) Delhi won by 37 runs",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "Team 2",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group C • Ahmedabad, ADSA Railways Cricket Ground Delhi DEL 379 (49.5) Himachal Pradesh HP 342 (48.5) Delhi won by 37 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group D • Ranchi, JSCA Oval Ground Kerala KER 203 (40.2) Odisha ODSA 206-3 (35.4) Odisha won by 7 wkts",
-      "team1": {
-        "name": "Group D • Ranchi, JSCA Oval Ground Kerala KER 203 (40.2) Odisha ODSA 206",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "3 (35.4) Odisha won by 7 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group D • Ranchi, JSCA Oval Ground Kerala KER 203 (40.2) Odisha ODSA 206-3 (35.4) Odisha won by 7 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group D • Ranchi, Usha Martin Ground Tripura TRI 240-9 (50) Bengal BEN 241-6 (47) Bengal won by 4 wkts",
-      "team1": {
-        "name": "Group D • Ranchi, Usha Martin Ground Tripura TRI 240",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "9 (50) Bengal BEN 241",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "Group D • Ranchi, Usha Martin Ground Tripura TRI 240-9 (50) Bengal BEN 241-6 (47) Bengal won by 4 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group D • Ranchi, JSCA International Stadium Complex Assam ASM 240 (50) Puducherry PDC 243-5 (41.1) Puducherry won by 5 wkts",
-      "team1": {
-        "name": "Group D • Ranchi, JSCA International Stadium Complex Assam ASM 240 (50) Puducherry PDC 243",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "5 (41.1) Puducherry won by 5 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group D • Ranchi, JSCA International Stadium Complex Assam ASM 240 (50) Puducherry PDC 243-5 (41.1) Puducherry won by 5 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Group D • Ranchi, Taurian World School Ground Uttar Pradesh UP 263 (48.1) Karnataka KAR 268-6 (49.1) Karnataka won by 4 wkts",
-      "team1": {
-        "name": "Group D • Ranchi, Taurian World School Ground Uttar Pradesh UP 263 (48.1) Karnataka KAR 268",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "6 (49.1) Karnataka won by 4 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Group D • Ranchi, Taurian World School Ground Uttar Pradesh UP 263 (48.1) Karnataka KAR 268-6 (49.1) Karnataka won by 4 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Final • Indore, Holkar Stadium Sikkim SKM 293-7 (50) Meghalaya MGLY 250 (49) Sikkim won by 43 runs",
-      "team1": {
-        "name": "Final • Indore, Holkar Stadium Sikkim SKM 293",
+        "name": "3rd T20I • Pune, Maharashtra Cricket Association Stadium India IND 259",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "7 (50) Meghalaya MGLY 250 (49) Sikkim won by 43 runs",
+        "name": "6 (20) Sri Lanka SL 242 (19.4) India won by 17 runs",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "3rd T20I • Pune, Maharashtra Cricket Association Stadium India IND 259-6 (20) Sri Lanka SL 242 (19.4) India won by 17 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "Qualifier 4 (Winner of 61st and Winner of 89th) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 84-8 (9) WB Maa Dugga Warriors WBMW 58-6 (9) Rajasthani Yodhas won by 26 runs",
+      "team1": {
+        "name": "Qualifier 4 (Winner of 61st and Winner of 89th) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 84",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "8 (9) WB Maa Dugga Warriors WBMW 58",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Final • Indore, Holkar Stadium Sikkim SKM 293-7 (50) Meghalaya MGLY 250 (49) Sikkim won by 43 runs",
+      "score": "Qualifier 4 (Winner of 61st and Winner of 89th) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 84-8 (9) WB Maa Dugga Warriors WBMW 58-6 (9) Rajasthani Yodhas won by 26 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "Qualifier 3 (Winner of 60th and Winner of 90th) • Bengaluru, Acharya Stadium Gujarat Badgers GB 79-5 (9) Mumbai Royals MUMR 56-9 (9) Gujarat Badgers won by 23 runs",
+      "team1": {
+        "name": "Qualifier 3 (Winner of 60th and Winner of 90th) • Bengaluru, Acharya Stadium Gujarat Badgers GB 79",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "team2": {
+        "name": "5 (9) Mumbai Royals MUMR 56",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Qualifier 3 (Winner of 60th and Winner of 90th) • Bengaluru, Acharya Stadium Gujarat Badgers GB 79-5 (9) Mumbai Royals MUMR 56-9 (9) Gujarat Badgers won by 23 runs",
       "status": "Match Details"
     }
   ]
