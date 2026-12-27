@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-26 20:46:08 UTC",
-  "total_matches": 42,
+  "last_updated": "2026-12-27 00:10:41 UTC",
+  "total_matches": 40,
   "matches": [
+    {
+      "title": "AUS vs NZ - NZ opt to bowl",
+      "team1": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "AUS vs NZ - NZ opt to bowl",
+      "status": "Match Details"
+    },
     {
       "title": "RSA vs ENG - Stumps",
       "team1": {
@@ -17,32 +30,6 @@
       "status": "Match Details"
     },
     {
-      "title": "RSAW vs INDW - INDW won",
-      "team1": {
-        "name": "RSAW",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "INDW",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "RSAW vs INDW - INDW won",
-      "status": "Match Details"
-    },
-    {
-      "title": "AUS vs NZ - Stumps",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "AUS vs NZ - Stumps",
-      "status": "Match Details"
-    },
-    {
       "title": "IND vs SL - Preview",
       "team1": {
         "name": "IND",
@@ -53,6 +40,19 @@
         "flag": "https://flagcdn.com/w80/lk.png"
       },
       "score": "IND vs SL - Preview",
+      "status": "Match Details"
+    },
+    {
+      "title": "RSAW vs INDW - INDW won",
+      "team1": {
+        "name": "RSAW",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "INDW",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "RSAW vs INDW - INDW won",
       "status": "Match Details"
     },
     {
@@ -82,16 +82,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand 3rd Test",
+      "title": "Australia vs New Zealand LIVE 3rd Test",
       "team1": {
         "name": "Australia",
         "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "New Zealand 3rd Test",
+        "name": "New Zealand LIVE 3rd Test",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "Australia vs New Zealand 3rd Test",
+      "score": "Australia vs New Zealand LIVE 3rd Test",
       "status": "Match Details"
     },
     {
@@ -508,32 +508,6 @@
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "score": "South Africa Women vs India Women 1st T20I",
-      "status": "Match Details"
-    },
-    {
-      "title": "Qualifier 2 (Winner of 30th and Winner of 119th) • Bengaluru, Acharya Stadium Andhra Warriors ANDW 70-8 (9) Maharashtra Super Strikers MSS 74-6 (7.3) Maharashtra Super Strikers won by 4 wkts",
-      "team1": {
-        "name": "Qualifier 2 (Winner of 30th and Winner of 119th) • Bengaluru, Acharya Stadium Andhra Warriors ANDW 70",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "8 (9) Maharashtra Super Strikers MSS 74",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Qualifier 2 (Winner of 30th and Winner of 119th) • Bengaluru, Acharya Stadium Andhra Warriors ANDW 70-8 (9) Maharashtra Super Strikers MSS 74-6 (7.3) Maharashtra Super Strikers won by 4 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "Qualifier 1 (Winner of 29th and Winner of 120th) • Bengaluru, Acharya Stadium UP Kings UPK 88-6 (9) Real Challengers Bengaluru RCBNG 75-8 (9) UP Kings won by 13 runs",
-      "team1": {
-        "name": "Qualifier 1 (Winner of 29th and Winner of 120th) • Bengaluru, Acharya Stadium UP Kings UPK 88",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "6 (9) Real Challengers Bengaluru RCBNG 75",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "Qualifier 1 (Winner of 29th and Winner of 120th) • Bengaluru, Acharya Stadium UP Kings UPK 88-6 (9) Real Challengers Bengaluru RCBNG 75-8 (9) UP Kings won by 13 runs",
       "status": "Match Details"
     },
     {
