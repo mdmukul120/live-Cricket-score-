@@ -1,10 +1,36 @@
 {
   "status": "success",
-  "last_updated": "2026-12-28 02:16:06 UTC",
-  "total_matches": 37,
+  "last_updated": "2026-12-28 09:58:02 UTC",
+  "total_matches": 52,
   "matches": [
     {
-      "title": "AUS vs NZ - Trail by 50",
+      "title": "RSA vs ENG - Lead by 180",
+      "team1": {
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "RSA vs ENG - Lead by 180",
+      "status": "Match Details"
+    },
+    {
+      "title": "BRH vs ADS - Innings Break",
+      "team1": {
+        "name": "BRH",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "ADS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "BRH vs ADS - Innings Break",
+      "status": "Match Details"
+    },
+    {
+      "title": "AUS vs NZ - Stumps",
       "team1": {
         "name": "AUS",
         "flag": "https://flagcdn.com/w80/au.png"
@@ -13,7 +39,7 @@
         "name": "NZ",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "AUS vs NZ - Trail by 50",
+      "score": "AUS vs NZ - Stumps",
       "status": "Match Details"
     },
     {
@@ -30,19 +56,6 @@
       "status": "Match Details"
     },
     {
-      "title": "RSA vs ENG - Stumps",
-      "team1": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "RSA vs ENG - Stumps",
-      "status": "Match Details"
-    },
-    {
       "title": "SYT vs MLR - SYT won",
       "team1": {
         "name": "SYT",
@@ -53,19 +66,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "SYT vs MLR - SYT won",
-      "status": "Match Details"
-    },
-    {
-      "title": "GUJ vs MUM - GUJ won",
-      "team1": {
-        "name": "GUJ",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "MUM",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "GUJ vs MUM - GUJ won",
       "status": "Match Details"
     },
     {
@@ -82,29 +82,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand LIVE 3rd Test",
+      "title": "Australia vs New Zealand 3rd Test",
       "team1": {
         "name": "Australia",
         "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "New Zealand LIVE 3rd Test",
+        "name": "New Zealand 3rd Test",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "Australia vs New Zealand LIVE 3rd Test",
+      "score": "Australia vs New Zealand 3rd Test",
       "status": "Match Details"
     },
     {
-      "title": "South Africa vs England 2nd Test",
+      "title": "South Africa vs England LIVE 2nd Test",
       "team1": {
         "name": "South Africa",
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "England 2nd Test",
+        "name": "England LIVE 2nd Test",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "South Africa vs England 2nd Test",
+      "score": "South Africa vs England LIVE 2nd Test",
       "status": "Match Details"
     },
     {
@@ -134,42 +134,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Central Stags vs Wellington 1st Match",
+      "title": "Hobart Hurricanes vs Melbourne Stars 16th Match",
       "team1": {
-        "name": "Central Stags",
+        "name": "Hobart Hurricanes",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Wellington 1st Match",
+        "name": "Melbourne Stars 16th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Central Stags vs Wellington 1st Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Northern Districts vs Auckland 2nd Match",
-      "team1": {
-        "name": "Northern Districts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Auckland 2nd Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Northern Districts vs Auckland 2nd Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Otago vs Canterbury 3rd Match",
-      "team1": {
-        "name": "Otago",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Canterbury 3rd Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Otago vs Canterbury 3rd Match",
+      "score": "Hobart Hurricanes vs Melbourne Stars 16th Match",
       "status": "Match Details"
     },
     {
@@ -381,6 +355,214 @@
       "status": "Match Details"
     },
     {
+      "title": "Tripura vs Uttar Pradesh Group D",
+      "team1": {
+        "name": "Tripura",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uttar Pradesh Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Tripura vs Uttar Pradesh Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Assam vs Bengal Group D",
+      "team1": {
+        "name": "Assam",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "Bengal Group D",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "Assam vs Bengal Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Karnataka vs Odisha Group D",
+      "team1": {
+        "name": "Karnataka",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Odisha Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Karnataka vs Odisha Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Puducherry vs Kerala Group D",
+      "team1": {
+        "name": "Puducherry",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Kerala Group D",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Puducherry vs Kerala Group D",
+      "status": "Match Details"
+    },
+    {
+      "title": "Tamil Nadu vs Vidarbha Group A",
+      "team1": {
+        "name": "Tamil Nadu",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Vidarbha Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Tamil Nadu vs Vidarbha Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "Gujarat vs Services Group B",
+      "team1": {
+        "name": "Gujarat",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Services Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Gujarat vs Services Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Haryana vs Mumbai Group B",
+      "team1": {
+        "name": "Haryana",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Mumbai Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Haryana vs Mumbai Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Jammu and Kashmir vs Jharkhand Group B",
+      "team1": {
+        "name": "Jammu and Kashmir",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Jharkhand Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Jammu and Kashmir vs Jharkhand Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Saurashtra vs Hyderabad Group B",
+      "team1": {
+        "name": "Saurashtra",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "Hyderabad Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Saurashtra vs Hyderabad Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Himachal Pradesh vs Goa Group C",
+      "team1": {
+        "name": "Himachal Pradesh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Goa Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Himachal Pradesh vs Goa Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Maharashtra vs Delhi Group C",
+      "team1": {
+        "name": "Maharashtra",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Delhi Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Maharashtra vs Delhi Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Rajasthan Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Chandigarh vs Chhattisgarh Group C",
+      "team1": {
+        "name": "Chandigarh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chhattisgarh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Chandigarh vs Chhattisgarh Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Uttarakhand vs Madhya Pradesh Group A",
+      "team1": {
+        "name": "Uttarakhand",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Madhya Pradesh Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Uttarakhand vs Madhya Pradesh Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "Baroda vs Andhra Group A",
+      "team1": {
+        "name": "Baroda",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Andhra Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Baroda vs Andhra Group A",
+      "status": "Match Details"
+    },
+    {
+      "title": "Railways vs Bihar Group A",
+      "team1": {
+        "name": "Railways",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Bihar Group A",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Railways vs Bihar Group A",
+      "status": "Match Details"
+    },
+    {
       "title": "Western Province vs Boland 26th Match",
       "team1": {
         "name": "Western Province",
@@ -482,6 +664,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Indonesia Women vs Philippines Women 1st T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "Indonesia Women vs Philippines Women 2nd T20I",
+      "team1": {
+        "name": "Indonesia Women",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "team2": {
+        "name": "Philippines Women 2nd T20I",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Indonesia Women vs Philippines Women 2nd T20I",
       "status": "Match Details"
     }
   ]
