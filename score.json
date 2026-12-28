@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-27 22:21:48 UTC",
-  "total_matches": 38,
+  "last_updated": "2026-12-28 02:16:06 UTC",
+  "total_matches": 37,
   "matches": [
+    {
+      "title": "AUS vs NZ - Trail by 50",
+      "team1": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "AUS vs NZ - Trail by 50",
+      "status": "Match Details"
+    },
     {
       "title": "IND vs SL - IND won",
       "team1": {
@@ -27,19 +40,6 @@
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "score": "RSA vs ENG - Stumps",
-      "status": "Match Details"
-    },
-    {
-      "title": "AUS vs NZ - Stumps",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "AUS vs NZ - Stumps",
       "status": "Match Details"
     },
     {
@@ -82,16 +82,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand 3rd Test",
+      "title": "Australia vs New Zealand LIVE 3rd Test",
       "team1": {
         "name": "Australia",
         "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "New Zealand 3rd Test",
+        "name": "New Zealand LIVE 3rd Test",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "Australia vs New Zealand 3rd Test",
+      "score": "Australia vs New Zealand LIVE 3rd Test",
       "status": "Match Details"
     },
     {
@@ -225,84 +225,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Gujarat vs Mumbai Group B",
-      "team1": {
-        "name": "Gujarat",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Mumbai Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Gujarat vs Mumbai Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Jammu and Kashmir vs Services Group B",
-      "team1": {
-        "name": "Jammu and Kashmir",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Services Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Jammu and Kashmir vs Services Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Chandigarh vs Maharashtra Group C",
-      "team1": {
-        "name": "Chandigarh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Maharashtra Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Chandigarh vs Maharashtra Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Chhattisgarh vs Rajasthan Group C",
-      "team1": {
-        "name": "Chhattisgarh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Chhattisgarh vs Rajasthan Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Delhi vs Himachal Pradesh Group C",
-      "team1": {
-        "name": "Delhi",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Himachal Pradesh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Delhi vs Himachal Pradesh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Goa Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Goa Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Goa Group C",
-      "status": "Match Details"
-    },
-    {
       "title": "Tamil Nadu vs Baroda Group A",
       "team1": {
         "name": "Tamil Nadu",
@@ -378,6 +300,84 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Jharkhand vs Hyderabad Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Gujarat vs Mumbai Group B",
+      "team1": {
+        "name": "Gujarat",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Mumbai Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Gujarat vs Mumbai Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Jammu and Kashmir vs Services Group B",
+      "team1": {
+        "name": "Jammu and Kashmir",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Services Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Jammu and Kashmir vs Services Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Chandigarh vs Maharashtra Group C",
+      "team1": {
+        "name": "Chandigarh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Maharashtra Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Chandigarh vs Maharashtra Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Chhattisgarh vs Rajasthan Group C",
+      "team1": {
+        "name": "Chhattisgarh",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Chhattisgarh vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Delhi vs Himachal Pradesh Group C",
+      "team1": {
+        "name": "Delhi",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Himachal Pradesh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Delhi vs Himachal Pradesh Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Goa Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Goa Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Goa Group C",
       "status": "Match Details"
     },
     {
@@ -472,29 +472,16 @@
       "status": "Match Details"
     },
     {
-      "title": "3rd T20I • Pune, Maharashtra Cricket Association Stadium India IND 259-6 (20) Sri Lanka SL 242 (19.4) India won by 17 runs",
+      "title": "Indonesia Women vs Philippines Women 1st T20I",
       "team1": {
-        "name": "3rd T20I • Pune, Maharashtra Cricket Association Stadium India IND 259",
+        "name": "Indonesia Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "6 (20) Sri Lanka SL 242 (19.4) India won by 17 runs",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "3rd T20I • Pune, Maharashtra Cricket Association Stadium India IND 259-6 (20) Sri Lanka SL 242 (19.4) India won by 17 runs",
-      "status": "Match Details"
-    },
-    {
-      "title": "Qualifier 4 (Winner of 61st and Winner of 89th) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 84-8 (9) WB Maa Dugga Warriors WBMW 58-6 (9) Rajasthani Yodhas won by 26 runs",
-      "team1": {
-        "name": "Qualifier 4 (Winner of 61st and Winner of 89th) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 84",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "8 (9) WB Maa Dugga Warriors WBMW 58",
+        "name": "Philippines Women 1st T20I",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Qualifier 4 (Winner of 61st and Winner of 89th) • Bengaluru, Acharya Stadium Rajasthani Yodhas RAJY 84-8 (9) WB Maa Dugga Warriors WBMW 58-6 (9) Rajasthani Yodhas won by 26 runs",
+      "score": "Indonesia Women vs Philippines Women 1st T20I",
       "status": "Match Details"
     }
   ]
