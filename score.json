@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-28 20:43:32 UTC",
-  "total_matches": 34,
+  "last_updated": "2026-12-29 03:16:19 UTC",
+  "total_matches": 35,
   "matches": [
+    {
+      "title": "AUS vs NZ - Trail by 24",
+      "team1": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "AUS vs NZ - Trail by 24",
+      "status": "Match Details"
+    },
     {
       "title": "RSA vs ENG - Stumps",
       "team1": {
@@ -14,19 +27,6 @@
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "score": "RSA vs ENG - Stumps",
-      "status": "Match Details"
-    },
-    {
-      "title": "AUS vs NZ - Stumps",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "AUS vs NZ - Stumps",
       "status": "Match Details"
     },
     {
@@ -69,16 +69,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand 3rd Test",
+      "title": "Australia vs New Zealand LIVE 3rd Test",
       "team1": {
         "name": "Australia",
         "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "New Zealand 3rd Test",
+        "name": "New Zealand LIVE 3rd Test",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "Australia vs New Zealand 3rd Test",
+      "score": "Australia vs New Zealand LIVE 3rd Test",
       "status": "Match Details"
     },
     {
@@ -121,29 +121,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Tripura vs Uttar Pradesh Group D",
+      "title": "Canterbury vs Auckland 4th Match",
       "team1": {
-        "name": "Tripura",
+        "name": "Canterbury",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Uttar Pradesh Group D",
+        "name": "Auckland 4th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Tripura vs Uttar Pradesh Group D",
+      "score": "Canterbury vs Auckland 4th Match",
       "status": "Match Details"
     },
     {
-      "title": "Assam vs Bengal Group D",
+      "title": "Bengal vs Assam Group D",
       "team1": {
-        "name": "Assam",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "Bengal Group D",
+        "name": "Bengal",
         "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "Assam vs Bengal Group D",
+      "team2": {
+        "name": "Assam Group D",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "Bengal vs Assam Group D",
       "status": "Match Details"
     },
     {
@@ -160,94 +160,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Puducherry vs Kerala Group D",
+      "title": "Kerala vs Puducherry Group D",
       "team1": {
-        "name": "Puducherry",
+        "name": "Kerala",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Kerala Group D",
+        "name": "Puducherry Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Puducherry vs Kerala Group D",
+      "score": "Kerala vs Puducherry Group D",
       "status": "Match Details"
     },
     {
-      "title": "Haryana vs Mumbai Group B",
+      "title": "Tripura vs Uttar Pradesh Group D",
       "team1": {
-        "name": "Haryana",
+        "name": "Tripura",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Mumbai Group B",
+        "name": "Uttar Pradesh Group D",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Haryana vs Mumbai Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Jammu and Kashmir vs Jharkhand Group B",
-      "team1": {
-        "name": "Jammu and Kashmir",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Jharkhand Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Jammu and Kashmir vs Jharkhand Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Saurashtra vs Hyderabad Group B",
-      "team1": {
-        "name": "Saurashtra",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "Hyderabad Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Saurashtra vs Hyderabad Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Himachal Pradesh vs Goa Group C",
-      "team1": {
-        "name": "Himachal Pradesh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Goa Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Himachal Pradesh vs Goa Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Maharashtra vs Delhi Group C",
-      "team1": {
-        "name": "Maharashtra",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Delhi Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Maharashtra vs Delhi Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Rajasthan Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Rajasthan Group C",
+      "score": "Tripura vs Uttar Pradesh Group D",
       "status": "Match Details"
     },
     {
@@ -326,6 +261,84 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Gujarat vs Services Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Haryana vs Mumbai Group B",
+      "team1": {
+        "name": "Haryana",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Mumbai Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Haryana vs Mumbai Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Jammu and Kashmir vs Jharkhand Group B",
+      "team1": {
+        "name": "Jammu and Kashmir",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Jharkhand Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Jammu and Kashmir vs Jharkhand Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Saurashtra vs Hyderabad Group B",
+      "team1": {
+        "name": "Saurashtra",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "Hyderabad Group B",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Saurashtra vs Hyderabad Group B",
+      "status": "Match Details"
+    },
+    {
+      "title": "Goa vs Himachal Pradesh Group C",
+      "team1": {
+        "name": "Goa",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Himachal Pradesh Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Goa vs Himachal Pradesh Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Maharashtra vs Delhi Group C",
+      "team1": {
+        "name": "Maharashtra",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Delhi Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Maharashtra vs Delhi Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Rajasthan Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Rajasthan Group C",
       "status": "Match Details"
     },
     {
@@ -433,16 +446,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Semi Final 1 (Q1 v Q4) • Bengaluru, Acharya Stadium UP Kings UPK 57-7 (9) Rajasthani Yodhas RAJY 61-4 (7.4) Rajasthani Yodhas won by 6 wkts",
+      "title": "Indonesia Women vs Philippines Women 3rd T20I",
       "team1": {
-        "name": "Semi Final 1 (Q1 v Q4) • Bengaluru, Acharya Stadium UP Kings UPK 57",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "Indonesia Women",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "7 (9) Rajasthani Yodhas RAJY 61",
+        "name": "Philippines Women 3rd T20I",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Semi Final 1 (Q1 v Q4) • Bengaluru, Acharya Stadium UP Kings UPK 57-7 (9) Rajasthani Yodhas RAJY 61-4 (7.4) Rajasthani Yodhas won by 6 wkts",
+      "score": "Indonesia Women vs Philippines Women 3rd T20I",
       "status": "Match Details"
     }
   ]
