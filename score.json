@@ -1,10 +1,23 @@
 {
   "status": "success",
-  "last_updated": "2026-12-29 18:58:47 UTC",
+  "last_updated": "2026-12-30 00:23:29 UTC",
   "total_matches": 40,
   "matches": [
     {
-      "title": "RSAW vs INDW - Need 79 off 41b",
+      "title": "AUS vs NZ - Lead by 140",
+      "team1": {
+        "name": "AUS",
+        "flag": "https://flagcdn.com/w80/au.png"
+      },
+      "team2": {
+        "name": "NZ",
+        "flag": "https://flagcdn.com/w80/nz.png"
+      },
+      "score": "AUS vs NZ - Lead by 140",
+      "status": "Match Details"
+    },
+    {
+      "title": "RSAW vs INDW - RSAW won",
       "team1": {
         "name": "RSAW",
         "flag": "https://flagcdn.com/w80/za.png"
@@ -13,7 +26,7 @@
         "name": "INDW",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "RSAW vs INDW - Need 79 off 41b",
+      "score": "RSAW vs INDW - RSAW won",
       "status": "Match Details"
     },
     {
@@ -27,19 +40,6 @@
         "flag": "https://flagcdn.com/w80/gb.png"
       },
       "score": "RSA vs ENG - RSA won",
-      "status": "Match Details"
-    },
-    {
-      "title": "AUS vs NZ - Stumps",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "AUS vs NZ - Stumps",
       "status": "Match Details"
     },
     {
@@ -69,16 +69,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand 3rd Test",
+      "title": "Australia vs New Zealand LIVE 3rd Test",
       "team1": {
         "name": "Australia",
         "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "New Zealand 3rd Test",
+        "name": "New Zealand LIVE 3rd Test",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "Australia vs New Zealand 3rd Test",
+      "score": "Australia vs New Zealand LIVE 3rd Test",
       "status": "Match Details"
     },
     {
@@ -212,6 +212,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Maharashtra vs Delhi Group C",
+      "team1": {
+        "name": "Maharashtra",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Delhi Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Maharashtra vs Delhi Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Rajasthan Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
       "title": "Chandigarh vs Chhattisgarh Group C",
       "team1": {
         "name": "Chandigarh",
@@ -342,32 +368,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Maharashtra vs Delhi Group C",
-      "team1": {
-        "name": "Maharashtra",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Delhi Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Maharashtra vs Delhi Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Rajasthan Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Rajasthan Group C",
-      "status": "Match Details"
-    },
-    {
       "title": "Western Province vs Boland 26th Match",
       "team1": {
         "name": "Western Province",
@@ -433,16 +433,16 @@
       "status": "Match Details"
     },
     {
-      "title": "South Africa Women vs India Women LIVE 2nd T20I",
+      "title": "South Africa Women vs India Women 2nd T20I",
       "team1": {
         "name": "South Africa Women",
         "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "India Women LIVE 2nd T20I",
+        "name": "India Women 2nd T20I",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "South Africa Women vs India Women LIVE 2nd T20I",
+      "score": "South Africa Women vs India Women 2nd T20I",
       "status": "Match Details"
     },
     {
@@ -511,16 +511,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Semi Final 2 (Q2 v Q3) • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 98 (9) Gujarat Badgers GB 99-6 (9) Gujarat Badgers won by 4 wkts",
+      "title": "2nd T20I • Potchefstroom, Senwes Park South Africa Women RSAW 179-6 (20) India Women INDW 150-9 (20) South Africa Women won by 29 runs",
       "team1": {
-        "name": "Semi Final 2 (Q2 v Q3) • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 98 (9) Gujarat Badgers GB 99",
-        "flag": "https://flagcdn.com/w80/gb.png"
+        "name": "2nd T20I • Potchefstroom, Senwes Park South Africa Women RSAW 179",
+        "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "6 (9) Gujarat Badgers won by 4 wkts",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "6 (20) India Women INDW 150",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "Semi Final 2 (Q2 v Q3) • Bengaluru, Acharya Stadium Maharashtra Super Strikers MSS 98 (9) Gujarat Badgers GB 99-6 (9) Gujarat Badgers won by 4 wkts",
+      "score": "2nd T20I • Potchefstroom, Senwes Park South Africa Women RSAW 179-6 (20) India Women INDW 150-9 (20) South Africa Women won by 29 runs",
       "status": "Match Details"
     }
   ]
