@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#7c3aed">
+<meta name="description" content="FreeCall PRO — সাইন-আপ ছাড়া বিনামূল্যে এইচডি ভয়েস ও ভিডিও কল করুন।">
+<title>FreeCall PRO 📞 ফ্রি ভয়েস ও ভিডিও কল</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📞</text></svg>">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+
+<!-- ============ লবি (কলের আগের স্ক্রিন) ============ -->
+<div id="lobbyView" class="view">
+  <header class="topbar">
+    <div class="logo">
+      <div class="logo-mark"><span>📞</span></div>
+      <div class="brand-name">FreeCall<span class="pro-badge">PRO</span></div>
+    </div>
+    <div class="status"><span class="dot" id="statusDot"></span><span id="statusText">সংযোগ হচ্ছে…</span></div>
+  </header>
+
+  <section class="hero">
+    <h1>যেকোনো জায়গা থেকে<br><span class="grad-text">ক্রিস্টাল ক্লিয়ার কল</span> করুন</h1>
+    <p class="hero-sub">সাইন-আপ ছাড়া, এক ক্লিকে এইচডি ভয়েস ও ভিডিও কল — সরাসরি এনক্রিপ্টেড সংযোগে, সম্পূর্ণ ফ্রি।</p>
+    <div class="chips">
+      <span class="chip">⚡ আল্ট্রা ফাস্ট</span>
+      <span class="chip">🔒 এনক্রিপ্টেড</span>
+      <span class="chip">💸 ১০০% ফ্রি</span>
+      <span class="chip">📱 অ্যাপ লাগবে না</span>
+    </div>
+  </section>
+
+  <!-- লিংক থেকে এলে দেখাবে -->
+  <section id="joinBanner" class="card join-card hidden">
+    <h2>📞 আপনাকে একটি কলে আমন্ত্রণ জানানো হয়েছে</h2>
+    <p class="hint">কোড: <b id="joinCodeText" style="color:#6ee7b7"></b> — ক্যামেরা/মাইকের অনুমতি দিয়ে নিচের যেকোনো একটি বোতাম চাপুন, কল শুরু হয়ে যাবে।</p>
+    <div class="btn-row">
+      <button id="joinVideoBtn" class="btn-primary">🎥 ভিডিও কলে যোগ দিন</button>
+      <button id="joinVoiceBtn" class="btn-secondary">🎙️ ভয়েস কলে যোগ দিন</button>
+    </div>
+  </section>
+
+  <!-- প্রিভিউ / লবি -->
+  <section class="card" style="animation-delay:.08s">
+    <div class="card-head">
+      <h2>👋 লবি — নিজেকে দেখুন</h2>
+      <span id="previewState" class="mini-pill">ক্যামেরা বন্ধ</span>
+    </div>
+    <div class="preview-box">
+      <video id="previewVideo" autoplay playsinline muted></video>
+      <div id="previewPlaceholder" class="ph">
+        <div class="ph-avatar">🎥</div>
+        <p>ক্যামেরা প্রিভিউ দেখতে নিচের বোতাম চাপুন</p>
+      </div>
+      <div id="previewNameChip" class="name-chip hidden"></div>
+    </div>
+
+    <label class="field-label" for="myName">আপনার নাম (বন্ধু দেখতে পাবে)</label>
+    <input id="myName" class="input" type="text" placeholder="যেমন: মোকুল" maxlength="30" autocomplete="name">
+
+    <div class="mic-meter" id="micMeter">
+      <span>🎙️ মাইক টেস্ট:</span>
+      <div class="bars"><i></i><i></i><i></i><i></i><i></i></div>
+      <span id="micLevelText" class="mic-level-text">—</span>
+    </div>
+
+    <div class="btn-row">
+      <button id="previewToggleBtn" class="btn-ghost">📹 ক্যামেরা চালু করুন</button>
+      <button id="previewMuteBtn" class="btn-ghost" disabled>🎤 মাইক চালু আছে</button>
+    </div>
+
+    <details class="settings">
+      <summary>⚙️ ডিভাইস ও কোয়ালিটি সেটিংস</summary>
+      <div class="settings-grid">
+        <div>
+          <label class="field-label" for="camSelect">ক্যামেরা</label>
+          <select id="camSelect" class="input"><option value="">ডিফল্ট ক্যামেরা</option></select>
+        </div>
+        <div>
+          <label class="field-label" for="micSelect">মাইক্রোফোন</label>
+          <select id="micSelect" class="input"><option value="">ডিফল্ট মাইক</option></select>
+        </div>
+        <div>
+          <label class="field-label" for="qualitySelect">ভিডিও কোয়ালিটি</label>
+          <select id="qualitySelect" class="input">
+            <option value="1080">Full HD (1080p)</option>
+            <option value="720" selected>HD (720p) — প্রস্তাবিত</option>
+            <option value="480">SD (480p) — স্লো নেটের জন্য</option>
+          </select>
+        </div>
+      </div>
+      <label class="check-row"><input type="checkbox" id="soundToggle" checked> কল এলে রিংটোন শব্দ বাজবে</label>
+    </details>
+  </section>
+
+  <!-- আপনার লিংক -->
+  <section class="card" style="animation-delay:.14s">
+    <h2>🔗 আপনার মিটিং লিংক</h2>
+    <p class="hint">এই লিংকটি WhatsApp / Messenger-এ বন্ধুকে পাঠান। সে লিংকে চাপ দিলেই সরাসরি আপনার সাথে কল শুরু হয়ে যাবে।</p>
+    <div class="code-row">
+      <code id="myCode">লোড হচ্ছে…</code>
+      <button id="copyCodeBtn" class="icon-btn" title="কোড কপি করুন">⧉</button>
+    </div>
+    <div class="btn-row">
+      <button id="copyLinkBtn" class="btn-primary">🔗 লিংক কপি করুন</button>
+      <button id="whatsappBtn" class="btn-wa">💬 WhatsApp-এ পাঠান</button>
+    </div>
+  </section>
+
+  <!-- কোড দিয়ে কল -->
+  <section class="card" id="dialCard" style="animation-delay:.2s">
+    <h2>📞 কোড দিয়ে কল করুন</h2>
+    <p class="hint">বন্ধুর কোড থাকলে এখানে বসিয়ে সরাসরি কল করুন। (পুরো লিংক পেস্ট করলেও চলবে)</p>
+    <input id="friendCode" class="input" type="text" placeholder="যেমন: freecall-x7k2p9" autocomplete="off">
+    <div class="btn-row">
+      <button id="videoCallBtn" class="btn-primary" disabled>🎥 ভিডিও কল</button>
+      <button id="voiceCallBtn" class="btn-secondary" disabled>🎙️ ভয়েস কল</button>
+    </div>
+  </section>
+
+  <!-- সাম্প্রতিক কল -->
+  <section class="card" style="animation-delay:.26s">
+    <div class="card-head">
+      <h2>🕘 সাম্প্রতিক কল</h2>
+      <button id="clearHistoryBtn" class="link-btn hidden">সব মুছে ফেলুন</button>
+    </div>
+    <div id="historyList"><p class="empty">এখনো কোনো কল নেই — প্রথম কলটি করুন! ✨</p></div>
+  </section>
+
+  <!-- কীভাবে + FAQ -->
+  <section class="card" style="animation-delay:.32s">
+    <h2>🚀 কীভাবে ব্যবহার করবেন?</h2>
+    <ol class="steps">
+      <li>উপরে আপনার নাম লিখে ক্যামেরা প্রিভিউ চালু করুন।</li>
+      <li><b>"লিংক কপি করুন"</b> বোতামে চেপে লিংকটি বন্ধুকে পাঠিয়ে দিন।</li>
+      <li>বন্ধু লিংকে চাপ দিলে ক্যামেরা/মাইকের অনুমতি চাইবে — <b>Allow</b> দিলেই কল শুরু! 🎉</li>
+      <li>অথবা বন্ধুর কোড <b>"কোড দিয়ে কল করুন"</b> বক্সে বসিয়ে ভিডিও/ভয়েস কল চাপুন।</li>
+    </ol>
+    <details>
+      <summary>❓ এটা কি সত্যিই সম্পূর্ণ ফ্রি?</summary>
+      <p>হ্যাঁ! <b>WebRTC</b>-তে কথা/ভিডিও সরাসরি আপনার ডিভাইস থেকে বন্ধুর ডিভাইসে যায় — কোনো সার্ভার খরচ নেই। শুধু মিলিয়ে দেওয়ার সংকেত (signaling) PeerJS-এর ফ্রি ক্লাউড দেয়। হোস্টিংও ফ্রি (Vercel)।</p>
+    </details>
+    <details>
+      <summary>❓ ক্যামেরা/মাইক কাজ না করলে?</summary>
+      <p>ব্রাউজার শুধু <b>HTTPS</b> সাইটে ক্যামেরা/মাইক দেয়। এই অ্যাপ Vercel-এ হোস্ট করা, তাই সমস্যা হবে না। অনুমতি চাইলে <b>Allow</b> চাপুন।</p>
+    </details>
+    <details>
+      <summary>❓ স্ক্রিন শেয়ার, রেকর্ডিং, রিঅ্যাকশন কীভাবে?</summary>
+      <p>কলের নিচের বারে 🖥️ স্ক্রিন শেয়ার, ⏺️ রেকর্ডিং (ডাউনলোড হয়ে যাবে), 😀 রিঅ্যাকশন পাঠানো যাবে। বন্ধুকে রেকর্ডিংয়ের কথা জানিয়ে রাখুন।</p>
+    </details>
+    <details>
+      <summary>❓ মাঝে মাঝে কল কানেক্ট হয় না কেন?</summary>
+      <p>কিছু মোবাইল নেটওয়ার্কে (CGNAT) সরাসরি সংযোগ ব্লক হয় — তখন TURN রিলে দরকার। বিস্তারিত README ফাইলে আছে।</p>
+    </details>
+  </section>
+
+  <footer>FreeCall PRO — WebRTC দিয়ে তৈরি 🔒<br>কথা/ভিডিও কোনো সার্ভারে সংরক্ষণ হয় না, সব সরাসরি ডিভাইস থেকে ডিভাইসে।</footer>
+</div>
+
+<!-- ============ কলের স্ক্রিন ============ -->
+<div id="callView" class="view hidden">
+  <div class="stage" id="stage">
+    <video id="remoteVideo" autoplay playsinline></video>
+
+    <div id="remotePlaceholder" class="remote-ph hidden">
+      <div class="avatar-ring"><span id="remoteInitials">?</span></div>
+      <p id="remotePhName" class="ph-name">বন্ধু</p>
+      <p class="ph-sub">🎙️ ভয়েস কলে আছেন</p>
+    </div>
+
+    <div class="stage-top">
+      <div class="stage-title">
+        <b id="callPartnerName">কল চলছে</b>
+        <small id="callPartnerCode"></small>
+      </div>
+      <div class="stage-badges">
+        <span class="badge" id="qualityBadge">📶 …</span>
+        <span class="badge timer" id="callTimer">00:00</span>
+        <span class="badge rec hidden" id="recBadge">● REC <span id="recTime">00:00</span></span>
+      </div>
+    </div>
+
+    <div id="callingOverlay" class="calling-overlay hidden">
+      <div class="pulse-avatar violet"><span id="callingInitials">?</span><i class="ring"></i><i class="ring d1"></i><i class="ring d2"></i></div>
+      <h3 id="callingText">কল করা হচ্ছে…</h3>
+      <p>বন্ধুর উত্তর দেওয়ার অপেক্ষায় — নিচে 📞 লাল বোতাম চেপে বাতিল করুন</p>
+    </div>
+
+    <div id="floatLayer"></div>
+
+    <video id="localVideo" autoplay playsinline muted></video>
+
+    <div class="reaction-bar hidden" id="reactionBar">
+      <button data-emoji="❤️">❤️</button><button data-emoji="👍">👍</button><button data-emoji="😂">😂</button><button data-emoji="😮">😮</button><button data-emoji="👏">👏</button><button data-emoji="🎉">🎉</button>
+    </div>
+
+    <aside id="chatPanel" class="chat-panel hidden">
+      <div class="chat-head"><b>💬 বার্তা</b><button id="closeChatBtn" class="icon-btn" type="button">✕</button></div>
+      <div id="chatMessages"><p class="sys">কল চলাকালীন চ্যাট শুরু করুন</p></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" class="input" type="text" placeholder="বার্তা লিখুন…" autocomplete="off" maxlength="500">
+        <button type="submit" class="btn-send">➤</button>
+      </form>
+    </aside>
+  </div>
+
+  <div class="dock-wrap">
+    <div class="dock">
+      <button class="ctrl-btn" id="muteBtn" type="button"><span class="ctrl-icon">🎤</span><span>মাইক</span></button>
+      <button class="ctrl-btn" id="videoBtn" type="button"><span class="ctrl-icon">📹</span><span>ক্যামেরা</span></button>
+      <button class="ctrl-btn" id="screenBtn" type="button"><span class="ctrl-icon">🖥️</span><span>স্ক্রিন</span></button>
+      <button class="ctrl-btn" id="reactBtn" type="button"><span class="ctrl-icon">😀</span><span>রিঅ্যাক্ট</span></button>
+      <button class="ctrl-btn" id="chatBtn" type="button"><span class="ctrl-icon">💬</span><span class="cbadge hidden" id="chatBadge">0</span><span>চ্যাট</span></button>
+      <button class="ctrl-btn" id="recBtn" type="button"><span class="ctrl-icon">⏺️</span><span>রেকর্ড</span></button>
+      <button class="ctrl-btn" id="fsBtn" type="button"><span class="ctrl-icon">⛶</span><span>ফুলস্ক্রিন</span></button>
+      <button class="ctrl-btn end" id="endBtn" type="button"><span class="ctrl-icon">📞</span><span>শেষ করুন</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ইনকামিং কল ============ -->
+<div id="incomingOverlay" class="overlay hidden">
+  <div class="incoming-card">
+    <div class="pulse-avatar"><span id="incomingInitials">?</span><i class="ring"></i><i class="ring d1"></i><i class="ring d2"></i></div>
+    <h3 id="incomingName">কল আসছে…</h3>
+    <p id="incomingSub">📞 ভিডিও কল</p>
+    <div class="incoming-actions">
+      <div class="inc-action">
+        <button id="rejectBtn" class="big-round reject" type="button">✕</button>
+        <span>কেটে দিন</span>
+      </div>
+      <div class="inc-action">
+        <button id="acceptBtn" class="big-round accept" type="button">📞</button>
+        <span>কল ধরুন</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ কলের সারাংশ ============ -->
+<div id="endOverlay" class="overlay hidden">
+  <div class="summary-card">
+    <div class="check-anim">✓</div>
+    <h3>কল শেষ</h3>
+    <p class="hint" style="text-align:center">ধন্যবাদ! আবার কল করতে নিচের যেকোনো অপশন বেছে নিন।</p>
+    <div class="stat-row"><span>👤 অংশীদার</span><b id="sumPartner">—</b></div>
+    <div class="stat-row"><span>⏱️ সময়কাল</span><b id="sumDuration">00:00</b></div>
+    <div class="stat-row"><span>📶 সংযোগ কোয়ালিটি</span><b id="sumQuality">—</b></div>
+    <div class="stack">
+      <button id="againBtn" class="btn-primary">🔁 আবার কল করুন</button>
+      <button id="copyLinkBtn2" class="btn-ghost">🔗 নতুন মিটিং লিংক কপি করুন</button>
+      <button id="homeBtn" class="btn-secondary">🏠 হোমে ফিরুন</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

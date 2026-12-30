@@ -1,0 +1,12 @@
+{
+  "name": "FreeCall PRO — ফ্রি ভয়েস ও ভিডিও কল",
+  "short_name": "FreeCall PRO",
+  "description": "সাইন-আপ ছাড়া বিনামূল্যে এইচডি ভয়েস ও ভিডিও কল করুন।",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#060714",
+  "theme_color": "#7c3aed",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
