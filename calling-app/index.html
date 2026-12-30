@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -127,6 +127,42 @@
     </div>
   </section>
 
+  <!-- অফলাইন মোড (নেট ছাড়া, একই Wi-Fi/হটস্পটে) -->
+  <section class="card offline-card" style="animation-delay:.23s">
+    <h2>📡 নেট ছাড়া কল — অফলাইন মোড</h2>
+    <p class="hint">ইন্টারনেট (ডেটা) ছাড়াই কথা বলা যাবে — যদি দুজনের ফোন <b>একই Wi-Fi বা মোবাইল হটস্পটের</b> আওতায় থাকে। Wi-Fi নিজেই <b>রেডিও তরঙ্গ (2.4 GHz)</b> — বাতাসের সেই ফ্রি রেডিও তরঙ্গেই আপনার কথা যাবে, কোনো ইন্টারনেট সার্ভার ছাড়া। এখানে কোনো সার্ভার লাগে না; কোডগুলো SMS, ব্লুটুথ শেয়ার বা সামনাসামনি দেখিয়ে বিনিময় করুন।</p>
+
+    <div class="off-step">
+      <h3>1️⃣ প্রথম ব্যক্তি — কল শুরু করবেন</h3>
+      <label class="field-label" for="offHostMode">কলের ধরন</label>
+      <select id="offHostMode" class="input">
+        <option value="video" selected>🎥 ভিডিও কল</option>
+        <option value="voice">🎙️ ভয়েস কল</option>
+      </select>
+      <div class="btn-row"><button id="offCreateOfferBtn" class="btn-primary" type="button">📡 অফার কোড তৈরি করুন</button></div>
+      <label class="field-label" for="offOfferOut">অফার কোড — বন্ধুকে পাঠান</label>
+      <textarea id="offOfferOut" class="input code-area" rows="3" readonly placeholder="বোতাম চাপলে এখানে কোড আসবে…"></textarea>
+      <div class="btn-row"><button id="offCopyOfferBtn" class="btn-ghost" type="button">⧉ অফার কোড কপি করুন</button></div>
+      <label class="field-label" for="offAnswerIn">বন্ধুর উত্তর কোড এখানে বসান</label>
+      <textarea id="offAnswerIn" class="input code-area" rows="3" placeholder="বন্ধুর পাঠানো উত্তর কোড পেস্ট করুন…"></textarea>
+      <div class="btn-row"><button id="offApplyAnswerBtn" class="btn-secondary" type="button">▶️ উত্তর যুক্ত করে কল শুরু করুন</button></div>
+    </div>
+
+    <div class="off-step">
+      <h3>2️⃣ দ্বিতীয় ব্যক্তি — কল ধরবেন</h3>
+      <label class="field-label" for="offOfferIn">বন্ধুর অফার কোড এখানে বসান</label>
+      <textarea id="offOfferIn" class="input code-area" rows="3" placeholder="বন্ধুর পাঠানো অফার কোড পেস্ট করুন…"></textarea>
+      <div class="btn-row">
+        <button id="offAnswerVideoBtn" class="btn-primary" type="button">🎥 ভিডিওসহ উত্তর তৈরি করুন</button>
+        <button id="offAnswerVoiceBtn" class="btn-secondary" type="button">🎙️ ভয়েস উত্তর তৈরি করুন</button>
+      </div>
+      <label class="field-label" for="offAnswerOut">উত্তর কোড — প্রথম ব্যক্তিকে পাঠান</label>
+      <textarea id="offAnswerOut" class="input code-area" rows="3" readonly placeholder="উত্তর তৈরি হলে এখানে কোড আসবে…"></textarea>
+      <div class="btn-row"><button id="offCopyAnswerBtn" class="btn-ghost" type="button">⧉ উত্তর কোড কপি করুন</button></div>
+      <p class="hint" style="margin-top:8px">দুজনের ফোন একই Wi-Fi/হটস্পটে থাকলেই চলবে — মোবাইল ডেটা/ইন্টারনেট লাগবে না। কোড পাঠাতে SMS বা ব্লুটুথ শেয়ার ব্যবহার করুন।</p>
+    </div>
+  </section>
+
   <!-- সাম্প্রতিক কল -->
   <section class="card" style="animation-delay:.26s">
     <div class="card-head">
@@ -160,6 +196,10 @@
     <details>
       <summary>❓ মাঝে মাঝে কল কানেক্ট হয় না কেন?</summary>
       <p>কিছু মোবাইল নেটওয়ার্কে (CGNAT) সরাসরি সংযোগ ব্লক হয় — তখন TURN রিলে দরকার। বিস্তারিত README ফাইলে আছে।</p>
+    </details>
+    <details>
+      <summary>❓ ইন্টারনেট (নেট) ছাড়া কি কথা বলা যায়?</summary>
+      <p>দূরে থাকা দুজনের ক্ষেত্রে কোনো মাধ্যম ছাড়া শব্দ পৌঁছানো <b>ভৌতভাবে অসম্ভব</b> — ইন্টারনেট, মোবাইল নেটওয়ার্ক, রেডিও বা ব্লুটুথের মতো কিছু একটা মাধ্যম লাগবেই। তবে <b>একই Wi-Fi/হটস্পটের আওতায়</b> থাকলে উপরের "অফলাইন মোড"-এ নেট ছাড়াই কল করা যায়। আর দূরের মানুষের সাথে নেট ছাড়া কথা বলার উপায় হলো সাধারণ সিম/মোবাইল কল (ডেটা লাগে না) অথবা ওয়াকি-টকি ডিভাইস।</p>
     </details>
   </section>
 
@@ -264,6 +304,6 @@
 </div>
 
 <div id="toast"></div>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

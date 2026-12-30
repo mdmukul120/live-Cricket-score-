@@ -32,6 +32,12 @@ var els = {
   acceptBtn: $('acceptBtn'), rejectBtn: $('rejectBtn'),
   endOverlay: $('endOverlay'), sumPartner: $('sumPartner'), sumDuration: $('sumDuration'),
   sumQuality: $('sumQuality'), againBtn: $('againBtn'), homeBtn: $('homeBtn'), copyLinkBtn2: $('copyLinkBtn2'),
+  offHostMode: $('offHostMode'), offCreateOfferBtn: $('offCreateOfferBtn'),
+  offOfferOut: $('offOfferOut'), offCopyOfferBtn: $('offCopyOfferBtn'),
+  offAnswerIn: $('offAnswerIn'), offApplyAnswerBtn: $('offApplyAnswerBtn'),
+  offOfferIn: $('offOfferIn'), offAnswerVideoBtn: $('offAnswerVideoBtn'),
+  offAnswerVoiceBtn: $('offAnswerVoiceBtn'), offAnswerOut: $('offAnswerOut'),
+  offCopyAnswerBtn: $('offCopyAnswerBtn'),
   toast: $('toast')
 };
 
@@ -47,6 +53,7 @@ var lastQualityText = '';
 var ringInterval = null, audioCtx = null;
 var meterCtx = null, meterSource = null, meterRaf = null, meterAnalyser = null;
 var screenStream = null;
+var manualPc = null, manualCall = null, dataChannel = null;
 var recorder = null, recChunks = [], recMime = '', recording = false, recStart = 0, recTimeInt = null;
 var unread = 0, wakeLock = null, joinTarget = '';
 var camId = '', micId = '';
@@ -412,26 +419,42 @@ function resetChatUI() {
   els.chatPanel.classList.add('hidden');
   els.chatBtn.classList.remove('active');
 }
+function handleData(data) {
+  if (!data) return;
+  if (data.type === 'hello' && data.name) {
+    remoteName = data.name;
+    updateRemoteUI();
+    if (inCall) addSystem('🟢 ' + data.name + ' যুক্ত হয়েছেন');
+  } else if (data.type === 'chat') {
+    addBubble(data.text, false);
+    if (els.chatPanel.classList.contains('hidden')) { unread++; updateChatBadge(); }
+  } else if (data.type === 'reaction') {
+    floatEmoji(data.emoji);
+  }
+}
 function setupChat(c) {
   conn = c;
   c.on('open', function () { sendHello(); });
-  c.on('data', function (data) {
-    if (!data) return;
-    if (data.type === 'hello' && data.name) {
-      remoteName = data.name;
-      updateRemoteUI();
-      if (inCall) addSystem('🟢 ' + data.name + ' যুক্ত হয়েছেন');
-    } else if (data.type === 'chat') {
-      addBubble(data.text, false);
-      if (els.chatPanel.classList.contains('hidden')) { unread++; updateChatBadge(); }
-    } else if (data.type === 'reaction') {
-      floatEmoji(data.emoji);
-    }
-  });
+  c.on('data', handleData);
   c.on('close', function () {});
 }
+function sendData(obj) {
+  try {
+    if (dataChannel && dataChannel.readyState === 'open') { dataChannel.send(JSON.stringify(obj)); return true; }
+    if (conn && conn.open) { conn.send(obj); return true; }
+  } catch (e) {}
+  return false;
+}
 function sendHello() {
-  if (conn && conn.open) { try { conn.send({ type: 'hello', name: myName() }); } catch (e) {} }
+  sendData({ type: 'hello', name: myName() });
+}
+function setupManualChannel(dc) {
+  dataChannel = dc;
+  dc.addEventListener('open', function () { sendHello(); });
+  dc.addEventListener('message', function (e) {
+    try { handleData(JSON.parse(e.data)); } catch (err) {}
+  });
+  dc.addEventListener('close', function () {});
 }
 function openChat(id) {
   if (!peer || !id) return;
@@ -550,10 +573,9 @@ function setupCall(call) {
       if (callDirection === 'in') callMode = 'video';
     }
     els.callingOverlay.classList.add('hidden');
+    if (!inCall) { startTimer(); startStats(); requestWake(); }
     inCall = true;
-    startTimer();
-    startStats();
-    requestWake();
+    if (els.lobbyView && !els.lobbyView.classList.contains('hidden')) showCallView(false);
     updateRemoteUI();
   });
   call.on('close', function () { cleanupCall('কল শেষ হয়েছে'); });
@@ -608,6 +630,8 @@ function cleanupCall(msg) {
   if (recording) stopRecording();
   if (currentCall) { try { currentCall.close(); } catch (e) {} currentCall = null; }
   if (conn) { try { conn.close(); } catch (e) {} conn = null; }
+  if (dataChannel) { try { dataChannel.close(); } catch (e) {} dataChannel = null; }
+  manualPc = null; manualCall = null;
   remoteStream = null;
   try { els.remoteVideo.srcObject = null; } catch (e) {}
   if (screenStream) { screenStream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} }); screenStream = null; }
@@ -624,7 +648,7 @@ function cleanupCall(msg) {
   lastCallMode = callMode;
   backToLobby();
   window.scrollTo(0, 0);
-  if (wasConnected && !historySaved && lastCallCode) {
+  if (wasConnected && !historySaved && lastCallCode && lastCallCode !== 'offline') {
     addHistory({ code: lastCallCode, name: remoteName || '', dir: callDirection, mode: callMode, ts: Date.now(), dur: finalDur });
     historySaved = true;
   }
@@ -934,7 +958,7 @@ els.reactionBar.querySelectorAll('button').forEach(function (b) {
   b.addEventListener('click', function () {
     var emoji = b.getAttribute('data-emoji');
     floatEmoji(emoji);
-    if (conn && conn.open) { try { conn.send({ type: 'reaction', emoji: emoji }); } catch (e) {} }
+    sendData({ type: 'reaction', emoji: emoji });
   });
 });
 els.chatBtn.addEventListener('click', function () {
@@ -945,8 +969,7 @@ els.chatForm.addEventListener('submit', function (e) {
   e.preventDefault();
   var text = els.chatInput.value.trim();
   if (!text) return;
-  if (conn && conn.open) {
-    try { conn.send({ type: 'chat', text: text }); } catch (err) {}
+  if (sendData({ type: 'chat', text: text })) {
     addBubble(text, true);
     els.chatInput.value = '';
   } else toast('চ্যাট এখনো সংযুক্ত হয়নি');
@@ -989,6 +1012,142 @@ window.addEventListener('beforeunload', function () {
 if (navigator.mediaDevices && navigator.mediaDevices.addEventListener) {
   navigator.mediaDevices.addEventListener('devicechange', enumerateDevices);
 }
+
+/* ---------- অফলাইন মোড (ম্যানুয়াল সিগন্যালিং — নেট ছাড়া, একই Wi-Fi-তে) ---------- */
+function encodeDesc(desc) {
+  var bytes = new TextEncoder().encode(JSON.stringify(desc));
+  var bin = '';
+  bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+  return btoa(bin);
+}
+function decodeDesc(code) {
+  var bin = atob((code || '').trim());
+  var bytes = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+function waitIce(pc, timeoutMs) {
+  return new Promise(function (resolve) {
+    if (pc.iceGatheringState === 'complete') { resolve(); return; }
+    var t = setTimeout(resolve, timeoutMs || 4000);
+    pc.addEventListener('icegatheringstatechange', function h() {
+      if (pc.iceGatheringState === 'complete') {
+        clearTimeout(t);
+        pc.removeEventListener('icegatheringstatechange', h);
+        resolve();
+      }
+    });
+  });
+}
+function makeManualCall(pc, label) {
+  var handlers = {};
+  var call = {
+    peerConnection: pc,
+    peer: label || 'offline',
+    on: function (ev, fn) { handlers[ev] = fn; },
+    emit: function () {
+      var ev = arguments[0];
+      if (handlers[ev]) handlers[ev].apply(null, Array.prototype.slice.call(arguments, 1));
+    },
+    close: function () { try { pc.close(); } catch (e) {} }
+  };
+  pc.addEventListener('connectionstatechange', function () {
+    if (pc.connectionState === 'failed' && inCall) call.emit('close');
+  });
+  return call;
+}
+function bindManualTracks(pc, call) {
+  var assembled = null;
+  pc.addEventListener('track', function (e) {
+    if (!assembled) assembled = new MediaStream();
+    if (e.streams && e.streams[0]) assembled = e.streams[0];
+    else assembled.addTrack(e.track);
+    remoteStream = assembled;
+    call.emit('stream', assembled);
+  });
+}
+async function createOfflineOffer() {
+  if (manualPc) { toast('আগের অফলাইন সেটআপ চলছে — পেজ রিলোড করে আবার শুরু করুন'); return; }
+  var wantVideo = els.offHostMode.value === 'video';
+  try {
+    var stream = await ensureStream(wantVideo);
+    refreshMuteUI(); refreshVideoUI();
+    var pc = new RTCPeerConnection({ iceServers: [] });
+    manualPc = pc;
+    stream.getTracks().forEach(function (t) { pc.addTrack(t, stream); });
+    setupManualChannel(pc.createDataChannel('freecall-data'));
+    var call = makeManualCall(pc, 'offline-guest');
+    manualCall = call;
+    bindManualTracks(pc, call);
+    setupCall(call);
+    await pc.setLocalDescription(await pc.createOffer());
+    await waitIce(pc, 4000);
+    els.offOfferOut.value = encodeDesc(pc.localDescription);
+    remoteId = 'offline'; remoteName = 'অফলাইন অতিথি';
+    callMode = wantVideo ? 'video' : 'voice'; callDirection = 'out';
+    updateRemoteUI();
+    toast('✅ অফার কোড তৈরি! বন্ধুকে SMS/ব্লুটুথে পাঠান');
+    els.offOfferOut.focus(); els.offOfferOut.select();
+  } catch (err) { console.error(err); mediaError(err); }
+}
+async function applyOfflineAnswer() {
+  if (!manualPc || !manualCall) { toast('আগে অফার কোড তৈরি করুন'); return; }
+  var code = els.offAnswerIn.value.trim();
+  if (!code) { toast('বন্ধুর উত্তর কোড এখানে বসান'); return; }
+  try {
+    var desc = decodeDesc(code);
+    resetChatUI();
+    showCallView(true);
+    els.callingText.textContent = 'সংযুক্ত হচ্ছে…';
+    await manualPc.setRemoteDescription(desc);
+    toast('✅ উত্তর যুক্ত হয়েছে — সংযোগ হচ্ছে…');
+  } catch (err) {
+    console.error(err);
+    toast('❌ উত্তর কোডটি ঠিকমতো কপি হয়নি — আবার চেষ্টা করুন');
+  }
+}
+async function createOfflineAnswer(wantVideo) {
+  var code = els.offOfferIn.value.trim();
+  if (!code) { toast('বন্ধুর অফার কোড এখানে বসান'); return; }
+  if (manualPc) { toast('আগের অফলাইন সেটআপ চলছে — পেজ রিলোড করুন'); return; }
+  try {
+    var offer = decodeDesc(code);
+    var stream = await ensureStream(wantVideo);
+    refreshMuteUI(); refreshVideoUI();
+    var pc = new RTCPeerConnection({ iceServers: [] });
+    manualPc = pc;
+    pc.addEventListener('datachannel', function (e) { setupManualChannel(e.channel); });
+    stream.getTracks().forEach(function (t) { pc.addTrack(t, stream); });
+    var call = makeManualCall(pc, 'offline-host');
+    manualCall = call;
+    bindManualTracks(pc, call);
+    setupCall(call);
+    await pc.setRemoteDescription(offer);
+    await pc.setLocalDescription(await pc.createAnswer());
+    await waitIce(pc, 4000);
+    els.offAnswerOut.value = encodeDesc(pc.localDescription);
+    remoteId = 'offline'; remoteName = 'অফলাইন হোস্ট';
+    callMode = wantVideo ? 'video' : 'voice'; callDirection = 'in';
+    updateRemoteUI();
+    toast('✅ উত্তর তৈরি! কোডটি প্রথম ব্যক্তিকে পাঠান — সে যুক্ত করলেই এখানে কল শুরু হবে');
+    els.offAnswerOut.focus(); els.offAnswerOut.select();
+  } catch (err) {
+    console.error(err);
+    toast('❌ অফার কোডটি ঠিকমতো কপি হয়নি — আবার চেষ্টা করুন');
+  }
+}
+els.offCreateOfferBtn.addEventListener('click', createOfflineOffer);
+els.offApplyAnswerBtn.addEventListener('click', applyOfflineAnswer);
+els.offAnswerVideoBtn.addEventListener('click', function () { createOfflineAnswer(true); });
+els.offAnswerVoiceBtn.addEventListener('click', function () { createOfflineAnswer(false); });
+els.offCopyOfferBtn.addEventListener('click', function () {
+  if (!els.offOfferOut.value) { toast('আগে অফার কোড তৈরি করুন'); return; }
+  copyText(els.offOfferOut.value, '✅ অফার কোড কপি হয়েছে — SMS/ব্লুটুথে পাঠান');
+});
+els.offCopyAnswerBtn.addEventListener('click', function () {
+  if (!els.offAnswerOut.value) { toast('আগে উত্তর কোড তৈরি করুন'); return; }
+  copyText(els.offAnswerOut.value, '✅ উত্তর কোড কপি হয়েছে — প্রথম ব্যক্তিকে পাঠান');
+});
 
 /* ---------- ইনিট ---------- */
 els.myName.value = store.get('fc_name', '');
