@@ -38,6 +38,11 @@ var els = {
   offOfferIn: $('offOfferIn'), offAnswerVideoBtn: $('offAnswerVideoBtn'),
   offAnswerVoiceBtn: $('offAnswerVoiceBtn'), offAnswerOut: $('offAnswerOut'),
   offCopyAnswerBtn: $('offCopyAnswerBtn'),
+  gwCode: $('gwCode'), gwNumber: $('gwNumber'), gwCallBtn: $('gwCallBtn'), gwStatus: $('gwStatus'),
+  gatewayPanel: $('gatewayPanel'), gwMyCode: $('gwMyCode'), gwCopyCodeBtn: $('gwCopyCodeBtn'),
+  gwIncomingBox: $('gwIncomingBox'), gwIncomingNumber: $('gwIncomingNumber'), gwDialBtn: $('gwDialBtn'),
+  gwAutoAccept: $('gwAutoAccept'), gwBridgeNote: $('gwBridgeNote'), openGatewayModeBtn: $('openGatewayModeBtn'),
+  gwHint: $('gwHint'), gwHintDialBtn: $('gwHintDialBtn'),
   toast: $('toast')
 };
 
@@ -54,6 +59,7 @@ var ringInterval = null, audioCtx = null;
 var meterCtx = null, meterSource = null, meterRaf = null, meterAnalyser = null;
 var screenStream = null;
 var manualPc = null, manualCall = null, dataChannel = null;
+var gatewayMode = false, gwTargetNumber = '', pendingGwNumber = '';
 var recorder = null, recChunks = [], recMime = '', recording = false, recStart = 0, recTimeInt = null;
 var unread = 0, wakeLock = null, joinTarget = '';
 var camId = '', micId = '';
@@ -428,13 +434,19 @@ function handleData(data) {
   } else if (data.type === 'chat') {
     addBubble(data.text, false);
     if (els.chatPanel.classList.contains('hidden')) { unread++; updateChatBadge(); }
+  } else if (data.type === 'gw-dial') {
+    gwTargetNumber = (data.number || '').replace(/[^+0-9]/g, '');
+    if (gatewayMode && gwTargetNumber) onGatewayNumber(gwTargetNumber);
   } else if (data.type === 'reaction') {
     floatEmoji(data.emoji);
   }
 }
 function setupChat(c) {
   conn = c;
-  c.on('open', function () { sendHello(); });
+  c.on('open', function () {
+    sendHello();
+    if (pendingGwNumber) { sendData({ type: 'gw-dial', number: pendingGwNumber }); pendingGwNumber = ''; }
+  });
   c.on('data', handleData);
   c.on('close', function () {});
 }
@@ -632,6 +644,8 @@ function cleanupCall(msg) {
   if (conn) { try { conn.close(); } catch (e) {} conn = null; }
   if (dataChannel) { try { dataChannel.close(); } catch (e) {} dataChannel = null; }
   manualPc = null; manualCall = null;
+  if (gatewayMode && window.AndroidGateway) { try { AndroidGateway.hangup(); } catch (e) {} }
+  els.gwHint.classList.add('hidden');
   remoteStream = null;
   try { els.remoteVideo.srcObject = null; } catch (e) {}
   if (screenStream) { screenStream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} }); screenStream = null; }
@@ -792,8 +806,15 @@ function initPeer() {
     clearTimeout(openTimeout);
     myId = id;
     els.myCode.textContent = id;
+    if (gatewayMode) {
+      els.gwMyCode.textContent = id;
+      els.gwBridgeNote.textContent = window.AndroidGateway
+        ? '✅ Android Gateway অ্যাপের ভেতরে চলছে — নম্বর এলে অটোমেটিক SIM দিয়ে ডায়াল হবে।'
+        : 'ℹ️ ব্রাউজার মোড (ম্যানুয়াল): কল এলে নম্বর দেখাবে — "SIM দিয়ে ডায়াল করুন" চেপে ডায়াল করে speaker চালু করুন। অটো-ডায়াল চাইলে gateway-android অ্যাপটি ইনস্টল করুন।';
+    }
     els.videoCallBtn.disabled = false;
     els.voiceCallBtn.disabled = false;
+    els.gwCallBtn.disabled = false;
     setStatus('✅ প্রস্তুত — বন্ধুর কলের অপেক্ষায়…', 'ok');
 
     var params = new URLSearchParams(location.search);
@@ -822,6 +843,9 @@ function initPeer() {
     els.callingText.textContent = 'সংযুক্ত হচ্ছে…';
     els.incomingOverlay.classList.remove('hidden');
     startRing();
+    if (gatewayMode && els.gwAutoAccept.checked) {
+      setTimeout(function () { if (pendingCall === call) acceptCall(false); }, 1200);
+    }
   });
 
   peer.on('connection', function (c) {
@@ -917,12 +941,12 @@ els.clearHistoryBtn.addEventListener('click', function () {
   toast('ইতিহাস মোছা হয়েছে');
 });
 
-els.acceptBtn.addEventListener('click', function () {
+function acceptCall(wantVideo) {
   if (!pendingCall) return;
   stopRing();
   els.incomingOverlay.classList.add('hidden');
   var call = pendingCall;
-  ensureStream(true).then(function (stream) {
+  ensureStream(wantVideo !== false).then(function (stream) {
     refreshMuteUI(); refreshVideoUI();
     resetChatUI();
     showCallView(true);
@@ -936,7 +960,8 @@ els.acceptBtn.addEventListener('click', function () {
     els.incomingOverlay.classList.remove('hidden');
     startRing();
   });
-});
+}
+els.acceptBtn.addEventListener('click', function () { acceptCall(true); });
 els.rejectBtn.addEventListener('click', function () {
   stopRing();
   els.incomingOverlay.classList.add('hidden');
@@ -1149,12 +1174,75 @@ els.offCopyAnswerBtn.addEventListener('click', function () {
   copyText(els.offAnswerOut.value, '✅ উত্তর কোড কপি হয়েছে — প্রথম ব্যক্তিকে পাঠান');
 });
 
+/* ---------- Gateway (মোবাইল নম্বরে কল) ---------- */
+function onGatewayNumber(number) {
+  els.gwIncomingNumber.textContent = number;
+  els.gwIncomingBox.classList.remove('hidden');
+  if (window.AndroidGateway) {
+    try { AndroidGateway.dial(number); } catch (e) {}
+    setTimeout(function () { try { AndroidGateway.setSpeaker(true); } catch (e) {} }, 1500);
+    toast('📞 Gateway অটো-ডায়াল শুরু: ' + number);
+  } else {
+    els.gwHint.classList.remove('hidden');
+    toast('📲 নম্বর এসেছে: ' + number + ' — "SIM দিয়ে ডায়াল করুন" চাপুন');
+  }
+}
+function openTelDial(number) {
+  if (!number) return;
+  if (window.AndroidGateway) {
+    try { AndroidGateway.dial(number); return; } catch (e) {}
+  }
+  window.location.href = 'tel:' + number;
+}
+async function startGatewayCall() {
+  if (!peer || !peer.open) { toast('⏳ এখনো প্রস্তুত নয় — একটু অপেক্ষা করুন'); return; }
+  if (inCall || currentCall) { toast('আগের কল চলছে — প্রথমে শেষ করুন'); return; }
+  var code = parseCode(els.gwCode.value);
+  var number = els.gwNumber.value.trim().replace(/[\s-]/g, '');
+  if (!code) { toast('Gateway কোড দিন'); return; }
+  if (!/^\+?[0-9]{7,15}$/.test(number)) { toast('সঠিক মোবাইল নম্বর দিন (যেমন 01XXXXXXXXX)'); return; }
+  remoteId = code; remoteName = 'Gateway';
+  callMode = 'voice'; callDirection = 'out';
+  pendingGwNumber = number;
+  gwTargetNumber = number;
+  els.gwStatus.textContent = '📞 Gateway-তে কল করা হচ্ছে… নম্বর পাঠানো হয়েছে: ' + number;
+  updateRemoteUI();
+  resetChatUI();
+  showCallView(true);
+  els.callingText.textContent = 'Gateway-তে কল করা হচ্ছে…';
+  try {
+    var stream = await ensureStream(false);
+    refreshMuteUI(); refreshVideoUI();
+    var call = peer.call(code, stream);
+    setupCall(call);
+    openChat(code);
+    if (conn && conn.open && pendingGwNumber) { sendData({ type: 'gw-dial', number: pendingGwNumber }); pendingGwNumber = ''; }
+  } catch (err) { console.error(err); mediaError(err); backToLobby(); }
+}
+els.gwCallBtn.addEventListener('click', startGatewayCall);
+els.gwDialBtn.addEventListener('click', function () { openTelDial(gwTargetNumber); });
+els.gwHintDialBtn.addEventListener('click', function () { openTelDial(gwTargetNumber); });
+els.gwCopyCodeBtn.addEventListener('click', function () {
+  if (!myId) { toast('⏳ কোড তৈরি হচ্ছে…'); return; }
+  copyText(myId, '✅ Gateway কোড কপি হয়েছে!');
+});
+els.openGatewayModeBtn.addEventListener('click', function () {
+  if (confirm('এই ফোনটি Gateway হবে? পেজটি gateway mode-এ রিলোড হবে।')) {
+    location.href = location.pathname + '?gateway=1';
+  }
+});
+
 /* ---------- ইনিট ---------- */
 els.myName.value = store.get('fc_name', '');
 camId = store.get('fc_cam', '');
 micId = store.get('fc_mic', '');
 els.qualitySelect.value = store.get('fc_quality', '720');
 els.soundToggle.checked = store.get('fc_sound', true);
+if (new URLSearchParams(location.search).get('gateway') === '1') {
+  gatewayMode = true;
+  els.gatewayPanel.classList.remove('hidden');
+  els.gwAutoAccept.checked = !!window.AndroidGateway;
+}
 renderHistory();
 refreshMuteUI();
 refreshVideoUI();
