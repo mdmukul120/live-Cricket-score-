@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-30 06:59:05 UTC",
-  "total_matches": 42,
+  "last_updated": "2026-12-30 14:58:59 UTC",
+  "total_matches": 24,
   "matches": [
+    {
+      "title": "SYT vs PRS - SYT won",
+      "team1": {
+        "name": "SYT",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "PRS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "SYT vs PRS - SYT won",
+      "status": "Match Details"
+    },
     {
       "title": "AUS vs NZ - Draw",
       "team1": {
@@ -14,19 +27,6 @@
         "flag": "https://flagcdn.com/w80/nz.png"
       },
       "score": "AUS vs NZ - Draw",
-      "status": "Match Details"
-    },
-    {
-      "title": "PRS vs SYT - Preview",
-      "team1": {
-        "name": "PRS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "SYT",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "PRS vs SYT - Preview",
       "status": "Match Details"
     },
     {
@@ -95,29 +95,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Melbourne Stars vs Hobart Hurricanes 16th Match",
+      "title": "Sydney Thunder vs Perth Scorchers 17th Match",
       "team1": {
-        "name": "Melbourne Stars",
+        "name": "Sydney Thunder",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Hobart Hurricanes 16th Match",
+        "name": "Perth Scorchers 17th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Melbourne Stars vs Hobart Hurricanes 16th Match",
+      "score": "Sydney Thunder vs Perth Scorchers 17th Match",
       "status": "Match Details"
     },
     {
-      "title": "Perth Scorchers vs Sydney Thunder 17th Match",
+      "title": "Adelaide Strikers vs Melbourne Stars 18th Match",
       "team1": {
-        "name": "Perth Scorchers",
+        "name": "Adelaide Strikers",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Sydney Thunder 17th Match",
+        "name": "Melbourne Stars 18th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Perth Scorchers vs Sydney Thunder 17th Match",
+      "score": "Adelaide Strikers vs Melbourne Stars 18th Match",
       "status": "Match Details"
     },
     {
@@ -147,254 +147,46 @@
       "status": "Match Details"
     },
     {
-      "title": "Central Stags vs Northern Districts LIVE 6th Match",
+      "title": "Central Stags vs Northern Districts 6th Match",
       "team1": {
         "name": "Central Stags",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Northern Districts LIVE 6th Match",
+        "name": "Northern Districts 6th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Central Stags vs Northern Districts LIVE 6th Match",
+      "score": "Central Stags vs Northern Districts 6th Match",
       "status": "Match Details"
     },
     {
-      "title": "Tripura vs Uttar Pradesh Group D",
-      "team1": {
-        "name": "Tripura",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Uttar Pradesh Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Tripura vs Uttar Pradesh Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bengal vs Assam Group D",
-      "team1": {
-        "name": "Bengal",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "team2": {
-        "name": "Assam Group D",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Bengal vs Assam Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Karnataka vs Odisha Group D",
-      "team1": {
-        "name": "Karnataka",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Odisha Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Karnataka vs Odisha Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Kerala vs Puducherry Group D",
-      "team1": {
-        "name": "Kerala",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Puducherry Group D",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Kerala vs Puducherry Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Chandigarh vs Chhattisgarh Group C",
-      "team1": {
-        "name": "Chandigarh",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Chhattisgarh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Chandigarh vs Chhattisgarh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Uttarakhand vs Madhya Pradesh Group A",
-      "team1": {
-        "name": "Uttarakhand",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Madhya Pradesh Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Uttarakhand vs Madhya Pradesh Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Baroda vs Andhra Group A",
-      "team1": {
-        "name": "Baroda",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Andhra Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Baroda vs Andhra Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Bihar vs Railways Group A",
-      "team1": {
-        "name": "Bihar",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Railways Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Bihar vs Railways Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Tamil Nadu vs Vidarbha Group A",
-      "team1": {
-        "name": "Tamil Nadu",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Vidarbha Group A",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Tamil Nadu vs Vidarbha Group A",
-      "status": "Match Details"
-    },
-    {
-      "title": "Gujarat vs Services Group B",
-      "team1": {
-        "name": "Gujarat",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Services Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Gujarat vs Services Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Mumbai vs Haryana Group B",
-      "team1": {
-        "name": "Mumbai",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Haryana Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Mumbai vs Haryana Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Jammu and Kashmir vs Jharkhand Group B",
-      "team1": {
-        "name": "Jammu and Kashmir",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Jharkhand Group B",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Jammu and Kashmir vs Jharkhand Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Hyderabad vs Saurashtra Group B",
-      "team1": {
-        "name": "Hyderabad",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Saurashtra Group B",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "Hyderabad vs Saurashtra Group B",
-      "status": "Match Details"
-    },
-    {
-      "title": "Goa vs Himachal Pradesh Group C",
-      "team1": {
-        "name": "Goa",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Himachal Pradesh Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Goa vs Himachal Pradesh Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Maharashtra vs Delhi Group C",
-      "team1": {
-        "name": "Maharashtra",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Delhi Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Maharashtra vs Delhi Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Rajasthan Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Rajasthan Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Western Province vs Boland 26th Match",
+      "title": "Western Province vs Boland LIVE 26th Match",
       "team1": {
         "name": "Western Province",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Boland 26th Match",
+        "name": "Boland LIVE 26th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Western Province vs Boland 26th Match",
+      "score": "Western Province vs Boland LIVE 26th Match",
       "status": "Match Details"
     },
     {
-      "title": "Knights vs Titans 27th Match",
+      "title": "Knights vs Titans LIVE 27th Match",
       "team1": {
         "name": "Knights",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Titans 27th Match",
+        "name": "Titans LIVE 27th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Knights vs Titans 27th Match",
+      "score": "Knights vs Titans LIVE 27th Match",
       "status": "Match Details"
     },
     {
-      "title": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
+      "title": "North West - Eastvaal Renault Dragons vs Dolphins LIVE 28th Match",
       "team1": {
         "name": "North West",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -403,7 +195,7 @@
         "name": "Eastvaal Renault Dragons",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
+      "score": "North West - Eastvaal Renault Dragons vs Dolphins LIVE 28th Match",
       "status": "Match Details"
     },
     {
@@ -420,16 +212,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Rajasthani Yodhas vs Gujarat Badgers Final",
+      "title": "Rajasthani Yodhas vs Gujarat Badgers LIVE Final",
       "team1": {
         "name": "Rajasthani Yodhas",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Gujarat Badgers Final",
+        "name": "Gujarat Badgers LIVE Final",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Rajasthani Yodhas vs Gujarat Badgers Final",
+      "score": "Rajasthani Yodhas vs Gujarat Badgers LIVE Final",
       "status": "Match Details"
     },
     {
@@ -459,19 +251,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Indonesia Women vs Philippines Women 2nd T20I",
-      "team1": {
-        "name": "Indonesia Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Philippines Women 2nd T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Indonesia Women vs Philippines Women 2nd T20I",
-      "status": "Match Details"
-    },
-    {
       "title": "Indonesia Women vs Philippines Women 3rd T20I",
       "team1": {
         "name": "Indonesia Women",
@@ -485,16 +264,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Indonesia Women vs Philippines Women LIVE 4th T20I",
+      "title": "Indonesia Women vs Philippines Women 4th T20I",
       "team1": {
         "name": "Indonesia Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "Philippines Women LIVE 4th T20I",
+        "name": "Philippines Women 4th T20I",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Indonesia Women vs Philippines Women LIVE 4th T20I",
+      "score": "Indonesia Women vs Philippines Women 4th T20I",
       "status": "Match Details"
     },
     {
@@ -511,42 +290,29 @@
       "status": "Match Details"
     },
     {
-      "title": "5th Match • Alexandra, Molyneux Park Otago OTG 156-9 (20) Wellington WEL 158-5 (18.1) Wellington won by 5 wkts",
+      "title": "17th Match • Perth, Perth Stadium Sydney Thunder SYT 195-7 (20) Perth Scorchers PRS 112 (16.4) Sydney Thunder won by 83 runs",
       "team1": {
-        "name": "5th Match • Alexandra, Molyneux Park Otago OTG 156",
+        "name": "17th Match • Perth, Perth Stadium Sydney Thunder SYT 195",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "9 (20) Wellington WEL 158",
+        "name": "7 (20) Perth Scorchers PRS 112 (16.4) Sydney Thunder won by 83 runs",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "5th Match • Alexandra, Molyneux Park Otago OTG 156-9 (20) Wellington WEL 158-5 (18.1) Wellington won by 5 wkts",
+      "score": "17th Match • Perth, Perth Stadium Sydney Thunder SYT 195-7 (20) Perth Scorchers PRS 112 (16.4) Sydney Thunder won by 83 runs",
       "status": "Match Details"
     },
     {
-      "title": "4th Match • Christchurch, Hagley Oval Auckland AKL 188-7 (20) Canterbury CNTBRY 189-4 (19) Canterbury won by 6 wkts",
+      "title": "4th T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 79-1 (10.3) Philippines Women PHIW 68-8 (10) Indonesia Women won by 38 runs (DLS method)",
       "team1": {
-        "name": "4th Match • Christchurch, Hagley Oval Auckland AKL 188",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "7 (20) Canterbury CNTBRY 189",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "4th Match • Christchurch, Hagley Oval Auckland AKL 188-7 (20) Canterbury CNTBRY 189-4 (19) Canterbury won by 6 wkts",
-      "status": "Match Details"
-    },
-    {
-      "title": "3rd T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 138-4 (20) Philippines Women PHIW 49 (20) Indonesia Women won by 89 runs",
-      "team1": {
-        "name": "3rd T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 138",
+        "name": "4th T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 79",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "4 (20) Philippines Women PHIW 49 (20) Indonesia Women won by 89 runs",
-        "flag": "https://flagcdn.com/w80/in.png"
+        "name": "1 (10.3) Philippines Women PHIW 68",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "3rd T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 138-4 (20) Philippines Women PHIW 49 (20) Indonesia Women won by 89 runs",
+      "score": "4th T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 79-1 (10.3) Philippines Women PHIW 68-8 (10) Indonesia Women won by 38 runs (DLS method)",
       "status": "Match Details"
     }
   ]
