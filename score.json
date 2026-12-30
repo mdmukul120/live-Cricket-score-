@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-30 00:23:29 UTC",
-  "total_matches": 40,
+  "last_updated": "2026-12-30 06:59:05 UTC",
+  "total_matches": 42,
   "matches": [
     {
-      "title": "AUS vs NZ - Lead by 140",
+      "title": "AUS vs NZ - Draw",
       "team1": {
         "name": "AUS",
         "flag": "https://flagcdn.com/w80/au.png"
@@ -13,33 +13,7 @@
         "name": "NZ",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "AUS vs NZ - Lead by 140",
-      "status": "Match Details"
-    },
-    {
-      "title": "RSAW vs INDW - RSAW won",
-      "team1": {
-        "name": "RSAW",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "INDW",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "RSAW vs INDW - RSAW won",
-      "status": "Match Details"
-    },
-    {
-      "title": "RSA vs ENG - RSA won",
-      "team1": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "RSA vs ENG - RSA won",
+      "score": "AUS vs NZ - Draw",
       "status": "Match Details"
     },
     {
@@ -56,29 +30,55 @@
       "status": "Match Details"
     },
     {
-      "title": "MAH vs DEL - MAH won",
+      "title": "RSAW vs INDW - Preview",
       "team1": {
-        "name": "MAH",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "RSAW",
+        "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "DEL",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "INDW",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "MAH vs DEL - MAH won",
+      "score": "RSAW vs INDW - Preview",
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand LIVE 3rd Test",
+      "title": "RSA vs ENG - RSA won",
+      "team1": {
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "RSA vs ENG - RSA won",
+      "status": "Match Details"
+    },
+    {
+      "title": "AKL vs CNTBRY - CNTBRY won",
+      "team1": {
+        "name": "AKL",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "CNTBRY",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "AKL vs CNTBRY - CNTBRY won",
+      "status": "Match Details"
+    },
+    {
+      "title": "Australia vs New Zealand 3rd Test",
       "team1": {
         "name": "Australia",
         "flag": "https://flagcdn.com/w80/au.png"
       },
       "team2": {
-        "name": "New Zealand LIVE 3rd Test",
+        "name": "New Zealand 3rd Test",
         "flag": "https://flagcdn.com/w80/nz.png"
       },
-      "score": "Australia vs New Zealand LIVE 3rd Test",
+      "score": "Australia vs New Zealand 3rd Test",
       "status": "Match Details"
     },
     {
@@ -121,16 +121,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Canterbury vs Auckland 4th Match",
+      "title": "Auckland vs Canterbury 4th Match",
       "team1": {
-        "name": "Canterbury",
+        "name": "Auckland",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Auckland 4th Match",
+        "name": "Canterbury 4th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Canterbury vs Auckland 4th Match",
+      "score": "Auckland vs Canterbury 4th Match",
       "status": "Match Details"
     },
     {
@@ -147,16 +147,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Northern Districts vs Central Stags 6th Match",
+      "title": "Central Stags vs Northern Districts LIVE 6th Match",
       "team1": {
-        "name": "Northern Districts",
+        "name": "Central Stags",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Central Stags 6th Match",
+        "name": "Northern Districts LIVE 6th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Northern Districts vs Central Stags 6th Match",
+      "score": "Central Stags vs Northern Districts LIVE 6th Match",
       "status": "Match Details"
     },
     {
@@ -209,32 +209,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Kerala vs Puducherry Group D",
-      "status": "Match Details"
-    },
-    {
-      "title": "Maharashtra vs Delhi Group C",
-      "team1": {
-        "name": "Maharashtra",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Delhi Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Maharashtra vs Delhi Group C",
-      "status": "Match Details"
-    },
-    {
-      "title": "Punjab vs Rajasthan Group C",
-      "team1": {
-        "name": "Punjab",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Rajasthan Group C",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Punjab vs Rajasthan Group C",
       "status": "Match Details"
     },
     {
@@ -368,6 +342,32 @@
       "status": "Match Details"
     },
     {
+      "title": "Maharashtra vs Delhi Group C",
+      "team1": {
+        "name": "Maharashtra",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Delhi Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Maharashtra vs Delhi Group C",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Rajasthan Group C",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Rajasthan Group C",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Rajasthan Group C",
+      "status": "Match Details"
+    },
+    {
       "title": "Western Province vs Boland 26th Match",
       "team1": {
         "name": "Western Province",
@@ -459,19 +459,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Philippines Women vs Indonesia Women 1st T20I",
-      "team1": {
-        "name": "Philippines Women",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Indonesia Women 1st T20I",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "score": "Philippines Women vs Indonesia Women 1st T20I",
-      "status": "Match Details"
-    },
-    {
       "title": "Indonesia Women vs Philippines Women 2nd T20I",
       "team1": {
         "name": "Indonesia Women",
@@ -498,29 +485,68 @@
       "status": "Match Details"
     },
     {
-      "title": "Indonesia Women vs Philippines Women 4th T20I",
+      "title": "Indonesia Women vs Philippines Women LIVE 4th T20I",
       "team1": {
         "name": "Indonesia Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "Philippines Women 4th T20I",
+        "name": "Philippines Women LIVE 4th T20I",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Indonesia Women vs Philippines Women 4th T20I",
+      "score": "Indonesia Women vs Philippines Women LIVE 4th T20I",
       "status": "Match Details"
     },
     {
-      "title": "2nd T20I • Potchefstroom, Senwes Park South Africa Women RSAW 179-6 (20) India Women INDW 150-9 (20) South Africa Women won by 29 runs",
+      "title": "Indonesia Women vs Philippines Women 5th T20I",
       "team1": {
-        "name": "2nd T20I • Potchefstroom, Senwes Park South Africa Women RSAW 179",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "6 (20) India Women INDW 150",
+        "name": "Indonesia Women",
         "flag": "https://flagcdn.com/w80/in.png"
       },
-      "score": "2nd T20I • Potchefstroom, Senwes Park South Africa Women RSAW 179-6 (20) India Women INDW 150-9 (20) South Africa Women won by 29 runs",
+      "team2": {
+        "name": "Philippines Women 5th T20I",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Indonesia Women vs Philippines Women 5th T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "5th Match • Alexandra, Molyneux Park Otago OTG 156-9 (20) Wellington WEL 158-5 (18.1) Wellington won by 5 wkts",
+      "team1": {
+        "name": "5th Match • Alexandra, Molyneux Park Otago OTG 156",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "9 (20) Wellington WEL 158",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "5th Match • Alexandra, Molyneux Park Otago OTG 156-9 (20) Wellington WEL 158-5 (18.1) Wellington won by 5 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "4th Match • Christchurch, Hagley Oval Auckland AKL 188-7 (20) Canterbury CNTBRY 189-4 (19) Canterbury won by 6 wkts",
+      "team1": {
+        "name": "4th Match • Christchurch, Hagley Oval Auckland AKL 188",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "7 (20) Canterbury CNTBRY 189",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "4th Match • Christchurch, Hagley Oval Auckland AKL 188-7 (20) Canterbury CNTBRY 189-4 (19) Canterbury won by 6 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "3rd T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 138-4 (20) Philippines Women PHIW 49 (20) Indonesia Women won by 89 runs",
+      "team1": {
+        "name": "3rd T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 138",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "team2": {
+        "name": "4 (20) Philippines Women PHIW 49 (20) Indonesia Women won by 89 runs",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "3rd T20I • Bali, Udayana Cricket Ground Indonesia Women IDNW 138-4 (20) Philippines Women PHIW 49 (20) Indonesia Women won by 89 runs",
       "status": "Match Details"
     }
   ]
