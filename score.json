@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "last_updated": "2026-12-31 08:39:57 UTC",
-  "total_matches": 18,
+  "last_updated": "2026-12-31 16:48:05 UTC",
+  "total_matches": 12,
   "matches": [
     {
-      "title": "ADS vs MLS - MLS opt to bowl",
+      "title": "ADS vs MLS - ADS won",
       "team1": {
         "name": "ADS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -13,7 +13,7 @@
         "name": "MLS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "ADS vs MLS - MLS opt to bowl",
+      "score": "ADS vs MLS - ADS won",
       "status": "Match Details"
     },
     {
@@ -30,6 +30,19 @@
       "status": "Match Details"
     },
     {
+      "title": "MLR vs SYS - Preview",
+      "team1": {
+        "name": "MLR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "SYS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "MLR vs SYS - Preview",
+      "status": "Match Details"
+    },
+    {
       "title": "AUS vs NZ - Draw",
       "team1": {
         "name": "AUS",
@@ -43,68 +56,29 @@
       "status": "Match Details"
     },
     {
-      "title": "SYT vs PRS - SYT won",
+      "title": "BRH vs HBH - Preview",
       "team1": {
-        "name": "SYT",
+        "name": "BRH",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "PRS",
+        "name": "HBH",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "SYT vs PRS - SYT won",
+      "score": "BRH vs HBH - Preview",
       "status": "Match Details"
     },
     {
-      "title": "RSA vs ENG - RSA won",
-      "team1": {
-        "name": "RSA",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "ENG",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "RSA vs ENG - RSA won",
-      "status": "Match Details"
-    },
-    {
-      "title": "South Africa vs England 2nd Test",
-      "team1": {
-        "name": "South Africa",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "team2": {
-        "name": "England 2nd Test",
-        "flag": "https://flagcdn.com/w80/gb.png"
-      },
-      "score": "South Africa vs England 2nd Test",
-      "status": "Match Details"
-    },
-    {
-      "title": "Sydney Thunder vs Perth Scorchers 17th Match",
-      "team1": {
-        "name": "Sydney Thunder",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Perth Scorchers 17th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Sydney Thunder vs Perth Scorchers 17th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Adelaide Strikers vs Melbourne Stars LIVE 18th Match",
+      "title": "Adelaide Strikers vs Melbourne Stars 18th Match",
       "team1": {
         "name": "Adelaide Strikers",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Melbourne Stars LIVE 18th Match",
+        "name": "Melbourne Stars 18th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Adelaide Strikers vs Melbourne Stars LIVE 18th Match",
+      "score": "Adelaide Strikers vs Melbourne Stars 18th Match",
       "status": "Match Details"
     },
     {
@@ -134,45 +108,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Western Province vs Boland 26th Match",
-      "team1": {
-        "name": "Western Province",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Boland 26th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Western Province vs Boland 26th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Knights vs Titans 27th Match",
-      "team1": {
-        "name": "Knights",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Titans 27th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Knights vs Titans 27th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
-      "team1": {
-        "name": "North West",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Eastvaal Renault Dragons",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "North West - Eastvaal Renault Dragons vs Dolphins 28th Match",
-      "status": "Match Details"
-    },
-    {
       "title": "Rajasthani Yodhas vs Gujarat Badgers Final",
       "team1": {
         "name": "Rajasthani Yodhas",
@@ -199,19 +134,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Indonesia Women vs Philippines Women 4th T20I",
-      "team1": {
-        "name": "Indonesia Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Philippines Women 4th T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Indonesia Women vs Philippines Women 4th T20I",
-      "status": "Match Details"
-    },
-    {
       "title": "Philippines Women vs Indonesia Women 5th T20I",
       "team1": {
         "name": "Philippines Women",
@@ -225,16 +147,16 @@
       "status": "Match Details"
     },
     {
-      "title": "5th T20I • Bali, Udayana Cricket Ground Philippines Women PHIW 59-8 (20) Indonesia Women IDNW 60-2 (9.2) Indonesia Women won by 8 wkts",
+      "title": "18th Match • Adelaide, Adelaide Oval Adelaide Strikers ADS 167-5 (20) Melbourne Stars MLS 103 (17.4) Adelaide Strikers won by 64 runs",
       "team1": {
-        "name": "5th T20I • Bali, Udayana Cricket Ground Philippines Women PHIW 59",
+        "name": "18th Match • Adelaide, Adelaide Oval Adelaide Strikers ADS 167",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "8 (20) Indonesia Women IDNW 60",
-        "flag": "https://flagcdn.com/w80/in.png"
+        "name": "5 (20) Melbourne Stars MLS 103 (17.4) Adelaide Strikers won by 64 runs",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "5th T20I • Bali, Udayana Cricket Ground Philippines Women PHIW 59-8 (20) Indonesia Women IDNW 60-2 (9.2) Indonesia Women won by 8 wkts",
+      "score": "18th Match • Adelaide, Adelaide Oval Adelaide Strikers ADS 167-5 (20) Melbourne Stars MLS 103 (17.4) Adelaide Strikers won by 64 runs",
       "status": "Match Details"
     }
   ]
