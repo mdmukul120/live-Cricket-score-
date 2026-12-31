@@ -1,8 +1,21 @@
 {
   "status": "success",
-  "last_updated": "2026-12-31 01:45:48 UTC",
-  "total_matches": 20,
+  "last_updated": "2026-12-31 08:39:57 UTC",
+  "total_matches": 18,
   "matches": [
+    {
+      "title": "ADS vs MLS - MLS opt to bowl",
+      "team1": {
+        "name": "ADS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "MLS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "ADS vs MLS - MLS opt to bowl",
+      "status": "Match Details"
+    },
     {
       "title": "INDW vs RSAW - RSAW won",
       "team1": {
@@ -27,19 +40,6 @@
         "flag": "https://flagcdn.com/w80/nz.png"
       },
       "score": "AUS vs NZ - Draw",
-      "status": "Match Details"
-    },
-    {
-      "title": "ADS vs MLS - Preview",
-      "team1": {
-        "name": "ADS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "MLS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "ADS vs MLS - Preview",
       "status": "Match Details"
     },
     {
@@ -69,19 +69,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Australia vs New Zealand 3rd Test",
-      "team1": {
-        "name": "Australia",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "New Zealand 3rd Test",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "Australia vs New Zealand 3rd Test",
-      "status": "Match Details"
-    },
-    {
       "title": "South Africa vs England 2nd Test",
       "team1": {
         "name": "South Africa",
@@ -108,55 +95,42 @@
       "status": "Match Details"
     },
     {
-      "title": "Adelaide Strikers vs Melbourne Stars 18th Match",
+      "title": "Adelaide Strikers vs Melbourne Stars LIVE 18th Match",
       "team1": {
         "name": "Adelaide Strikers",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Melbourne Stars 18th Match",
+        "name": "Melbourne Stars LIVE 18th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Adelaide Strikers vs Melbourne Stars 18th Match",
+      "score": "Adelaide Strikers vs Melbourne Stars LIVE 18th Match",
       "status": "Match Details"
     },
     {
-      "title": "Auckland vs Canterbury 4th Match",
+      "title": "Melbourne Renegades vs Sydney Sixers 19th Match",
       "team1": {
-        "name": "Auckland",
+        "name": "Melbourne Renegades",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Canterbury 4th Match",
+        "name": "Sydney Sixers 19th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Auckland vs Canterbury 4th Match",
+      "score": "Melbourne Renegades vs Sydney Sixers 19th Match",
       "status": "Match Details"
     },
     {
-      "title": "Otago vs Wellington 5th Match",
+      "title": "Brisbane Heat vs Hobart Hurricanes 20th Match",
       "team1": {
-        "name": "Otago",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "Brisbane Heat",
+        "flag": "https://flagcdn.com/w80/bd.png"
       },
       "team2": {
-        "name": "Wellington 5th Match",
+        "name": "Hobart Hurricanes 20th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Otago vs Wellington 5th Match",
-      "status": "Match Details"
-    },
-    {
-      "title": "Central Stags vs Northern Districts 6th Match",
-      "team1": {
-        "name": "Central Stags",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "Northern Districts 6th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Central Stags vs Northern Districts 6th Match",
+      "score": "Brisbane Heat vs Hobart Hurricanes 20th Match",
       "status": "Match Details"
     },
     {
@@ -225,19 +199,6 @@
       "status": "Match Details"
     },
     {
-      "title": "Indonesia Women vs Philippines Women 3rd T20I",
-      "team1": {
-        "name": "Indonesia Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Philippines Women 3rd T20I",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "Indonesia Women vs Philippines Women 3rd T20I",
-      "status": "Match Details"
-    },
-    {
       "title": "Indonesia Women vs Philippines Women 4th T20I",
       "team1": {
         "name": "Indonesia Women",
@@ -251,16 +212,29 @@
       "status": "Match Details"
     },
     {
-      "title": "Indonesia Women vs Philippines Women 5th T20I",
+      "title": "Philippines Women vs Indonesia Women 5th T20I",
       "team1": {
-        "name": "Indonesia Women",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "Philippines Women 5th T20I",
+        "name": "Philippines Women",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Indonesia Women vs Philippines Women 5th T20I",
+      "team2": {
+        "name": "Indonesia Women 5th T20I",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "Philippines Women vs Indonesia Women 5th T20I",
+      "status": "Match Details"
+    },
+    {
+      "title": "5th T20I • Bali, Udayana Cricket Ground Philippines Women PHIW 59-8 (20) Indonesia Women IDNW 60-2 (9.2) Indonesia Women won by 8 wkts",
+      "team1": {
+        "name": "5th T20I • Bali, Udayana Cricket Ground Philippines Women PHIW 59",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "8 (20) Indonesia Women IDNW 60",
+        "flag": "https://flagcdn.com/w80/in.png"
+      },
+      "score": "5th T20I • Bali, Udayana Cricket Ground Philippines Women PHIW 59-8 (20) Indonesia Women IDNW 60-2 (9.2) Indonesia Women won by 8 wkts",
       "status": "Match Details"
     }
   ]
