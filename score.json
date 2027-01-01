@@ -1,19 +1,32 @@
 {
   "status": "success",
-  "last_updated": "2027-01-01 02:59:01 UTC",
-  "total_matches": 11,
+  "last_updated": "2027-01-01 10:54:30 UTC",
+  "total_matches": 15,
   "matches": [
     {
-      "title": "ADS vs MLS - ADS won",
+      "title": "HBH vs BRH - Need 102 off 78b",
       "team1": {
-        "name": "ADS",
+        "name": "HBH",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "MLS",
+        "name": "BRH",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "ADS vs MLS - ADS won",
+      "score": "HBH vs BRH - Need 102 off 78b",
+      "status": "Match Details"
+    },
+    {
+      "title": "SYS vs MLR - SYS won",
+      "team1": {
+        "name": "SYS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "MLR",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "SYS vs MLR - SYS won",
       "status": "Match Details"
     },
     {
@@ -30,16 +43,16 @@
       "status": "Match Details"
     },
     {
-      "title": "MLR vs SYS - Preview",
+      "title": "ADS vs MLS - ADS won",
       "team1": {
-        "name": "MLR",
+        "name": "ADS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "SYS",
+        "name": "MLS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "MLR vs SYS - Preview",
+      "score": "ADS vs MLS - ADS won",
       "status": "Match Details"
     },
     {
@@ -56,19 +69,6 @@
       "status": "Match Details"
     },
     {
-      "title": "BRH vs HBH - Preview",
-      "team1": {
-        "name": "BRH",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "HBH",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "BRH vs HBH - Preview",
-      "status": "Match Details"
-    },
-    {
       "title": "Adelaide Strikers vs Melbourne Stars 18th Match",
       "team1": {
         "name": "Adelaide Strikers",
@@ -82,29 +82,42 @@
       "status": "Match Details"
     },
     {
-      "title": "Melbourne Renegades vs Sydney Sixers 19th Match",
+      "title": "Sydney Sixers vs Melbourne Renegades 19th Match",
       "team1": {
-        "name": "Melbourne Renegades",
+        "name": "Sydney Sixers",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Sydney Sixers 19th Match",
+        "name": "Melbourne Renegades 19th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Melbourne Renegades vs Sydney Sixers 19th Match",
+      "score": "Sydney Sixers vs Melbourne Renegades 19th Match",
       "status": "Match Details"
     },
     {
-      "title": "Brisbane Heat vs Hobart Hurricanes 20th Match",
+      "title": "Hobart Hurricanes vs Brisbane Heat LIVE 20th Match",
       "team1": {
-        "name": "Brisbane Heat",
-        "flag": "https://flagcdn.com/w80/bd.png"
-      },
-      "team2": {
-        "name": "Hobart Hurricanes 20th Match",
+        "name": "Hobart Hurricanes",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Brisbane Heat vs Hobart Hurricanes 20th Match",
+      "team2": {
+        "name": "Brisbane Heat LIVE 20th Match",
+        "flag": "https://flagcdn.com/w80/bd.png"
+      },
+      "score": "Hobart Hurricanes vs Brisbane Heat LIVE 20th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Sydney Thunder vs Perth Scorchers 21st Match",
+      "team1": {
+        "name": "Sydney Thunder",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Perth Scorchers 21st Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Sydney Thunder vs Perth Scorchers 21st Match",
       "status": "Match Details"
     },
     {
@@ -134,16 +147,55 @@
       "status": "Match Details"
     },
     {
-      "title": "Philippines Women vs Indonesia Women 5th T20I",
+      "title": "Wellington vs Otago 9th Match",
       "team1": {
-        "name": "Philippines Women",
+        "name": "Wellington",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Indonesia Women 5th T20I",
-        "flag": "https://flagcdn.com/w80/in.png"
+        "name": "Otago 9th Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Philippines Women vs Indonesia Women 5th T20I",
+      "score": "Wellington vs Otago 9th Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Vidarbha vs Chhattisgarh 1st Quarter-Final (A1 v C2)",
+      "team1": {
+        "name": "Vidarbha",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Chhattisgarh 1st Quarter",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Vidarbha vs Chhattisgarh 1st Quarter-Final (A1 v C2)",
+      "status": "Match Details"
+    },
+    {
+      "title": "Mumbai vs Uttar Pradesh 2nd Quarter-Final (B1 v D2)",
+      "team1": {
+        "name": "Mumbai",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Uttar Pradesh 2nd Quarter",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Mumbai vs Uttar Pradesh 2nd Quarter-Final (B1 v D2)",
+      "status": "Match Details"
+    },
+    {
+      "title": "19th Match • Melbourne, Melbourne Cricket Ground Sydney Sixers SYS 164-5 (20) Melbourne Renegades MLR 163-9 (20) Sydney Sixers won by 1 run",
+      "team1": {
+        "name": "19th Match • Melbourne, Melbourne Cricket Ground Sydney Sixers SYS 164",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "5 (20) Melbourne Renegades MLR 163",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "19th Match • Melbourne, Melbourne Cricket Ground Sydney Sixers SYS 164-5 (20) Melbourne Renegades MLR 163-9 (20) Sydney Sixers won by 1 run",
       "status": "Match Details"
     }
   ]
