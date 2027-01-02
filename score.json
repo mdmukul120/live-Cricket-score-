@@ -1,36 +1,23 @@
 {
   "status": "success",
-  "last_updated": "2027-01-02 06:49:27 UTC",
-  "total_matches": 16,
+  "last_updated": "2027-01-02 14:09:38 UTC",
+  "total_matches": 19,
   "matches": [
     {
-      "title": "UP vs MUM - Innings Break",
+      "title": "IND vs ZIM - Preview",
       "team1": {
-        "name": "UP",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "IND",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "MUM",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "ZIM",
+        "flag": "https://flagcdn.com/w80/zw.png"
       },
-      "score": "UP vs MUM - Innings Break",
+      "score": "IND vs ZIM - Preview",
       "status": "Match Details"
     },
     {
-      "title": "CG vs VID - Innings Break",
-      "team1": {
-        "name": "CG",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "VID",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "CG vs VID - Innings Break",
-      "status": "Match Details"
-    },
-    {
-      "title": "SYT vs PRS - Preview",
+      "title": "SYT vs PRS - SYT won",
       "team1": {
         "name": "SYT",
         "flag": "https://via.placeholder.com/80?text=FLAG"
@@ -39,59 +26,72 @@
         "name": "PRS",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "SYT vs PRS - Preview",
+      "score": "SYT vs PRS - SYT won",
       "status": "Match Details"
     },
     {
-      "title": "HBH vs BRH - BRH won",
+      "title": "UP vs MUM - MUM won",
       "team1": {
-        "name": "HBH",
+        "name": "UP",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "BRH",
+        "name": "MUM",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "HBH vs BRH - BRH won",
+      "score": "UP vs MUM - MUM won",
       "status": "Match Details"
     },
     {
-      "title": "SYS vs MLR - SYS won",
+      "title": "CG vs VID - VID won",
       "team1": {
-        "name": "SYS",
+        "name": "CG",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "MLR",
+        "name": "VID",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "SYS vs MLR - SYS won",
+      "score": "CG vs VID - VID won",
       "status": "Match Details"
     },
     {
-      "title": "Sydney Sixers vs Melbourne Renegades 19th Match",
+      "title": "RSA vs ENG - Preview",
       "team1": {
-        "name": "Sydney Sixers",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "RSA",
+        "flag": "https://flagcdn.com/w80/za.png"
       },
       "team2": {
-        "name": "Melbourne Renegades 19th Match",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "ENG",
+        "flag": "https://flagcdn.com/w80/gb.png"
       },
-      "score": "Sydney Sixers vs Melbourne Renegades 19th Match",
+      "score": "RSA vs ENG - Preview",
       "status": "Match Details"
     },
     {
-      "title": "Hobart Hurricanes vs Brisbane Heat 20th Match",
+      "title": "India vs Zimbabwe 1st ODI",
       "team1": {
-        "name": "Hobart Hurricanes",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
+        "name": "India",
+        "flag": "https://flagcdn.com/w80/in.png"
       },
       "team2": {
-        "name": "Brisbane Heat 20th Match",
-        "flag": "https://flagcdn.com/w80/bd.png"
+        "name": "Zimbabwe 1st ODI",
+        "flag": "https://flagcdn.com/w80/zw.png"
       },
-      "score": "Hobart Hurricanes vs Brisbane Heat 20th Match",
+      "score": "India vs Zimbabwe 1st ODI",
+      "status": "Match Details"
+    },
+    {
+      "title": "South Africa vs England 3rd Test",
+      "team1": {
+        "name": "South Africa",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "team2": {
+        "name": "England 3rd Test",
+        "flag": "https://flagcdn.com/w80/gb.png"
+      },
+      "score": "South Africa vs England 3rd Test",
       "status": "Match Details"
     },
     {
@@ -105,6 +105,19 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "Sydney Thunder vs Perth Scorchers 21st Match",
+      "status": "Match Details"
+    },
+    {
+      "title": "Sydney Sixers vs Adelaide Strikers 22nd Match",
+      "team1": {
+        "name": "Sydney Sixers",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Adelaide Strikers 22nd Match",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Sydney Sixers vs Adelaide Strikers 22nd Match",
       "status": "Match Details"
     },
     {
@@ -199,16 +212,42 @@
       "status": "Match Details"
     },
     {
-      "title": "8th Match • Hamilton, Seddon Park Auckland AKL 224-7 (20) Northern Districts ND 184-6 (20) Auckland won by 40 runs",
+      "title": "21st Match • Sydney, Sydney Showground Stadium Sydney Thunder SYT 160-8 (20) Perth Scorchers PRS 72 (13) Sydney Thunder won by 88 runs",
       "team1": {
-        "name": "8th Match • Hamilton, Seddon Park Auckland AKL 224",
+        "name": "21st Match • Sydney, Sydney Showground Stadium Sydney Thunder SYT 160",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "7 (20) Northern Districts ND 184",
+        "name": "8 (20) Perth Scorchers PRS 72 (13) Sydney Thunder won by 88 runs",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "8th Match • Hamilton, Seddon Park Auckland AKL 224-7 (20) Northern Districts ND 184-6 (20) Auckland won by 40 runs",
+      "score": "21st Match • Sydney, Sydney Showground Stadium Sydney Thunder SYT 160-8 (20) Perth Scorchers PRS 72 (13) Sydney Thunder won by 88 runs",
+      "status": "Match Details"
+    },
+    {
+      "title": "2nd Quarter-Final (B1 v D2) • Vizianagaram, Andhra Pradesh, Dr PVG Raju ACA Sports Complex Uttar Pradesh UP 327-8 (50) Mumbai MUM 330-4 (41.5) Mumbai won by 6 wkts",
+      "team1": {
+        "name": "2nd Quarter",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Final (B1 v D2) • Vizianagaram, Andhra Pradesh, Dr PVG Raju ACA Sports Complex Uttar Pradesh UP 327",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "2nd Quarter-Final (B1 v D2) • Vizianagaram, Andhra Pradesh, Dr PVG Raju ACA Sports Complex Uttar Pradesh UP 327-8 (50) Mumbai MUM 330-4 (41.5) Mumbai won by 6 wkts",
+      "status": "Match Details"
+    },
+    {
+      "title": "1st Quarter-Final (A1 v C2) • Visakhapatnam, ACA-VDCA Cricket Stadium Chhattisgarh CG 260-9 (50) Vidarbha VID 263-4 (48.3) Vidarbha won by 6 wkts",
+      "team1": {
+        "name": "1st Quarter",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Final (A1 v C2) • Visakhapatnam, ACA",
+        "flag": "https://flagcdn.com/w80/za.png"
+      },
+      "score": "1st Quarter-Final (A1 v C2) • Visakhapatnam, ACA-VDCA Cricket Stadium Chhattisgarh CG 260-9 (50) Vidarbha VID 263-4 (48.3) Vidarbha won by 6 wkts",
       "status": "Match Details"
     }
   ]
