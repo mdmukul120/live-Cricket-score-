@@ -1,8 +1,47 @@
 {
   "status": "success",
-  "last_updated": "2027-01-02 00:17:05 UTC",
-  "total_matches": 13,
+  "last_updated": "2027-01-02 06:49:27 UTC",
+  "total_matches": 16,
   "matches": [
+    {
+      "title": "UP vs MUM - Innings Break",
+      "team1": {
+        "name": "UP",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "MUM",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "UP vs MUM - Innings Break",
+      "status": "Match Details"
+    },
+    {
+      "title": "CG vs VID - Innings Break",
+      "team1": {
+        "name": "CG",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "VID",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "CG vs VID - Innings Break",
+      "status": "Match Details"
+    },
+    {
+      "title": "SYT vs PRS - Preview",
+      "team1": {
+        "name": "SYT",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "PRS",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "SYT vs PRS - Preview",
+      "status": "Match Details"
+    },
     {
       "title": "HBH vs BRH - BRH won",
       "team1": {
@@ -27,45 +66,6 @@
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "score": "SYS vs MLR - SYS won",
-      "status": "Match Details"
-    },
-    {
-      "title": "INDW vs RSAW - RSAW won",
-      "team1": {
-        "name": "INDW",
-        "flag": "https://flagcdn.com/w80/in.png"
-      },
-      "team2": {
-        "name": "RSAW",
-        "flag": "https://flagcdn.com/w80/za.png"
-      },
-      "score": "INDW vs RSAW - RSAW won",
-      "status": "Match Details"
-    },
-    {
-      "title": "ADS vs MLS - ADS won",
-      "team1": {
-        "name": "ADS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "team2": {
-        "name": "MLS",
-        "flag": "https://via.placeholder.com/80?text=FLAG"
-      },
-      "score": "ADS vs MLS - ADS won",
-      "status": "Match Details"
-    },
-    {
-      "title": "AUS vs NZ - Draw",
-      "team1": {
-        "name": "AUS",
-        "flag": "https://flagcdn.com/w80/au.png"
-      },
-      "team2": {
-        "name": "NZ",
-        "flag": "https://flagcdn.com/w80/nz.png"
-      },
-      "score": "AUS vs NZ - Draw",
       "status": "Match Details"
     },
     {
@@ -121,16 +121,16 @@
       "status": "Match Details"
     },
     {
-      "title": "Northern Districts vs Auckland 8th Match",
+      "title": "Auckland vs Northern Districts 8th Match",
       "team1": {
-        "name": "Northern Districts",
+        "name": "Auckland",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Auckland 8th Match",
+        "name": "Northern Districts 8th Match",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Northern Districts vs Auckland 8th Match",
+      "score": "Auckland vs Northern Districts 8th Match",
       "status": "Match Details"
     },
     {
@@ -147,29 +147,68 @@
       "status": "Match Details"
     },
     {
-      "title": "Vidarbha vs Chhattisgarh 1st Quarter-Final (A1 v C2)",
+      "title": "Chhattisgarh vs Vidarbha 1st Quarter-Final (A1 v C2)",
       "team1": {
-        "name": "Vidarbha",
+        "name": "Chhattisgarh",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Chhattisgarh 1st Quarter",
+        "name": "Vidarbha 1st Quarter",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Vidarbha vs Chhattisgarh 1st Quarter-Final (A1 v C2)",
+      "score": "Chhattisgarh vs Vidarbha 1st Quarter-Final (A1 v C2)",
       "status": "Match Details"
     },
     {
-      "title": "Mumbai vs Uttar Pradesh 2nd Quarter-Final (B1 v D2)",
+      "title": "Uttar Pradesh vs Mumbai 2nd Quarter-Final (B1 v D2)",
       "team1": {
-        "name": "Mumbai",
+        "name": "Uttar Pradesh",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
       "team2": {
-        "name": "Uttar Pradesh 2nd Quarter",
+        "name": "Mumbai 2nd Quarter",
         "flag": "https://via.placeholder.com/80?text=FLAG"
       },
-      "score": "Mumbai vs Uttar Pradesh 2nd Quarter-Final (B1 v D2)",
+      "score": "Uttar Pradesh vs Mumbai 2nd Quarter-Final (B1 v D2)",
+      "status": "Match Details"
+    },
+    {
+      "title": "Punjab vs Andhra 3rd Quarter-Final (C1 v A2)",
+      "team1": {
+        "name": "Punjab",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Andhra 3rd Quarter",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Punjab vs Andhra 3rd Quarter-Final (C1 v A2)",
+      "status": "Match Details"
+    },
+    {
+      "title": "Karnataka vs Gujarat 4th Quarter-Final (D1 v B2)",
+      "team1": {
+        "name": "Karnataka",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "Gujarat 4th Quarter",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "Karnataka vs Gujarat 4th Quarter-Final (D1 v B2)",
+      "status": "Match Details"
+    },
+    {
+      "title": "8th Match • Hamilton, Seddon Park Auckland AKL 224-7 (20) Northern Districts ND 184-6 (20) Auckland won by 40 runs",
+      "team1": {
+        "name": "8th Match • Hamilton, Seddon Park Auckland AKL 224",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "team2": {
+        "name": "7 (20) Northern Districts ND 184",
+        "flag": "https://via.placeholder.com/80?text=FLAG"
+      },
+      "score": "8th Match • Hamilton, Seddon Park Auckland AKL 224-7 (20) Northern Districts ND 184-6 (20) Auckland won by 40 runs",
       "status": "Match Details"
     }
   ]
